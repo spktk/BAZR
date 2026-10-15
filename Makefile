@@ -710,6 +710,9 @@ $(BUILD_DIR)/src/menu/file_select.o: $(BUILD_DIR)/include/text_strings.h
 $(BUILD_DIR)/src/menu/star_select.o: $(BUILD_DIR)/include/text_strings.h
 $(BUILD_DIR)/src/game/ingame_menu.o: $(BUILD_DIR)/include/text_strings.h
 $(BUILD_DIR)/src/game/puppycam2.o:   $(BUILD_DIR)/include/text_strings.h
+$(BUILD_DIR)/src/game/geo_misc.o:    $(BUILD_DIR)/include/text_strings.h
+$(BUILD_DIR)/src/game/card_system.o: $(BUILD_DIR)/include/text_strings.h
+$(BUILD_DIR)/src/game/cards.o:       $(BUILD_DIR)/include/text_strings.h
 
 
 
