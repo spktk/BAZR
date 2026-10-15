@@ -171,6 +171,7 @@
 #define TEXT_CARD_ACTIVE_LAUNCH_TOWARD_STAR _("Launch Towards Star")
 #define TEXT_CARD_ACTIVE_ALL_3_CAPS _("Activate All Caps")
 #define TEXT_CARD_ACTIVE_PEACH_HOVER _("Hover")
+#define TEXT_CARD_ACTIVE_FLUTTER _("Flutter")
 #define TEXT_CARD_ACTIVE_LAVA_BOOST _("Lava Boost")
 #define TEXT_CARD_ACTIVE_CHUCKYA_FRIEND _("Chuckya Friend")
 #define TEXT_CARD_ACTIVE_MAGIC_MIRROR _("Warp to Spawn")
@@ -298,6 +299,7 @@
 #define TEXT_CARD_DESC_ACTIVE_LAUNCH_TOWARD_STAR _("Launch towards Star? Seems a little too good to be true.\nIt locks on to the nearest star, so long as it's out\nin the open, but it's not super accurate. \nDon't come crying to me if it throws you off an edge.")
 #define TEXT_CARD_DESC_ACTIVE_ALL_3_CAPS _("This Card activates the Metal Cap, Vanish Cap, and Wing Cap\nall at once! You'll still need a Cannon or Triple Jump\nof some kind to fly with the Wing Cap, though.")
 #define TEXT_CARD_DESC_ACTIVE_PEACH_HOVER _("You can use Hover to maintain your height in the air for a\nlittle bit of extra value on your jumps.\nOr, you could even walk off an edge to use it jump-free!")
+#define TEXT_CARD_DESC_ACTIVE_FLUTTER _("Use this to gain a little bit of height when in the air,\nbut be careful, as you fall a bit at first!")
 #define TEXT_CARD_DESC_ACTIVE_LAVA_BOOST _("Lava Boost is a really great, really high jump!\nAs long as you don't mind your tush getting a little toasty.\nAnd it doesn't chain into Air Actions, I guess.")
 #define TEXT_CARD_DESC_ACTIVE_CHUCKYA_FRIEND _("Chuckya Friend? I love this guy. He's great.\nJust the best friend you could ask for, y'know?\n")
 #define TEXT_CARD_DESC_ACTIVE_MAGIC_MIRROR _("Warp to Spawn just brings you back to wherever you\nspawned into the level. You could probably find some\nuse for it, I guess.")
@@ -351,7 +353,7 @@
 #define TEXT_CARD_DESC_PASSIVE_PORTRAIT_MODE _("This Passive gives you the true Mobile Gaming Experience!\n\nWhether you like it or not.")
 #define TEXT_CARD_DESC_PASSIVE_MIRROR_MODE _("See the world in a whole new way...\nOk, well, maybe not that new, but it's still different, yeah?")
 #define TEXT_CARD_DESC_PASSIVE_DIZZY _("With this Passive drawn, you'll be stumbling all over.\nMakes it feel like your control stick has a mind of its own.")
-#define TEXT_CARD_DESC_PASSIVE_YOSHI_SHOES _("What are Yoshi's shoes even made of, do ya think?\nWhatever it is, it makes any stomp on an enemy hurt more\nlike a spin jump.")
+#define TEXT_CARD_DESC_PASSIVE_YOSHI_SHOES _("What are Yoshi's shoes even made of, do ya think?\nWhatever it is, it makes any stomp on an enemy hurt more\nlike a spin jump, and you can fall farther!")
 
 //Special
 #define TEXT_CARD_DESC_SPECIAL_1_HEALTH _("Drop to One Health, well, drops you to one health.\nGroundbreaking stuff, I know.")

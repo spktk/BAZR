@@ -132,6 +132,8 @@ ALIGNED8 const u8 active_card_face_textures[] = {
 ,
 #include "textures/cards/active_smw_spin_jump.rgba16.inc.c" //ACTIVE_CARD_SMW_SPIN_JUMP
 ,
+#include "textures/cards/active_flutter.rgba16.inc.c" //ACTIVE_CARD_FLUTTER
+,
 };
 
 

@@ -2147,6 +2147,15 @@ u32 set_mario_action_from_card(struct MarioState *m, u32 enum_id, u8 activatedSl
             set_mario_action(m, ACT_PEACH_HOVER_HOLD, 0);
         }
         break;
+
+    case ACTIVE_CARD_FLUTTER:
+        mario_stop_riding_object(m);
+        if (m->heldObj == NULL) {
+            return set_mario_action(m, ACT_FLUTTER, 0);
+        } else {
+            return set_mario_action(m, ACT_FLUTTER_HOLD, 0);
+        }
+        break;
     
     case ACTIVE_CARD_LAVA_BOOST:
         mario_stop_riding_object(m);

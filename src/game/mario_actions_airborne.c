@@ -76,6 +76,10 @@ s32 check_fall_damage(struct MarioState *m, u32 hardFallAction) {
         fallHeight *= 2; //all falls are treated as double height
     }
 
+    if(check_for_passive(PASSIVE_YOSHI_SHOES)) {
+        fallHeight *= 0.5; //all falls are treated as double height
+    }
+
     if (m->action != ACT_TWIRLING && m->floor->type != SURFACE_BURNING) {
         if (m->vel[1] < -55.0f) {
             if (fallHeight > FALL_DAMAGE_HEIGHT_LARGE) {
@@ -656,6 +660,219 @@ s32 act_peach_hover_hold(struct MarioState *m) {
             } else {
                 mario_set_forward_vel(m, 0.0f);
             }
+            break;
+
+        case AIR_STEP_HIT_LAVA_WALL:
+            lava_boost_on_wall(m);
+            break;
+    }
+    
+    return FALSE;
+}
+
+//ACT_FLUTTER
+s32 act_flutter(struct MarioState *m) {
+    u32 stepResult;
+    s32 animSpeed;
+    
+
+    if (m->input & INPUT_B_DOWN && (PlayerHand[0].enum_id == ACTIVE_CARD_FLUTTER)) {
+        play_mario_sound(m, SOUND_ACTION_TWIRL, SOUND_MARIO_EEUH);
+
+    }
+    else if (m->input & INPUT_A_DOWN && PlayerHand[1].enum_id == ACTIVE_CARD_FLUTTER) {
+        play_mario_sound(m, SOUND_ACTION_TWIRL, SOUND_MARIO_EEUH);
+
+    }
+    else if (m->input & INPUT_Z_DOWN && (PlayerHand[2].enum_id == ACTIVE_CARD_FLUTTER)) {
+        play_mario_sound(m, SOUND_ACTION_TWIRL, SOUND_MARIO_EEUH);
+
+    }
+    else if (m->input & INPUT_R_DOWN && (PlayerHand[3].enum_id == ACTIVE_CARD_FLUTTER)) {
+        play_mario_sound(m, SOUND_ACTION_TWIRL, SOUND_MARIO_EEUH);
+        
+    }
+    else {
+        return set_mario_action(m, ACT_FREEFALL, 0);    
+    }
+
+     if(m->actionTimer == 0){
+        m->vel[1] = -12.0f;
+    } else if (m->actionTimer < 40) {
+        m->vel[1] += 1.0f;
+    }
+
+    //drop out of it if you've been hovering for more than 30 frames, or move too slowly
+    if(m->actionTimer++ > 40) {
+        return set_mario_action(m, ACT_FREEFALL, 0);//can't do this forever
+    }
+
+    
+    
+    update_air_without_turn(m);
+
+ 
+    animSpeed = (s32)(64.0f / 3.0f * 0x10000);
+
+    
+    
+
+    stepResult = perform_air_step(m, AIR_STEP_CHECK_LEDGE_GRAB | AIR_STEP_CHECK_HANG);
+    switch (stepResult) {
+        case AIR_STEP_NONE:
+            set_mario_anim_with_accel(m, MARIO_ANIM_RUNNING, animSpeed);
+            break;
+
+        case AIR_STEP_LANDED:
+            if (!check_fall_damage_or_get_stuck(m, ACT_HARD_BACKWARD_GROUND_KB)) {
+                set_mario_action(m, ACT_JUMP_LAND, 0);
+            }
+            break;
+
+        case AIR_STEP_HIT_WALL:
+            set_mario_anim_with_accel(m, MARIO_ANIM_RUNNING, animSpeed);
+
+            if (m->forwardVel > 16.0f) {
+
+                mario_bonk_reflection(m, FALSE);
+                m->faceAngle[1] += 0x8000;
+
+                if (m->wall != NULL) {
+                    set_mario_action(m, ACT_AIR_HIT_WALL, 0);
+                } else {
+                    if (m->vel[1] > 0.0f) {
+                        m->vel[1] = 0.0f;
+                    }
+
+                    if (m->forwardVel >= 38.0f) {
+                        m->particleFlags |= PARTICLE_VERTICAL_STAR;
+                        drop_and_set_mario_action(m, ACT_BACKWARD_AIR_KB, 0);
+                    } else {
+                        if (m->forwardVel > 8.0f) {
+                            mario_set_forward_vel(m, -8.0f);
+                        }
+                        return drop_and_set_mario_action(m, ACT_SOFT_BONK, 0);
+                    }
+                }
+            } else {
+                mario_set_forward_vel(m, 0.0f);
+            }
+            break;
+
+        case AIR_STEP_GRABBED_LEDGE:
+            set_mario_animation(m, MARIO_ANIM_IDLE_ON_LEDGE);
+            drop_and_set_mario_action(m, ACT_LEDGE_GRAB, 0);
+            break;
+
+        case AIR_STEP_GRABBED_CEILING:
+            set_mario_action(m, ACT_START_HANGING, 0);
+            break;
+
+        case AIR_STEP_HIT_LAVA_WALL:
+            lava_boost_on_wall(m);
+            break;
+    }
+    
+    return FALSE;
+}
+
+
+//ACT_FLUTTER_HOLD
+s32 act_flutter_hold(struct MarioState *m) {
+    u32 stepResult;
+    s32 animSpeed;
+    
+
+    if (m->input & INPUT_B_DOWN && (PlayerHand[0].enum_id == ACTIVE_CARD_FLUTTER)) {
+        play_mario_sound(m, SOUND_ACTION_TWIRL, SOUND_MARIO_EEUH);
+
+    }
+    else if (m->input & INPUT_A_DOWN && PlayerHand[1].enum_id == ACTIVE_CARD_FLUTTER) {
+        play_mario_sound(m, SOUND_ACTION_TWIRL, SOUND_MARIO_EEUH);
+
+    }
+    else if (m->input & INPUT_Z_DOWN && (PlayerHand[2].enum_id == ACTIVE_CARD_FLUTTER)) {
+        play_mario_sound(m, SOUND_ACTION_TWIRL, SOUND_MARIO_EEUH);
+
+    }
+    else if (m->input & INPUT_R_DOWN && (PlayerHand[3].enum_id == ACTIVE_CARD_FLUTTER)) {
+        play_mario_sound(m, SOUND_ACTION_TWIRL, SOUND_MARIO_EEUH);
+        
+    }
+    else {
+        return set_mario_action(m, ACT_FREEFALL, 0);    
+    }
+
+     if(m->actionTimer == 0){
+        m->vel[1] = -12.0f;
+    } else if (m->actionTimer < 40) {
+        m->vel[1] += 1.0f;
+    }
+
+    //drop out of it if you've been hovering for more than 30 frames, or move too slowly
+    if(m->actionTimer++ > 40) {
+        return set_mario_action(m, ACT_FREEFALL, 0);//can't do this forever
+    }
+
+    
+    
+    update_air_without_turn(m);
+
+ 
+    animSpeed = (s32)(64.0f / 3.0f * 0x10000);
+
+    
+    
+
+    stepResult = perform_air_step(m, AIR_STEP_CHECK_LEDGE_GRAB | AIR_STEP_CHECK_HANG);
+    switch (stepResult) {
+        case AIR_STEP_NONE:
+            set_mario_anim_with_accel(m, MARIO_ANIM_RUNNING, animSpeed);
+            break;
+
+        case AIR_STEP_LANDED:
+            if (!check_fall_damage_or_get_stuck(m, ACT_HARD_BACKWARD_GROUND_KB)) {
+                set_mario_action(m, ACT_JUMP_LAND, 0);
+            }
+            break;
+
+        case AIR_STEP_HIT_WALL:
+            set_mario_anim_with_accel(m, MARIO_ANIM_RUNNING, animSpeed);
+
+            if (m->forwardVel > 16.0f) {
+
+                mario_bonk_reflection(m, FALSE);
+                m->faceAngle[1] += 0x8000;
+
+                if (m->wall != NULL) {
+                    set_mario_action(m, ACT_AIR_HIT_WALL, 0);
+                } else {
+                    if (m->vel[1] > 0.0f) {
+                        m->vel[1] = 0.0f;
+                    }
+
+                    if (m->forwardVel >= 38.0f) {
+                        m->particleFlags |= PARTICLE_VERTICAL_STAR;
+                        drop_and_set_mario_action(m, ACT_BACKWARD_AIR_KB, 0);
+                    } else {
+                        if (m->forwardVel > 8.0f) {
+                            mario_set_forward_vel(m, -8.0f);
+                        }
+                        return drop_and_set_mario_action(m, ACT_SOFT_BONK, 0);
+                    }
+                }
+            } else {
+                mario_set_forward_vel(m, 0.0f);
+            }
+            break;
+
+        case AIR_STEP_GRABBED_LEDGE:
+            set_mario_animation(m, MARIO_ANIM_IDLE_ON_LEDGE);
+            drop_and_set_mario_action(m, ACT_LEDGE_GRAB, 0);
+            break;
+
+        case AIR_STEP_GRABBED_CEILING:
+            set_mario_action(m, ACT_START_HANGING, 0);
             break;
 
         case AIR_STEP_HIT_LAVA_WALL:
@@ -2708,6 +2925,8 @@ s32 mario_execute_airborne_action(struct MarioState *m) {
         case ACT_LEVITATE:             cancel = act_levitate(m);             break;
         case ACT_PEACH_HOVER:          cancel = act_peach_hover(m);          break;
         case ACT_PEACH_HOVER_HOLD:     cancel = act_peach_hover_hold(m);     break;
+        case ACT_FLUTTER:              cancel = act_flutter(m);              break;
+        case ACT_FLUTTER_HOLD:         cancel = act_flutter(m);              break;
         case ACT_TOTSUGEKI:            cancel = act_totsugeki(m);            break;
         case ACT_BALLOON:              cancel = act_balloon(m);              break;
         case ACT_SUPERJUMP:            cancel = act_superjump(m);            break;

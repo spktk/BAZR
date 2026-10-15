@@ -145,8 +145,8 @@ s32 intro_level_select(void) {
     if ((index & 0x3) == 0) gLevelSelectHoldKeyTimer = 0;
     if (gCurrLevelNum > LEVEL_MAX) gCurrLevelNum = LEVEL_MIN; // exceeded max. set to min.
     if (gCurrLevelNum < LEVEL_MIN) gCurrLevelNum = LEVEL_MAX; // exceeded min. set to max.
-    // Use file 4 and last act as a test
-    gCurrSaveFileNum = 4;
+    // BAZR only uses save file 1 (index 0); the save code assumes this in many places
+    gCurrSaveFileNum = 1;
     gCurrActNum = 6;
 
     print_text_centered(160, 80, "SELECT STAGE");

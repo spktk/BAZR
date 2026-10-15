@@ -2058,15 +2058,15 @@ void populate_luigi_shop(void){
         LuigiShop[4] = generate_card(TYPE_RANDOM, 15, 45, TRUE);
 
         //start offering higher value cards with higher starcounts
-        if(gMarioState->numStars > 5) {
-            // 5-10 stars
-            LuigiShop[3] = generate_card(TYPE_RANDOM, 35, 80, TRUE);
-            LuigiShop[5] = generate_card(TYPE_RANDOM, -50, 25, TRUE);
-        }
-        else if (gMarioState->numStars > 10) {
+        if (gMarioState->numStars > 10) {
             // 10+ stars
             LuigiShop[3] = generate_card(TYPE_RANDOM, 35, 100, TRUE);
             LuigiShop[5] = generate_card(TYPE_RANDOM, -150, 25, TRUE);
+        }
+        else if(gMarioState->numStars > 5) {
+            // 5-10 stars
+            LuigiShop[3] = generate_card(TYPE_RANDOM, 35, 80, TRUE);
+            LuigiShop[5] = generate_card(TYPE_RANDOM, -50, 25, TRUE);
         }
         else {
             // 0-5 stars

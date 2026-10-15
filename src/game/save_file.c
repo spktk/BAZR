@@ -1,4 +1,5 @@
 #include <ultra64.h>
+#include <stddef.h>
 
 #include "sm64.h"
 #include "game_init.h"
@@ -717,18 +718,10 @@ void save_file_reset_run(void) {
     save_file_clear_flags(SAVE_FLAG_RUN_IN_PROGRESS | SAVE_FLAG_TALKED_TO_CARDBOB | SAVE_FLAG_COLLECTED_BOWSER_KEY);
 
     //erase the file, starting at course stars, then coin count, life count, saved player deck, luigi deck, monty deck, card pickups, current painting, run time, and total coins collected and spent. then save it. 
+    //size is taken from the struct layout itself, so it accounts for padding and stays correct if fields change size
     bzero(&gSaveBuffer.files[0][0].courseStars,
-        ((sizeof(u8) * COURSE_COUNT) +
-        sizeof(u16) +
-        sizeof(u8) +
-        (sizeof(struct SaveFileCard) * DECK_MAX) +
-        (sizeof(struct SaveFileCard) * SHOP_MAX) +
-        (sizeof(struct SaveFileCard) * 5) +
-        (sizeof(struct SaveFileCard) * 14) +
-        sizeof(u8) +
-        sizeof(u32) + 
-        sizeof(u16) + 
-        sizeof(u16)));
+        offsetof(struct SaveFile, totalCoinsSpent) + sizeof(gSaveBuffer.files[0][0].totalCoinsSpent)
+        - offsetof(struct SaveFile, courseStars));
 
     //reset dammit
     gSaveBuffer.files[0][0].totalCoinsCollected = 0;
@@ -894,14 +887,21 @@ void save_file_load_deck(u8 deckID) {
  * most significant bit is "Course Card Collected" flag, next is "level seen this run" flag, then the six named stars.
  */
 
- u32 save_file_get_star_flags(s32 fileIndex, s32 courseIndex) {
+//courseStars has fewer bytes than there are courses, so every access has to be checked against its size
+static s32 course_has_star_byte(s32 courseIndex) {
+    return courseIndex >= 0 && courseIndex < SAVE_COURSE_STAR_BYTES;
+}
+
+u32 save_file_get_star_flags(s32 fileIndex, s32 courseIndex) {
     u32 starFlags;
 
     if (courseIndex == COURSE_NUM_TO_INDEX(COURSE_NONE)) {
         // only the bowser key is a flag
         starFlags = (save_file_get_flags() & SAVE_FLAG_COLLECTED_BOWSER_KEY) ? 1 : 0; //the bowser key
-    } else {
+    } else if (course_has_star_byte(courseIndex)) {
         starFlags = gSaveBuffer.files[fileIndex][0].courseStars[courseIndex] & 0x3F; //0x3F instead of 0x7F since the 100 coin star's not a thing anymore
+    } else {
+        starFlags = 0; //no star byte for this course
     }
 
     return starFlags;
@@ -914,8 +914,10 @@ void save_file_load_deck(u8 deckID) {
 void save_file_set_star_flags(s32 fileIndex, s32 courseIndex, u32 starFlags) {
     if (courseIndex == COURSE_NUM_TO_INDEX(COURSE_NONE)) {
         gSaveBuffer.files[fileIndex][0].flags |= SAVE_FLAG_COLLECTED_BOWSER_KEY; //it's the bowser key. cannot be anything else
-    } else {
+    } else if (course_has_star_byte(courseIndex)) {
         gSaveBuffer.files[fileIndex][0].courseStars[courseIndex] |= starFlags;
+    } else {
+        return; //no star byte for this course
     }
 
     gSaveBuffer.files[fileIndex][0].flags |= SAVE_FLAG_FILE_EXISTS;
@@ -927,14 +929,22 @@ void save_file_set_star_flags(s32 fileIndex, s32 courseIndex, u32 starFlags) {
  * Return TRUE if the course card has been collected in the current course.
  */
 s32 save_file_get_course_card_collected(void) {
-    return (gSaveBuffer.files[0][0].courseStars[gCurrCourseNum] & COURSE_FLAG_CARD_COLLECTED) != 0;
+    s32 courseIndex = COURSE_NUM_TO_INDEX(gCurrCourseNum);
+    if (!course_has_star_byte(courseIndex)) {
+        return FALSE;
+    }
+    return (gSaveBuffer.files[0][0].courseStars[courseIndex] & COURSE_FLAG_CARD_COLLECTED) != 0;
 }
 
 /**
  * Marks the course card as collected in the current course.
  */
 void save_file_set_course_card_collected(void) {
-    gSaveBuffer.files[0][0].courseStars[gCurrCourseNum] |= COURSE_FLAG_CARD_COLLECTED;
+    s32 courseIndex = COURSE_NUM_TO_INDEX(gCurrCourseNum);
+    if (!course_has_star_byte(courseIndex)) {
+        return;
+    }
+    gSaveBuffer.files[0][0].courseStars[courseIndex] |= COURSE_FLAG_CARD_COLLECTED;
     gSaveBuffer.files[0][0].flags |= SAVE_FLAG_FILE_EXISTS;
     gSaveFileModified = TRUE;
 }
@@ -944,23 +954,20 @@ void save_file_set_course_card_collected(void) {
  * Return TRUE if the course has been "seen", 
  */
 s32 save_file_get_course_seen(s32 courseIndex) {
-    if (courseIndex == COURSE_NUM_TO_INDEX(COURSE_NONE)) {
-        // only the bowser key is a flag
-        return FALSE; //bowser stage should not be rolled. this doesn't matter
-    } else {
-        return ((gSaveBuffer.files[0][0].courseStars[courseIndex] & COURSE_FLAG_SEEN_BEFORE) ? TRUE : FALSE);
+    if (!course_has_star_byte(courseIndex)) {
+        return FALSE; //bowser stage/hub should not be rolled. this doesn't matter
     }
+    return ((gSaveBuffer.files[0][0].courseStars[courseIndex] & COURSE_FLAG_SEEN_BEFORE) ? TRUE : FALSE);
 }
 
 /**
  * Sets a course as "seen", so it won't be rolled again this run, at least until every course has been seen
  */
 void save_file_set_course_seen(s32 courseIndex) {
-    if (courseIndex == COURSE_NUM_TO_INDEX(COURSE_NONE)) {
+    if (!course_has_star_byte(courseIndex)) {
         return; //bowser course? who cares if it's seen, you can't roll it.
-    } else {
-        gSaveBuffer.files[0][0].courseStars[courseIndex] |= COURSE_FLAG_SEEN_BEFORE;
     }
+    gSaveBuffer.files[0][0].courseStars[courseIndex] |= COURSE_FLAG_SEEN_BEFORE;
 
     gSaveBuffer.files[0][0].flags |= SAVE_FLAG_FILE_EXISTS;
     gSaveFileModified = TRUE;
@@ -968,11 +975,10 @@ void save_file_set_course_seen(s32 courseIndex) {
 
 // marks a course as unseen. Called when every course has been seen this run.
 void save_file_set_course_unseen(s32 courseIndex) {
-    if (courseIndex == COURSE_NUM_TO_INDEX(COURSE_NONE)) {
+    if (!course_has_star_byte(courseIndex)) {
         return; //bowser course? who cares if it's seen, you can't roll it.
-    } else {
-        gSaveBuffer.files[0][0].courseStars[courseIndex] &= ~COURSE_FLAG_SEEN_BEFORE;
     }
+    gSaveBuffer.files[0][0].courseStars[courseIndex] &= ~COURSE_FLAG_SEEN_BEFORE;
 
     gSaveBuffer.files[0][0].flags |= SAVE_FLAG_FILE_EXISTS;
     gSaveFileModified = TRUE;

@@ -20,7 +20,7 @@ const Card Active_Cards[ACTIVE_CARD_MAX] = {
     [ACTIVE_CARD_SPECIAL_TRIPLE_JUMP] = {TYPE_ACTIVE, ACTIVE_CARD_SPECIAL_TRIPLE_JUMP, 1, 3, FLAG_CARD_GROUNDED | FLAG_CARD_HELD, 35},
     [ACTIVE_CARD_BETA_JUMP] =           {TYPE_ACTIVE, ACTIVE_CARD_BETA_JUMP, 2, 4, FLAG_CARD_GROUNDED | FLAG_CARD_HELD, 45},
     [ACTIVE_CARD_BACKFLIP_SIDEFLIP] =   {TYPE_ACTIVE, ACTIVE_CARD_BACKFLIP_SIDEFLIP, 1, 4, FLAG_CARD_GROUNDED | FLAG_CARD_HELD, 30},
-    [ACTIVE_CARD_PUNCH] =               {TYPE_ACTIVE, ACTIVE_CARD_PUNCH, 5, 10, (FLAG_CARD_GROUNDED | FLAG_CARD_AIR), 25},
+    [ACTIVE_CARD_PUNCH] =               {TYPE_ACTIVE, ACTIVE_CARD_PUNCH, 3, 6, (FLAG_CARD_GROUNDED | FLAG_CARD_AIR), 25},
     [ACTIVE_CARD_DIVE_KICK] =           {TYPE_ACTIVE, ACTIVE_CARD_DIVE_KICK, 5, 10, (FLAG_CARD_GROUNDED | FLAG_CARD_AIR), 30},
     [ACTIVE_CARD_AIR_JUMP] =            {TYPE_ACTIVE, ACTIVE_CARD_AIR_JUMP, 1, 5, FLAG_CARD_AIR | FLAG_CARD_HELD, 35},
     [ACTIVE_CARD_ROCKET_LAUNCH] =       {TYPE_ACTIVE, ACTIVE_CARD_ROCKET_LAUNCH, 1, 3, (FLAG_CARD_GROUNDED | FLAG_CARD_AIR), 50},
@@ -76,6 +76,7 @@ const Card Active_Cards[ACTIVE_CARD_MAX] = {
     [ACTIVE_CARD_VANISH_CAP] =          {TYPE_ACTIVE, ACTIVE_CARD_VANISH_CAP, 1, 3, (FLAG_CARD_GROUNDED | FLAG_CARD_AIR), 32},
     [ACTIVE_CARD_YOSHI_TONGUE] =        {TYPE_ACTIVE, ACTIVE_CARD_YOSHI_TONGUE, 3, 6, (FLAG_CARD_GROUNDED | FLAG_CARD_AIR), 40},
     [ACTIVE_CARD_SMW_SPIN_JUMP] =       {TYPE_ACTIVE, ACTIVE_CARD_SMW_SPIN_JUMP, 2, 7, (FLAG_CARD_GROUNDED), 25},
+    [ACTIVE_CARD_FLUTTER] =             {TYPE_ACTIVE, ACTIVE_CARD_FLUTTER, 3, 6, (FLAG_CARD_AIR | FLAG_CARD_HELD), 40},
 };
 
 //Passive cards
@@ -246,19 +247,18 @@ Card Starter_Peach[11] = {
     Active_Cards[ACTIVE_CARD_NONE],
 };
 
-Card Starter_Yoshi[13] = {
+Card Starter_Yoshi[12] = {
     Passive_Cards[PASSIVE_YOSHI_SHOES],
     Active_Cards[ACTIVE_CARD_JUMP],
     Active_Cards[ACTIVE_CARD_JUMP],
-    Active_Cards[ACTIVE_CARD_SMW_SPIN_JUMP],
-    Active_Cards[ACTIVE_CARD_SMW_SPIN_JUMP],
+    Active_Cards[ACTIVE_CARD_FLUTTER],
+    Active_Cards[ACTIVE_CARD_FLUTTER],
     Active_Cards[ACTIVE_CARD_YOSHI_TONGUE],
     Active_Cards[ACTIVE_CARD_YOSHI_TONGUE],
     Active_Cards[ACTIVE_CARD_GROUND_POUND_CROUCH],
     Active_Cards[ACTIVE_CARD_SPECIAL_TRIPLE_JUMP],
     Active_Cards[ACTIVE_CARD_SPECIAL_TRIPLE_JUMP],
-    Active_Cards[ACTIVE_CARD_PEACH_HOVER],
-    Active_Cards[ACTIVE_CARD_PEACH_HOVER],
+    Active_Cards[ACTIVE_CARD_JUMP],
     Active_Cards[ACTIVE_CARD_NONE],
 };
 
@@ -443,8 +443,8 @@ Card Starter_Sonic[14] = {
     Active_Cards[ACTIVE_CARD_JUMP],
     Active_Cards[ACTIVE_CARD_JUMP],
     Active_Cards[ACTIVE_CARD_DIVE_KICK],
-    Active_Cards[ACTIVE_CARD_LONGJUMP],
-    Active_Cards[ACTIVE_CARD_BACKFLIP_SIDEFLIP],
+    Active_Cards[ACTIVE_CARD_FORWARD_ROLLOUT],
+    Active_Cards[ACTIVE_CARD_FORWARD_ROLLOUT],
     Active_Cards[ACTIVE_CARD_DIVE_KICK],
     Active_Cards[ACTIVE_CARD_PUNCH],
     Active_Cards[ACTIVE_CARD_BREAKDANCE],
@@ -591,6 +591,7 @@ u8 text_card_active_metal_cap[] = { TEXT_CARD_ACTIVE_METAL_CAP };
 u8 text_card_active_vanish_cap[] = { TEXT_CARD_ACTIVE_VANISH_CAP };
 u8 text_card_active_yoshi_tongue[] = { TEXT_CARD_ACTIVE_YOSHI_TONGUE };
 u8 text_card_active_SMW_spin_jump[] = { TEXT_CARD_ACTIVE_SMW_SPIN_JUMP };
+u8 text_card_active_flutter[] = { TEXT_CARD_ACTIVE_FLUTTER };
 
 
 u8 text_card_passive_wallkick[] = { TEXT_CARD_PASSIVE_WALLKICK };
@@ -720,6 +721,7 @@ u8 *active_card_name_table[] = {
     &text_card_active_vanish_cap,
     &text_card_active_yoshi_tongue,
     &text_card_active_SMW_spin_jump,
+    &text_card_active_flutter,
 };
 
 u8 *passive_card_name_table[] = {
@@ -851,6 +853,7 @@ u8 text_card_desc_active_metal_cap[] = { TEXT_CARD_DESC_ACTIVE_METAL_CAP };
 u8 text_card_desc_active_vanish_cap[] = { TEXT_CARD_DESC_ACTIVE_VANISH_CAP };
 u8 text_card_desc_active_yoshi_tongue[] = { TEXT_CARD_DESC_ACTIVE_YOSHI_TONGUE };
 u8 text_card_desc_active_SMW_spin_jump[] = { TEXT_CARD_DESC_ACTIVE_SMW_SPIN_JUMP };
+u8 text_card_desc_active_flutter[] = { TEXT_CARD_DESC_ACTIVE_FLUTTER };
 
 
 u8 text_card_desc_passive_wallkick[] = { TEXT_CARD_DESC_PASSIVE_WALLKICK };
@@ -979,6 +982,7 @@ u8 *active_card_desc_table[] = {
     &text_card_desc_active_vanish_cap,
     &text_card_desc_active_yoshi_tongue,
     &text_card_desc_active_SMW_spin_jump,
+    &text_card_desc_active_flutter,
 };
 
 u8 *passive_card_desc_table[] = {

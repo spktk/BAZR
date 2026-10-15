@@ -220,6 +220,7 @@ enum ActiveCardIDS {
     ACTIVE_CARD_VANISH_CAP,
     ACTIVE_CARD_YOSHI_TONGUE,
     ACTIVE_CARD_SMW_SPIN_JUMP,
+    ACTIVE_CARD_FLUTTER,
     ACTIVE_CARD_MAX
 };
 
@@ -315,7 +316,7 @@ extern Card Starter_Mario[11];
 extern Card Starter_Luigi[12];
 extern Card Starter_Toad[13];
 extern Card Starter_Peach[11];
-extern Card Starter_Yoshi[13];
+extern Card Starter_Yoshi[12];
 extern Card Starter_Baby[11];
 extern Card Starter_Fallout[11];
 extern Card Starter_Pizza[12];

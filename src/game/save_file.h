@@ -20,6 +20,10 @@
 
 #define NUM_SAVE_FILES 1
 
+// Size of SaveFile.courseStars. Changing this changes the save layout and invalidates existing saves.
+// Course indices at or past this have no star byte; the star accessors treat them as empty.
+#define SAVE_COURSE_STAR_BYTES 28
+
 struct SaveBlockSignature {
     u16 magic;
     u16 chksum;
@@ -54,7 +58,7 @@ struct SaveFile {
     // Star flags for each course.
     // The most significant bit of the byte *following* each course is set if the
     // cannon is open.
-    u8 courseStars[/*COURSE_COUNT*/ 28]; // 200 bits (28 bytes)
+    u8 courseStars[SAVE_COURSE_STAR_BYTES]; // NOT COURSE_COUNT: there are more courses than bytes, so always go through the bounds-checked accessors
     u16 coinCount; //total coins
     u8 livesCount; //total lives
     struct SaveFileCard savedDeck[50]; //(0x23)
@@ -402,7 +406,7 @@ void save_file_load_laminated_passives();
 
 u32 save_file_get_star_flags(s32 fileIndex, s32 courseIndex);
 void save_file_set_star_flags(s32 fileIndex, s32 courseIndex, u32 starFlags);
-
+void save_file_reset_run(void);
 s32 save_file_get_course_card_collected(void);
 void save_file_set_course_card_collected(void);
 
