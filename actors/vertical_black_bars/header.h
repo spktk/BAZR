@@ -1,0 +1,6 @@
+extern Vtx vertical_black_bars_vertical_black_bars_mesh_vtx_cull[8];
+extern Vtx vertical_black_bars_vertical_black_bars_mesh_vtx_0[8];
+extern Gfx vertical_black_bars_vertical_black_bars_mesh_tri_0[];
+extern Gfx mat_vertical_black_bars_solid_black[];
+extern Gfx mat_revert_vertical_black_bars_solid_black[];
+extern Gfx vertical_black_bars_vertical_black_bars_mesh[];

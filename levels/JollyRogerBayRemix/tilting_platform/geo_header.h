@@ -1,0 +1,17 @@
+extern const GeoLayout tilting_platform_geo[];
+extern Lights1 tilting_platform_tilting_platform_wood_layer1_lights;
+extern Lights1 tilting_platform_tilting_platform_trim_layer4_lights;
+extern u8 tilting_platform_Texture0351_RGB_rgba16[];
+extern u8 tilting_platform_Tile0628_RGB_rgba16[];
+extern Vtx tilting_platform_TiltingPlatform_mesh_layer_1_vtx_cull[8];
+extern Vtx tilting_platform_TiltingPlatform_mesh_layer_1_vtx_0[4];
+extern Gfx tilting_platform_TiltingPlatform_mesh_layer_1_tri_0[];
+extern Vtx tilting_platform_TiltingPlatform_mesh_layer_4_vtx_cull[8];
+extern Vtx tilting_platform_TiltingPlatform_mesh_layer_4_vtx_0[16];
+extern Gfx tilting_platform_TiltingPlatform_mesh_layer_4_tri_0[];
+extern Gfx mat_tilting_platform_tilting_platform_wood_layer1[];
+extern Gfx mat_revert_tilting_platform_tilting_platform_wood_layer1[];
+extern Gfx mat_tilting_platform_tilting_platform_trim_layer4[];
+extern Gfx mat_revert_tilting_platform_tilting_platform_trim_layer4[];
+extern Gfx tilting_platform_TiltingPlatform_mesh_layer_1[];
+extern Gfx tilting_platform_TiltingPlatform_mesh_layer_4[];

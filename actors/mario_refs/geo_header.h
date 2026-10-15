@@ -1,0 +1,1 @@
+extern const GeoLayout mario_ref_geo[];

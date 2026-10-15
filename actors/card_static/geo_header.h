@@ -1,0 +1,31 @@
+extern const GeoLayout card_static_geo[];
+extern u8 card_static_JumpCard_rgba16[];
+extern u8 card_static_MarioDeck_rgba16[];
+extern Vtx card_static_card_static_mesh_layer_4_vtx_cull[8];
+extern Vtx card_static_card_static_mesh_layer_4_vtx_0[20];
+extern Gfx card_static_card_static_mesh_layer_4_tri_0[];
+extern Vtx card_static_card_static_mesh_layer_4_vtx_1[20];
+extern Gfx card_static_card_static_mesh_layer_4_tri_1[];
+extern Gfx mat_card_static_card_face[];
+extern Gfx mat_revert_card_static_card_face[];
+extern Gfx mat_card_static_card_back[];
+extern Gfx mat_revert_card_static_card_back[];
+extern Gfx card_static_card_static_mesh_layer_4[];
+
+extern Gfx card_static_load_card_face_0_tex[];
+extern Gfx card_static_load_card_face_1_tex[];
+extern Gfx card_static_load_card_face_2_tex[];
+extern Gfx card_static_load_card_face_3_tex[];
+extern Gfx card_static_load_card_face_4_tex[];
+extern Gfx card_static_load_card_face_5_tex[];
+extern Gfx card_static_load_card_face_6_tex[];
+extern Gfx card_static_load_card_face_7_tex[];
+
+extern Gfx card_static_mesh_face_0[];
+extern Gfx card_static_mesh_face_1[];
+extern Gfx card_static_mesh_face_2[];
+extern Gfx card_static_mesh_face_3[];
+extern Gfx card_static_mesh_face_4[];
+extern Gfx card_static_mesh_face_5[];
+extern Gfx card_static_mesh_face_6[];
+extern Gfx card_static_mesh_face_7[];

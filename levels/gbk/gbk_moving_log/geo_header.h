@@ -1,0 +1,15 @@
+extern const GeoLayout gbk_moving_log_geo[];
+extern u8 gbk_moving_log_lll_log_end_rgba16_ci8[];
+extern u8 gbk_moving_log_lll_log_end_rgba16_pal_rgba16[];
+extern u8 gbk_moving_log_ttm_textures_05000_rgba16_ci8[];
+extern u8 gbk_moving_log_ttm_textures_05000_rgba16_pal_rgba16[];
+extern Vtx gbk_moving_log_gbk_moving_log_mesh_layer_1_vtx_cull[8];
+extern Vtx gbk_moving_log_gbk_moving_log_mesh_layer_1_vtx_0[24];
+extern Gfx gbk_moving_log_gbk_moving_log_mesh_layer_1_tri_0[];
+extern Vtx gbk_moving_log_gbk_moving_log_mesh_layer_1_vtx_1[18];
+extern Gfx gbk_moving_log_gbk_moving_log_mesh_layer_1_tri_1[];
+extern Gfx mat_gbk_moving_log_log_end_layer1[];
+extern Gfx mat_revert_gbk_moving_log_log_end_layer1[];
+extern Gfx mat_gbk_moving_log_log_bark_layer1[];
+extern Gfx mat_revert_gbk_moving_log_log_bark_layer1[];
+extern Gfx gbk_moving_log_gbk_moving_log_mesh_layer_1[];

@@ -1,0 +1,12 @@
+extern u8 b_title_dl_gold_envmap_rgba16[];
+extern u8 b_title_dl_TItleScreenEnvMap_ci8[];
+extern u8 b_title_dl_TItleScreenEnvMap_pal_rgba16[];
+extern Vtx b_title_dl_B_mesh_vtx_0[38];
+extern Gfx b_title_dl_B_mesh_tri_0[];
+extern Vtx b_title_dl_B_mesh_vtx_1[19];
+extern Gfx b_title_dl_B_mesh_tri_1[];
+extern Gfx mat_b_title_dl_Gold[];
+extern Gfx mat_revert_b_title_dl_Gold[];
+extern Gfx mat_b_title_dl_BAZR_Envmap[];
+extern Gfx mat_revert_b_title_dl_BAZR_Envmap[];
+extern Gfx b_title_dl_B_mesh[];

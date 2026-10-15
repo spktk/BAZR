@@ -1,0 +1,9 @@
+extern const GeoLayout THITiltingPlatform_geo[];
+extern u8 THITiltingPlatform_Texture0080_RGB_ci8[];
+extern u8 THITiltingPlatform_Texture0080_RGB_pal_rgba16[];
+extern Vtx THITiltingPlatform_THITiltingPlatform_mesh_layer_1_vtx_cull[8];
+extern Vtx THITiltingPlatform_THITiltingPlatform_mesh_layer_1_vtx_0[24];
+extern Gfx THITiltingPlatform_THITiltingPlatform_mesh_layer_1_tri_0[];
+extern Gfx mat_THITiltingPlatform_f3dlite_material[];
+extern Gfx mat_revert_THITiltingPlatform_f3dlite_material[];
+extern Gfx THITiltingPlatform_THITiltingPlatform_mesh_layer_1[];

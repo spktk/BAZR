@@ -1,0 +1,12 @@
+extern const GeoLayout maker_sprite_geo[];
+extern u8 maker_sprite_pigfart_rgba16[];
+extern Vtx maker_sprite_Plane_mesh_layer_4_vtx_cull[8];
+extern Vtx maker_sprite_Plane_mesh_layer_4_vtx_0[4];
+extern Gfx maker_sprite_Plane_mesh_layer_4_tri_0[];
+extern Gfx mat_maker_sprite_maker_sprite_baby[];
+extern Gfx mat_maker_sprite_maker_sprite_pig[];
+extern Gfx mat_revert_maker_sprite_maker_sprite[];
+extern Gfx maker_sprite_Plane_mesh_layer_4_baby[];
+extern Gfx maker_sprite_Plane_mesh_layer_4_pig[];
+extern Gfx maker_sprite_Plane_mesh_layer_4_musicnote[];
+extern Gfx maker_sprite_Plane_mesh_layer_4_darkswirl[];

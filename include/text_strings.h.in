@@ -1,0 +1,918 @@
+#ifndef TEXT_STRINGS_H
+#define TEXT_STRINGS_H
+
+#include "text_menu_strings.h"
+
+#if defined(PUPPYCAM)
+#define NC_CAMX_EN              _("Camera Sensitivity")
+#define NC_INVERTX_EN           _("Invert Camera")
+#define NC_CAMC_EN              _("Camera Auto Turn")
+#define NC_ANALOGUE_EN          _("Analogue Camera")
+#define NC_SCHEME_EN            _("Control Scheme")
+#define OPTION_ENABLED_EN       _("Enabled")
+#define OPTION_DISABLED_EN      _("Disabled")
+#define OPTION_SCHEME1_EN       _("Double Tap")
+#define OPTION_SCHEME2_EN       _("Single Press")
+#define OPTION_SCHEME3_EN       _("Classic")
+#define OPTION_LANGUAGE_EN      _("Language")
+#define NC_WIDE_EN              _("Widescreen")
+#define NC_HIGHLIGHT_L          _(">")
+#define NC_HIGHLIGHT_R          _("<")
+#define NC_BUTTON_EN            _("[R]: Options")
+#define NC_BUTTON2_EN           _("[R]: Return")
+#define NC_OPTION_EN            _("OPTIONS")
+
+#if MULTILANG
+#define NC_CAMX_FR              _("Sensibilite")
+#define NC_INVERTX_FR           _("Camera invertir")
+#define NC_CAMC_FR              _("Vitesse de Centrage")
+#define NC_ANALOGUE_FR          _("Camera Analogue")
+#define NC_SCHEME_FR            _("Control Scheme")
+#define OPTION_ENABLED_FR       _("Active")
+#define OPTION_DISABLED_FR      _("Desactive")
+#define OPTION_SCHEME1_FR       _("Double Tap")
+#define OPTION_SCHEME2_FR       _("Single Press")
+#define OPTION_SCHEME3_FR       _("Classic")
+#define OPTION_LANGUAGE_FR      _("Language")
+#define NC_WIDE_FR              _("Widescreen")
+#define NC_BUTTON_FR            _("[R]: Options")
+#define NC_BUTTON2_FR           _("[R]: Retournez")
+#define NC_OPTION_FR            _("OPTIONS")
+
+#define NC_CAMX_DE              _("Camera Sensitivity")
+#define NC_INVERTX_DE           _("Invert Camera")
+#define NC_CAMC_DE              _("Camera Centre Speed")
+#define NC_ANALOGUE_DE          _("Analogue Camera")
+#define NC_SCHEME_DE            _("Control Scheme")
+#define OPTION_ENABLED_DE       _("Enabled")
+#define OPTION_DISABLED_DE      _("Disabled")
+#define OPTION_SCHEME1_DE       _("Double Tap")
+#define OPTION_SCHEME2_DE       _("Single Press")
+#define OPTION_SCHEME3_DE       _("Classic")
+#define OPTION_LANGUAGE_DE      _("Language")
+#define NC_WIDE_DE              _("Widescreen")
+#define NC_BUTTON_DE            _("[R]: Options")
+#define NC_BUTTON2_DE           _("[R]: Return")
+#define NC_OPTION_DE            _("OPTIONS")
+#endif
+#endif
+
+/**
+ * Global Symbols
+ */
+#define TEXT_ZERO _("0")
+#define TEXT_COIN _("$")
+#define TEXT_STAR _("★")
+#define TEXT_COIN_X _("$×")
+#define TEXT_STAR_X _("★×")
+#define TEXT_VARIABLE_X _("×")
+#define TEXT_UNFILLED_STAR _("☆")
+
+#define TEXT_LEFT_ARROW _("<")
+#define TEXT_RIGHT_ARROW _(">")
+/** 
+ * malatro 
+ */
+#define TEXT_CHOOSE_YOUR_DECK _("Choose a Deck!")
+#define TEXT_LOCKED _("Locked!")
+
+#define TEXT_MARIO_DESCRIPTION _("The classic SM64 moveset in card form.")
+#define TEXT_LUIGI_DESCRIPTION _("Hey bro, that looks like fun, lemme try!")
+#define TEXT_TOAD_DESCRIPTION _("It's time for the Toad arc to begin!")
+#define TEXT_PEACH_DESCRIPTION _("Yeah! Peach's got it! I'll use my hover to float around!")
+#define TEXT_YOSHI_DESCRIPTION _("Yoshi yoshi!")
+#define TEXT_SONIC_DESCRIPTION _("Gotta go fast!")
+#define TEXT_BABY_DESCRIPTION _("I guess this is a little too hard for you.")
+#define TEXT_FALLOUT_DESCRIPTION _("War... War never changes.")
+#define TEXT_PIZZA_DESCRIPTION _("It's Pizza Time!")
+#define TEXT_MAY_DESCRIPTION _("Totsugeki!")
+#define TEXT_SKELETON_DESCRIPTION _("You think that's hard? Try this!")
+#define TEXT_ABC_DESCRIPTION _("Not even half A-presses will count here.")
+#define TEXT_DEMON_DESCRIPTION _("This was inevitable.")
+#define TEXT_SIMPLE_DESCRIPTION _("Shoutouts to Simpleflips")
+#define TEXT_WALKIES_DESCRIPTION _("My legs are broken")
+#define TEXT_TAS_DESCRIPTION _("Try to keep up.")
+#define TEXT_CHAOS_DESCRIPTION _("Some plumbers just want to watch the world burn.")
+#define TEXT_GOLDEN_DESCRIPTION _("Make it rain.")
+#define TEXT_BOWSER_DESCRIPTION _("I am unhinged and my love knows no bounds.")
+#define TEXT_GLASS_DESCRIPTION _("I was born with glass bones and paper skin.")
+
+#define TEXT_LUIGI_TOAD_PEACH_UNLOCK _("To unlock this deck, win a run with the Mario Deck.")
+#define TEXT_SONIC_UNLOCK _("To unlock this deck, win a run with the Toad Deck.")
+#define TEXT_BABY_UNLOCK _("To unlock this deck, rack up 10 wins or losses.")
+#define TEXT_FALLOUT_PIZZA_MAY_UNLOCK _("To unlock this deck, win 3 total runs.")
+#define TEXT_SKELETON_UNLOCK _("To unlock this deck, win 5 total runs.")
+#define TEXT_ABC_UNLOCK _("To unlock this deck, win 6 total runs.")
+#define TEXT_DEMON_UNLOCK _("To unlock this deck, win 7 total runs.")
+#define TEXT_WALKIES_UNLOCK _("To unlock this deck, win 8 total runs.")
+#define TEXT_TAS_UNLOCK _("To unlock this deck, win 9 total runs.")
+#define TEXT_GLASS_UNLOCK _("To unlock this deck, win 10 total runs.")
+#define TEXT_CHAOS_UNLOCK _("To unlock this deck, win a run with every Deck.")
+#define TEXT_SIMPLE_UNLOCK _("To unlock this deck, win a run with the Demon Deck.")
+#define TEXT_GOLDEN_UNLOCK _("To unlock this deck, have 500 coins at once.")
+#define TEXT_BOWSER_UNLOCK _("To unlock this deck, win a run with the Peach Deck.")
+#define TEXT_UNKNOWN_UNLOCK _("To unlock this deck, win a run with the ??? Deck.")
+
+#define TEXT_TOTAL_WINS _("Total Wins:")
+#define TEXT_TOTAL_LOSSES _("Total Losses:")
+
+
+/* Card Names */
+//Active
+#define TEXT_CARD_ACTIVE_JUMP _("Jump")
+#define TEXT_CARD_ACTIVE_WEAK_JUMP _("Weak Jump")
+#define TEXT_CARD_ACTIVE_TRIPLE_JUMP _("Triple Jump")
+#define TEXT_CARD_ACTIVE_SPECIAL_TRIPLE_JUMP _("Special Triple Jump")
+#define TEXT_CARD_ACTIVE_BETA_JUMP _("Beta Triple Jump")
+#define TEXT_CARD_ACTIVE_BACKFLIP_SIDEFLIP _("Backflip+Sideflip")
+#define TEXT_CARD_ACTIVE_PUNCH _("Punch")
+#define TEXT_CARD_ACTIVE_DIVE_KICK _("Dive+Kick")
+#define TEXT_CARD_ACTIVE_AIR_JUMP _("Air Jump")
+#define TEXT_CARD_ACTIVE_ROCKET_LAUNCH _("Rocket Launch")
+#define TEXT_CARD_ACTIVE_GALAXY_SPIN _("Galaxy Spin")
+#define TEXT_CARD_ACTIVE_WARP_FORWARD _("Clip")
+#define TEXT_CARD_ACTIVE_GROUND_POUND_CROUCH _("Crouch+Groundpound")
+#define TEXT_CARD_ACTIVE_LONGJUMP _("Long Jump")
+#define TEXT_CARD_ACTIVE_TOTSUGEKI _("Totsugeki")
+#define TEXT_CARD_ACTIVE_BALLOON _("Balloon")
+#define TEXT_CARD_ACTIVE_BLJ _("BLJ")
+#define TEXT_CARD_ACTIVE_THROW_BOMB _("Throw Bomb")
+#define TEXT_CARD_ACTIVE_SPAWN_TORNADO _("Tweester")
+#define TEXT_CARD_ACTIVE_CRAZY_BOX _("Crazy Box")
+#define TEXT_CARD_ACTIVE_SHELL_SPAWN _("Koopa Shell")
+#define TEXT_CARD_ACTIVE_CANNON_LAUNCH _("Cannon Launch")
+#define TEXT_CARD_ACTIVE_CLOUD_FLOWER _("Cloud Flower")
+#define TEXT_CARD_ACTIVE_UPDRAFT_WIND _("Updraft Wind")
+#define TEXT_CARD_ACTIVE_BREAKDANCE _("Breakdance")
+#define TEXT_CARD_ACTIVE_SHOULDER_BASH _("Shoulder Bash")
+#define TEXT_CARD_ACTIVE_BACKWARDS_KNOCKBACK _("Bonk")
+#define TEXT_CARD_ACTIVE_TRIP _("Trip")
+#define TEXT_CARD_ACTIVE_STUCK_IN_GROUND _("Heal in Ground")
+#define TEXT_CARD_ACTIVE_HEALTH_REFILL _("Health Refill")
+#define TEXT_CARD_ACTIVE_WING_CAP _("Wing Cap Jump")
+#define TEXT_CARD_ACTIVE_LOSE_1_HEALTH _("Lose One Health")
+#define TEXT_CARD_ACTIVE_REAL_CARD _("Four of Hearts")
+#define TEXT_CARD_ACTIVE_MYSTERY_CARD _("Mystery Card")
+#define TEXT_CARD_ACTIVE_SPHEAL _("Spheal")
+#define TEXT_CARD_ACTIVE_CHARIZARD _("Charizard")
+#define TEXT_CARD_ACTIVE_AMOONGUSS _("Amoonguss")
+#define TEXT_CARD_ACTIVE_ROCKET_JUMP_DAMAGE _("Explosive Jump")
+#define TEXT_CARD_ACTIVE_RANDOM_TELEPORT _("Random Teleport")
+#define TEXT_CARD_ACTIVE_10_COINS _("Get Ten Coins")
+#define TEXT_CARD_ACTIVE_L_LEVITATE _("Levitate")
+#define TEXT_CARD_ACTIVE_EXODIA_1 _("Right Arm of the Forbidden One")
+#define TEXT_CARD_ACTIVE_EXODIA_2 _("Left Arm of the Forbidden One")
+#define TEXT_CARD_ACTIVE_EXODIA_3 _("Right Leg of the Forbidden One")
+#define TEXT_CARD_ACTIVE_EXODIA_4 _("Left Leg of the Forbidden One")
+#define TEXT_CARD_ACTIVE_SPAWN_ARROW_LIFT _("Spawn Work Elevator")
+#define TEXT_CARD_ACTIVE_HEY_STINKY _("Hey Stinky!")
+#define TEXT_CARD_ACTIVE_FORWARD_ROLLOUT _("Rollout")
+#define TEXT_CARD_ACTIVE_RESTORE_DURABILITY _("Fix All Cards")
+#define TEXT_CARD_ACTIVE_LAUNCH_TOWARD_STAR _("Launch Towards Star")
+#define TEXT_CARD_ACTIVE_ALL_3_CAPS _("Activate All Caps")
+#define TEXT_CARD_ACTIVE_PEACH_HOVER _("Hover")
+#define TEXT_CARD_ACTIVE_LAVA_BOOST _("Lava Boost")
+#define TEXT_CARD_ACTIVE_CHUCKYA_FRIEND _("Chuckya Friend")
+#define TEXT_CARD_ACTIVE_MAGIC_MIRROR _("Warp to Spawn")
+#define TEXT_CARD_ACTIVE_THROW_FIREBALL _("Fire Flower")
+#define TEXT_CARD_ACTIVE_SUPERJUMP _("Super Jump")
+#define TEXT_CARD_ACTIVE_BUTTON_LOCK _("Button Lock")
+#define TEXT_CARD_ACTIVE_METAL_CAP _("Metal Cap")
+#define TEXT_CARD_ACTIVE_VANISH_CAP _("Vanish Cap")
+#define TEXT_CARD_ACTIVE_YOSHI_TONGUE _("Yoshi Tongue")
+#define TEXT_CARD_ACTIVE_SMW_SPIN_JUMP _("SMW Spinjump")
+
+//Passive
+#define TEXT_CARD_PASSIVE_WALLKICK _("Wallkicks")
+#define TEXT_CARD_PASSIVE_GREEN_DEMON _("Green Demon")
+#define TEXT_CARD_PASSIVE_COIN_MAGNET _("Coin Magnet")
+#define TEXT_CARD_PASSIVE_STAR_MAGNET _("Star Magnet")
+#define TEXT_CARD_PASSIVE_HEALTH_DRAIN _("Health Drain")
+#define TEXT_CARD_PASSIVE_HEALTH_REGEN _("Health Regen")
+#define TEXT_CARD_PASSIVE_SPEED_UP _("Speed Up")
+#define TEXT_CARD_PASSIVE_LUIGI_PHYSICS _("Luigi Physics")
+#define TEXT_CARD_PASSIVE_GOOMBA_ARMY _("Goomba Army")
+#define TEXT_CARD_PASSIVE_BOMB_RAIN _("Bomb Rain")
+#define TEXT_CARD_PASSIVE_MAKER_SPAM _("Mario Maker Spam")
+#define TEXT_CARD_PASSIVE_HIGH_GRAVITY _("High Gravity")
+#define TEXT_CARD_PASSIVE_LOW_GRAVITY _("Low Gravity")
+#define TEXT_CARD_PASSIVE_SPEED_DOWN _("Speed Down")
+#define TEXT_CARD_PASSIVE_INVISIBLE _("Invisible")
+#define TEXT_CARD_PASSIVE_RNG_MANIP _("RNG Manip")
+#define TEXT_CARD_PASSIVE_XBOX _("Button Swap")
+#define TEXT_CARD_PASSIVE_BUTTERY _("Buttery")
+#define TEXT_CARD_PASSIVE_REVERSE_CONTROLS _("Reverse Controls")
+#define TEXT_CARD_PASSIVE_RELEASIO _("Releasio Physics")
+#define TEXT_CARD_PASSIVE_TWIRL _("Always Twirl")
+#define TEXT_CARD_PASSIVE_DS_DPAD _("DS D-Pad")
+#define TEXT_CARD_PASSIVE_SQUISHED _("Squished")
+#define TEXT_CARD_PASSIVE_2X_COINS _("2x Coins")
+#define TEXT_CARD_PASSIVE_BLURRY_FRAMEBUFER _("No Glasses")
+#define TEXT_CARD_PASSIVE_SINE_MOVESPEED _("Sinusoidal Movespeed")
+#define TEXT_CARD_PASSIVE_BLACK_BARS _("Cinematic Mode")
+#define TEXT_CARD_PASSIVE_QUAKE_PRO _("Quake Pro FOV")
+#define TEXT_CARD_PASSIVE_GLUE_MAN _("Glue Man")
+#define TEXT_CARD_PASSIVE_HOVER_BOOTS _("Hoverboots")
+#define TEXT_CARD_PASSIVE_NO_FALL_DAMAGE _("No Fall Damage")
+#define TEXT_CARD_PASSIVE_WALKIES _("Walkies")
+#define TEXT_CARD_PASSIVE_ADVERTISING _("Pop-up Ads")
+#define TEXT_CARD_PASSIVE_SHOW_HITBOXES _("Show Hitboxes")
+#define TEXT_CARD_PASSIVE_EXODIA_5 _("Exodia the Forbidden One")
+#define TEXT_CARD_PASSIVE_HATLESS _("Hatless")
+#define TEXT_CARD_PASSIVE_BRITTLE _("Brittle")
+#define TEXT_CARD_PASSIVE_DELICATE _("Delicate")
+#define TEXT_CARD_PASSIVE_SONIC_RINGS _("Sonic Rings")
+#define TEXT_CARD_PASSIVE_PORTRAIT_MODE _("Portrait Mode")
+#define TEXT_CARD_PASSIVE_MIRROR_MODE _("Mirror Mode")
+#define TEXT_CARD_PASSIVE_DIZZY _("Dizzy")
+#define TEXT_CARD_PASSIVE_YOSHI_SHOES _("Yoshi's Shoes")
+
+//Special
+#define TEXT_CARD_SPECIAL_1_HEALTH _("Drop to One Health")
+#define TEXT_CARD_SPECIAL_UNO_SHUFFLE _("Shuffler")
+#define TEXT_CARD_SPECIAL_REPAIR_ALL_CARDS _("Repair all Cards")
+#define TEXT_CARD_SPECIAL_TEXTBOX _("Random Textbox")
+#define TEXT_CARD_SPECIAL_WHEEL_SPIN _("Spin the Wheel")
+#define TEXT_CARD_SPECIAL_URGH _("URGH!")
+#define TEXT_CARD_SPECIAL_TRIVIA _("Trivia Question")
+#define TEXT_CARD_SPECIAL_BATTLE_BUS _("Where we Droppin'?")
+#define TEXT_CARD_SPECIAL_MAD_PIANO _("Mad Piano")
+#define TEXT_CARD_SPECIAL_FOXY_JUMPSCARE _("Jumpscare")
+#define TEXT_CARD_SPECIAL_CRASH_SCREEN _("Troll")
+#define TEXT_CARD_SPECIAL_ALT_INSTRUMENTS _("Mario Choir")
+#define TEXT_CARD_SPECIAL_PIZZA_TIME _("Pizza Time")
+#define TEXT_CARD_SPECIAL_SNOWMAN_FIRING_SQUAD _("Snowman Firing Squad")
+#define TEXT_CARD_SPECIAL_3_CHUCKYA _("Chuckya Foes")
+#define TEXT_CARD_SPECIAL_PITFALL _("Pitfall")
+
+
+/* Card Descriptions*/
+#define TEXT_CARD_DESC_NONE _("So, which cards did you want to know about?")
+
+#define TEXT_CARD_DESC_ACTIVE_JUMP _("It's the good old classic Jump. You know how this one works.\nPress the button, it makes you Jump.\nHold it down, and you jump higher.")
+#define TEXT_CARD_DESC_ACTIVE_WEAK_JUMP _("Ah, Weak Jump. That one's not very good, y'know?\nIt does have its uses, though. Even a weak jump gets you high\nenough off the ground to use an Air card, grab a tree,\nthat sort of thing.")
+#define TEXT_CARD_DESC_ACTIVE_TRIPLE_JUMP _("Triple Jump is like a regular Jump, but better!\nAnd it's got an extra trick, too.\nIf you happen to have a Wing Cap,\nyou can use the Triple Jump to take flight!")
+#define TEXT_CARD_DESC_ACTIVE_SPECIAL_TRIPLE_JUMP _("Special Triple Jump is just like the regular Triple Jump,\nbut you do a sparkly little somersault bounce when you land.\nIf you're clever, you could use that little bounce to save on\nusing a Jump, yea?")
+#define TEXT_CARD_DESC_ACTIVE_BETA_JUMP _("The Beta Triple Jump is our top scientists' best recreation\nof what the famous Triple Jump might have been like in the\nlong-ago year of 1995.\nA little tip: If you're quick, you can chain an Air Action\nfrom this jump before the twirl!")
+#define TEXT_CARD_DESC_ACTIVE_BACKFLIP_SIDEFLIP _("Flipma? What's Flipma, you ask? Don't worry about it,\nthat's not important right now. What is important is that\nyou know this Card is a Backflip when you're standing\nstill, and a Sideflip when you're running fast!")
+#define TEXT_CARD_DESC_ACTIVE_PUNCH _("Punch is a classic attack for when you need to throw hands,\n but there's a little more to it than just that.\nYou can also grab and throw things with it!")
+#define TEXT_CARD_DESC_ACTIVE_DIVE_KICK _("Dive+Kick is one of those two-in-one Cards.\nIf you're moving forward with enough speed,\nyou'll do a dive instead of kicking!")
+#define TEXT_CARD_DESC_ACTIVE_AIR_JUMP _("Air Jump, huh? I mean, it's like your standard Jump,\nbut there's a catch. You can't use it on the ground,\nonly in the air, y'know? But just like a regular Jump,\nif you hold the button down, you'll jump higher!")
+#define TEXT_CARD_DESC_ACTIVE_ROCKET_LAUNCH _("Rocket Launch is a simple Card. Just shoots you into the sky.\nYou can't chain it into another Air Action,\nbut with that much height, do you really need to?")
+#define TEXT_CARD_DESC_ACTIVE_GALAXY_SPIN _("Ooh, Galaxy Spin... That one's pretty flashy, don't ya think?\nIt's a powerful attack, and a way to get a little extra\nheight in the air! Bet you could even break, like,\none of those big cork boxes with it.")
+#define TEXT_CARD_DESC_ACTIVE_WARP_FORWARD _("Clip? Now we're talking. Why bother messing about with bombs\nwhen you've got this bad boy? It'll warp you forwards in the\nway you're facing, just far enough to get you clean through\nmost walls. Just be careful what's on the other side...")
+#define TEXT_CARD_DESC_ACTIVE_GROUND_POUND_CROUCH _("Crouch? This one's kind of a three-for-one deal, you dig?\nIn the air, it's a ground pound. Powerful stuff. And on\nthe ground, it's crouching and crawling. Admittedly, a bit\nless cool, yeah. And then there's that card art... Wow...")
+#define TEXT_CARD_DESC_ACTIVE_LONGJUMP _("Long Jumps are fast and powerful, they'll get you far.\nThe only downside?\nYou can't chain them into an Air Action.")
+#define TEXT_CARD_DESC_ACTIVE_TOTSUGEKI _("Totsugeki... I think I saw this in a fighting game once.\nHold it down, and you'll soar over large gaps with ease.")
+#define TEXT_CARD_DESC_ACTIVE_BALLOON _("I recognize this Balloon... This was Tinglio's balloon...\nPoor guy didn't even make it into the casino.\nThey killed him.")
+#define TEXT_CARD_DESC_ACTIVE_BLJ _("Ooh, BLJ... It's like the classic glitch, but, well, refined,\nI guess. You can hold down the button and you'll start\nbuilding up speed, and when you let go... YAHOO! You're off!\nJust remember, it's a 『Backwards』 Long Jump.")
+#define TEXT_CARD_DESC_ACTIVE_THROW_BOMB _("Throw Bomb just, well, lets you throw a lit Bob-omb.\nSometimes high explosives are just the solution you need.")
+#define TEXT_CARD_DESC_ACTIVE_SPAWN_TORNADO _("Spawn in that crazy Tweester from Shifting Sand Land,\nand you'll be able to soar all around!\nEven better, it'll stick around, so you can keep using\nit to get as much air as you want!")
+#define TEXT_CARD_DESC_ACTIVE_CRAZY_BOX _("Grab a Crazy Box and you'll hop, skip, and BOUNCE!\nIf you can control it, you'll get a lot of height.\nAnd did you know...\nThose first couple bounces ignore dangerous floors?")
+#define TEXT_CARD_DESC_ACTIVE_SHELL_SPAWN _("Hah! Koopa Shell! I love it! Hop on a shell, shred\nthose enemies? Big fan. You should know that these shells\nare a little less durable than you might be used to.\nIf you use a card while riding, POOF! There goes your ride.")
+#define TEXT_CARD_DESC_ACTIVE_CANNON_LAUNCH _("Sure, those Bob-ombs closed off all the cannons in the stages\nand replaced them with Card Vaults.\nThat's no problem, you can bring a Cannon Launch Card\nwith you anywhere!")
+#define TEXT_CARD_DESC_ACTIVE_CLOUD_FLOWER _("With the Cloud Flower, you can do a little spin,\nand then POOF! It's your very own cloud platform!\nJust don't stand still for too long,\nthat cloud won't stick around forever.")
+#define TEXT_CARD_DESC_ACTIVE_UPDRAFT_WIND _("Woah, Updraft Wind! What a find! You can use this to float\nover just about any obstacle. The wind'll keep you floating\nabove the floor as long as you hold the button down, but it\ndoesn't last forever, so move fast before the wind runs out!")
+#define TEXT_CARD_DESC_ACTIVE_BREAKDANCE _("Breakdance works as a basic little attack.\nThough, if you use it while you're moving,\nit becomes the slightly-more-powerful slide kick!")
+#define TEXT_CARD_DESC_ACTIVE_SHOULDER_BASH _("Shoulder Bash lets you charge forwards in a super-fast attack!\nSo long as you don't let go, even fall damage can't stop you!")
+#define TEXT_CARD_DESC_ACTIVE_BACKWARDS_KNOCKBACK _("Bonk sucks.\nIt's not a good Card.\nMaybe, just maybe, you could use it like a worse Air Jump?")
+#define TEXT_CARD_DESC_ACTIVE_TRIP _("Trip? It's not great, but don't write it off entirely.\nSure, faceplanting into the ground might hurt your pride,\nbut you know who else it hurts?\nYeah. Pretty much anyone you fall on top of.")
+#define TEXT_CARD_DESC_ACTIVE_STUCK_IN_GROUND _("Heal in Ground? It's just like, you dig into the ground\nfor a little breather. It's a reliable way to heal up,\nbut kinda slow. And here's a neat little trick.\nYou could use it as a ground-pound in a pinch!")
+#define TEXT_CARD_DESC_ACTIVE_HEALTH_REFILL _("Health Refill is just a quick bit of first aid.\nOne use of this Card and you'll be healthy as can be.")
+#define TEXT_CARD_DESC_ACTIVE_WING_CAP _("Wing Cap Jump is like a one-time-use Wing Cap Kit!\nIt'll give you the wings, and a jump to take off!")
+#define TEXT_CARD_DESC_ACTIVE_LOSE_1_HEALTH _("Lose One Health hurts, but just a little bit at a time.\nCareful not to spam it if you don't have a way of healing\nyourself planned ahead.")
+#define TEXT_CARD_DESC_ACTIVE_REAL_CARD _("Wait, huh? That's not an ability card, dude.\nI don't think it does.. anything?\nWhat do you want me to say, it's just a four of hearts.\nWhere'd you even get this?")
+#define TEXT_CARD_DESC_ACTIVE_MYSTERY_CARD _("Woah... A Mystery Card... Love these things. They're, well, \nsometimes helpful. Kinda like me, y'know? Real talk, though,\nI'd say that a Mystery Card gives a good outcome...\nabout half the time.")
+#define TEXT_CARD_DESC_ACTIVE_SPHEAL _("Spheal")
+#define TEXT_CARD_DESC_ACTIVE_CHARIZARD _("Charizard")
+#define TEXT_CARD_DESC_ACTIVE_AMOONGUSS _("Amoonguss")
+#define TEXT_CARD_DESC_ACTIVE_ROCKET_JUMP_DAMAGE _("Well, Explosive Jump isn't exactly the peak of jumping\ntechnology, but it sure is cheap.\nSo there's that.")
+#define TEXT_CARD_DESC_ACTIVE_RANDOM_TELEPORT _("Random Teleport just kinda picks somewhere random, and puts\nyou there. Be careful, though, it might not always put you\nin the safest place, you what I'm saying?")
+#define TEXT_CARD_DESC_ACTIVE_10_COINS _("Get Ten Coins just instantly deposits 10 coins into your wallet.\nNo fuss, no mess, and unfortunately, no healing.")
+#define TEXT_CARD_DESC_ACTIVE_L_LEVITATE _("As long as you hold Levitate, you can just keep going up!\n Once only in the realm of cheaters,\nnow you can levitate completely legitimately!")
+#define TEXT_CARD_DESC_ACTIVE_EXODIA _("Wow. That's part of Exodia The Forbidden One! No kiddin'!\nI suppose if you can find the other four parts, and then get\nthem all in your hand at the same time...\nWell, I don't really know what happens, but it's probably good!")
+#define TEXT_CARD_DESC_ACTIVE_SPAWN_ARROW_LIFT _("You can do a little spin, and POOF!\nIt's the Work Elevator from Hazy Maze Cave!\nBe careful, though.\nIf you step off it for too long, it'll disappear.")
+#define TEXT_CARD_DESC_ACTIVE_HEY_STINKY _("Hey Stinky!\n\nI'm not gonna sugarcoat it, this Card doesn't do much.\nIt's funny, though!")
+#define TEXT_CARD_DESC_ACTIVE_FORWARD_ROLLOUT _("Rollout can actually be suprisingly useful, y'know?\nSometimes all you need is a little hop, and that's where\nRollout comes in handy. You can't grab a ledge with it, though.")
+#define TEXT_CARD_DESC_ACTIVE_RESTORE_DURABILITY _("Fix All Cards? Nice, nice. It'll fix up all the cards\nin your hand, other than itself, by up to five uses.\nThere's a Special Card like it that does a full repair,\nbut it's nice to choose which cards get fixed, y'know?")
+#define TEXT_CARD_DESC_ACTIVE_LAUNCH_TOWARD_STAR _("Launch towards Star? Seems a little too good to be true.\nIt locks on to the nearest star, so long as it's out\nin the open, but it's not super accurate. \nDon't come crying to me if it throws you off an edge.")
+#define TEXT_CARD_DESC_ACTIVE_ALL_3_CAPS _("This Card activates the Metal Cap, Vanish Cap, and Wing Cap\nall at once! You'll still need a Cannon or Triple Jump\nof some kind to fly with the Wing Cap, though.")
+#define TEXT_CARD_DESC_ACTIVE_PEACH_HOVER _("You can use Hover to maintain your height in the air for a\nlittle bit of extra value on your jumps.\nOr, you could even walk off an edge to use it jump-free!")
+#define TEXT_CARD_DESC_ACTIVE_LAVA_BOOST _("Lava Boost is a really great, really high jump!\nAs long as you don't mind your tush getting a little toasty.\nAnd it doesn't chain into Air Actions, I guess.")
+#define TEXT_CARD_DESC_ACTIVE_CHUCKYA_FRIEND _("Chuckya Friend? I love this guy. He's great.\nJust the best friend you could ask for, y'know?\n")
+#define TEXT_CARD_DESC_ACTIVE_MAGIC_MIRROR _("Warp to Spawn just brings you back to wherever you\nspawned into the level. You could probably find some\nuse for it, I guess.")
+#define TEXT_CARD_DESC_ACTIVE_THROW_FIREBALL _("Fire Flower lets you throw bouncy little fireballs!\nThey're just about as damaging as a Bob-omb, I'd say.")
+#define TEXT_CARD_DESC_ACTIVE_SUPERJUMP _("Charge up the Super Jump, and when you release, you'll fly\nstraight upwards! Just watch out for ceilings.")
+#define TEXT_CARD_DESC_ACTIVE_BUTTON_LOCK _("Oh no. No, no, no, you don't want a Button Lock card.\nIt just sits around and blocks you from using a button.\nYou're not totally screwed, though. You might be\nable to shake it off in the water or a pit, but that's risky.")
+#define TEXT_CARD_DESC_ACTIVE_METAL_CAP _("The Amazing Metal Cap! Have you heard that wearing it,\nyou won't catch fire or be hurt by enemy attacks?\nYou don't even have to breathe while wearing it!\nYou can get around underwater, and use cards down there!")
+#define TEXT_CARD_DESC_ACTIVE_VANISH_CAP _("Y'know, you might be inclined to write off the Vanish Cap.\nBut it lets you go through more walls than you might think.\nNo cage can hold you, when you've got the Vanish Cap!")
+#define TEXT_CARD_DESC_ACTIVE_YOSHI_TONGUE _("With Yoshi Tongue, you can grab all sorts of things.\nCoins? Bombs? Trees? Walls? You can lick 'em all.\nI think I saw a guy lick the shell right off a Koopa once.")
+#define TEXT_CARD_DESC_ACTIVE_SMW_SPIN_JUMP _("The SMW Spinjump is one of the most powerful attacks you\ncould ask for in your arsenal. Just about any enemy crumbles\nunder the mighty Spin Jump, even some that you can't defeat\nwith regular attacks!")
+
+//Passive
+#define TEXT_CARD_DESC_PASSIVE_WALLKICK _("What's that saying again... Wallkicks will work? I mean,\nthat about sums it up, right? With this card, you'll be able\nto wallkick, using any button! And I'll clue you in on a neat\ntrick. If you get a firstie, you can do another move midair!")
+#define TEXT_CARD_DESC_PASSIVE_GREEN_DEMON _("The Green Demon's scary, yeah. Why would you even want this?\nWell, I'll tell you why.\nYou don't.\nYou don't want this card.")
+#define TEXT_CARD_DESC_PASSIVE_COIN_MAGNET _("Coin Magnet makes building up your savings a breeze!\nAny coins nearby just fly right towards you,\neven the blue and red ones!")
+#define TEXT_CARD_DESC_PASSIVE_STAR_MAGNET _("Ah, Star Magnet? That one's real powerful, pulls stars right\nto ya, but has its limits. Only works on stars that're\nalready out in the open. And it's got a limited distance.\nI'd say about ten meters, or the length of a good Longjump.")
+#define TEXT_CARD_DESC_PASSIVE_HEALTH_DRAIN _("Health Drain makes your health slowly drain away.\nGotta stay on your toes, or it'll do you in.")
+#define TEXT_CARD_DESC_PASSIVE_HEALTH_REGEN _("Health Regen makes your health slowly fill up!\nGood for staying healthy when there's not many coins around.")
+#define TEXT_CARD_DESC_PASSIVE_SPEED_UP _("Speed Up is like Speed Down, but, well, it's the opposite.\nMakes all your movement faster.")
+#define TEXT_CARD_DESC_PASSIVE_LUIGI_PHYSICS _("Luigi Physics! Jump high, like Luigi!\nSlide around, also like Luigi!")
+#define TEXT_CARD_DESC_PASSIVE_GOOMBA_ARMY _("The Goombas are bowser's most trusted foot soldiers.\nThough, if you're lucky, you might see a Large Goomba,\nor even... the elusive Floomba.")
+#define TEXT_CARD_DESC_PASSIVE_BOMB_RAIN _("Bomb Rain is a scary one. Try to keep moving, or you'll\nget nailed by a falling Bob-omb. If you stand still, they'll\nfall closer together.")
+#define TEXT_CARD_DESC_PASSIVE_MAKER_SPAM _("Have you ever wished that every game could feel\nlike it was made by a 9 year old?\n...No?\n...Well, that's too bad.")
+#define TEXT_CARD_DESC_PASSIVE_HIGH_GRAVITY _("High Gravity makes all your jumps shorter and falls faster.\nNot a great time.")
+#define TEXT_CARD_DESC_PASSIVE_LOW_GRAVITY _("Low Gravity makes all your jumps higher and falls slower.\nIt's a great time!")
+#define TEXT_CARD_DESC_PASSIVE_SPEED_DOWN _("Speed Down is like Speed Up, but, well, it's the opposite.\nMakes all your movement slower.")
+#define TEXT_CARD_DESC_PASSIVE_INVISIBLE _("Invisibility seems like it might be helpful, at first.\nWell, it's not.\nEnemies can see you just fine.")
+#define TEXT_CARD_DESC_PASSIVE_RNG_MANIP _("RNG Manip? This one's neat. Imagine if the universe were\nrolling dice to see what happens. This card makes every last\none of those dice roll a three. That's not really a metaphor,\nby the way, it's literally three.")
+#define TEXT_CARD_DESC_PASSIVE_XBOX _("Do you ever have trouble remembering which button is [A],\nand which one's [B]? Button Swap... makes that worse.\n[Z] and [R] are also in on the 『fun』.")
+#define TEXT_CARD_DESC_PASSIVE_BUTTERY _("Buttery? I mean, if you wanna be all greasy and slippery,\ngetting slathered in butter certainly does that...\nI don't suppose anyone'll be able to grab you\nwhen you're all Buttery.")
+#define TEXT_CARD_DESC_PASSIVE_REVERSE_CONTROLS _("Everything you know is wrong.\nBlack is white, up is down, and short is long.\nYeah, but seriously, up is down, and left is right.\nReverse Controls is a rough one. Sorry.")
+#define TEXT_CARD_DESC_PASSIVE_RELEASIO _("May God have mercy on your soul.")
+#define TEXT_CARD_DESC_PASSIVE_TWIRL _("Always Twirl is not implemented")
+#define TEXT_CARD_DESC_PASSIVE_DS_DPAD _("DS D-Pad? Yikes. Hope you didn't like having precise control\nover the direction you move.\nLuigi seems to like it. Says it reminds him of home,\nor something. I dunno, man.")
+#define TEXT_CARD_DESC_PASSIVE_SQUISHED _("Squished is bad.\nYou don't move fast, you can't jump high, and you look\njust ridiculous. Like a human pancake.")
+#define TEXT_CARD_DESC_PASSIVE_2X_COINS _("Every Coin that you pick up gets doubled in value!\n...\nEconomists really hate this Passive Card.")
+#define TEXT_CARD_DESC_PASSIVE_BLURRY_FRAMEBUFER _("No Glasses just makes it kinda hard to see. Good luck reading anything.")
+#define TEXT_CARD_DESC_PASSIVE_SINE_MOVESPEED _("Sinusoidal Movespeed. Now that's a strange one.\nAll your movement follows a sine wave,\nand so you move slower... and then faster...\nand then slower again... You get the gist.")
+#define TEXT_CARD_DESC_PASSIVE_BLACK_BARS _("Cinematic Mode really gives you the classic film experience.\nBlack and white, with that real theatre widescreen...")
+#define TEXT_CARD_DESC_PASSIVE_QUAKE_PRO _("Quake Pro FOV lets you see EVERYTHING around you.\nOne hundred and ten degrees of pure, unadulterated seeing.")
+#define TEXT_CARD_DESC_PASSIVE_GLUE_MAN _("Glue Man makes your shoes all sticky, and lets you walk up\nany floor, no matter how slippery or steep!\nThat does mean you can't exactly slide, though,\neven if you want to.")
+#define TEXT_CARD_DESC_PASSIVE_HOVER_BOOTS _("That's a Primo Passive you got there, dude.\nWater? Quicksand? Lava? Not a problem!\nWhen you've got the Hoverboots, you float safely\nabove dangerous floors, and don't get hurt!")
+#define TEXT_CARD_DESC_PASSIVE_NO_FALL_DAMAGE _("No Fall Damage means you don't get hurt, no matter how far\nyou fall. Even into a bottomless pit. You'll still lose a card,\nbut at least it won't also hurt, right?")
+#define TEXT_CARD_DESC_PASSIVE_WALKIES _("Walkies? Eh, there's worse cards out there, for sure.\nI mean, you can't run, but that doesn't stop you from\nbuilding up speed in other ways, right?")
+#define TEXT_CARD_DESC_PASSIVE_ADVERTISING _("Pop-up Ads is not implemented")
+#define TEXT_CARD_DESC_PASSIVE_SHOW_HITBOXES _("If you ever find yourself blaming janky hitboxes,\n then this Passive's for you!\nIt lets you see what's a Wall, Floor, or Ceiling,\nand exactly how big every hitbox is!")
+#define TEXT_CARD_DESC_PASSIVE_HATLESS _("Without your hat, everything hurts more than normal.\nBe careful out there, ok?")
+#define TEXT_CARD_DESC_PASSIVE_BRITTLE _("The Brittle Passive weakens your bones. Watch where you leap,\nor you'll take a fall that hurts more than you'd expect.")
+#define TEXT_CARD_DESC_PASSIVE_DELICATE _("If you get hurt with the Delicate Passive, you won't\ntake damage like normal. Instead, a card'll get\ndropped from your hand, like if you fell in the water!")
+#define TEXT_CARD_DESC_PASSIVE_SONIC_RINGS _("If you get hurt with this Passive,\nyour cash is gonna spill everywhere.\nDon't dawdle, and pick it up quick,\n'cause if you get hurt without money, you're dead!")
+#define TEXT_CARD_DESC_PASSIVE_PORTRAIT_MODE _("This Passive gives you the true Mobile Gaming Experience!\n\nWhether you like it or not.")
+#define TEXT_CARD_DESC_PASSIVE_MIRROR_MODE _("See the world in a whole new way...\nOk, well, maybe not that new, but it's still different, yeah?")
+#define TEXT_CARD_DESC_PASSIVE_DIZZY _("With this Passive drawn, you'll be stumbling all over.\nMakes it feel like your control stick has a mind of its own.")
+#define TEXT_CARD_DESC_PASSIVE_YOSHI_SHOES _("What are Yoshi's shoes even made of, do ya think?\nWhatever it is, it makes any stomp on an enemy hurt more\nlike a spin jump.")
+
+//Special
+#define TEXT_CARD_DESC_SPECIAL_1_HEALTH _("Drop to One Health, well, drops you to one health.\nGroundbreaking stuff, I know.")
+#define TEXT_CARD_DESC_SPECIAL_UNO_SHUFFLE _("Shuffler? That'll mess you up, for sure. When you draw it,\nthis card just shuffles everything from your hand back\ninto your deck. Not terribly flashy, but it can screw up\nyour flow if it goes off at the wrong moment.")
+#define TEXT_CARD_DESC_SPECIAL_REPAIR_ALL_CARDS _("Repair All Cards? Nice. It'll fix up all the cards\nin your hand, back to their full uses!\nOnly problem? You don't get to choose when to use it.")
+#define TEXT_CARD_DESC_SPECIAL_TEXTBOX _("『Watch out! If you wander around here, you're liable\nto be plastered by a water bomb!』\nAhh, classic literature.\nThis Card shows you classics just like it!")
+#define TEXT_CARD_DESC_SPECIAL_WHEEL_SPIN _("Spin the Wheel is not implemented.")
+#define TEXT_CARD_DESC_SPECIAL_URGH _("Better keep on your toes with URGH! in your deck.\nWhen it's drawn, a Thwomp appears above you!\nIf you're not quick, you'll get squashed!")
+#define TEXT_CARD_DESC_SPECIAL_TRIVIA _("Trivia Question is not implemented.")
+#define TEXT_CARD_DESC_SPECIAL_BATTLE_BUS _("When this Card goes off, you'll be dropped from the sky,\nright above wherever you happen to be.")
+#define TEXT_CARD_DESC_SPECIAL_MAD_PIANO _("This baby grand can't beat the band, but it can beat you.\nJust stay away from its smashing lid and biting keys.\nWith a lot of effort, you might be able to beat the piano,\nbut is it worth it for just a blue coin?")
+#define TEXT_CARD_DESC_SPECIAL_FOXY_JUMPSCARE _("Jumpscare is not implemented.")
+#define TEXT_CARD_DESC_SPECIAL_CRASH_SCREEN _("『Troll』? I have a bad feeling about this one.\n...\nIt's... probably not that bad... Right?")
+#define TEXT_CARD_DESC_SPECIAL_ALT_INSTRUMENTS _("You have such a nice singing voice, Mario.\nIt's nice to see you use it.")
+#define TEXT_CARD_DESC_SPECIAL_PIZZA_TIME _("It's Pizza Time! Now, I won't lie, this one's kinda scary.\nWhen this card gets drawn, a timer stars, and if you don't\nget a star before it runs out, you're dead. Killed instantly.\nYou get a coin bonus for nabbing a star in Pizza Time, though!")
+#define TEXT_CARD_DESC_SPECIAL_SNOWMAN_FIRING_SQUAD _("The Snowman Firing Squad are a group of elite hitmen.\nThey move and throw much faster than a regular Mr. Blizzard,\nand you'll never know where or when they'll strike next.")
+#define TEXT_CARD_DESC_SPECIAL_3_CHUCKYA _("Beware the three Chuckya Foes.\nThey're nowhere near as nice as Chuckya Friend.")
+#define TEXT_CARD_DESC_SPECIAL_PITFALL _("When Pitfall goes off, SHWOOMP! You're gonna find yourself\nstuck headfirst in the ground below you!")
+
+
+
+
+
+#define TEXT_REROLL_COST _("$1234")
+/**
+ * Global Text
+ */
+// File Select
+#define TEXT_NEW _("NEW") // New File Text
+#define TEXT_4DASHES _("----") // Used in Score File Menu
+
+// Ingame Menu
+#define TEXT_PAUSE _("PAUSE") // Pause text, Castle Courses
+#define TEXT_HUD_CONGRATULATIONS _("CONGRATULATIONS") // Course Complete Text, Bowser Courses
+
+#define TEXT_LEVEL_NAME_BOWSER _("   BOWSER'S GAUNTLET")
+
+// Results Screen
+#define TEXT_HUD_COINS_GOT _("Coins Got")
+#define TEXT_HUD_STAR_BONUS _("Star Bonus")
+#define TEXT_HUD_TIME_BONUS _("Time Bonus")
+#define TEXT_HUD_TOTAL_COINS _("Total Coins")
+#define TEXT_HUD_TIME_SPENT _("Time Spent")
+
+#define TEXT_HUD_FINAL_COINS _("Final Coins")
+#define TEXT_HUD_COINS_SPENT _("Coins Spent")
+
+#define TEXT_TIME_SPENT_TEMPLATE _("000\'00』000") //the format that the time spent in level uses
+
+#define TEXT_HUD_STAR_BONUS_COINS _(":  20   ") //hardcoded value, no need to convert int to string if it's always the same string
+#define TEXT_COLON _(":")
+
+
+
+#define TEXT_DECK_COMPLETE _(" Complete!")
+#define TEXT_DECK_UNLOCKED _(" Unlocked!")
+
+#define TEXT_HUD_DECK_MARIO _("Mario Deck")
+#define TEXT_HUD_DECK_LUIGI _("Luigi Deck")
+#define TEXT_HUD_DECK_TOAD _("Toad Deck")
+#define TEXT_HUD_DECK_PEACH _("Peach Deck")
+#define TEXT_HUD_DECK_YOSHI _("Yoshi Deck")
+#define TEXT_HUD_DECK_SONIC _("Sonic Deck")
+#define TEXT_HUD_DECK_BABY _("Baby Deck")
+#define TEXT_HUD_DECK_FALLOUT _("Fallout Deck")
+#define TEXT_HUD_DECK_PIZZA _("Pizza Deck")
+#define TEXT_HUD_DECK_MAY _("May Deck")
+#define TEXT_HUD_DECK_SKELETON _("Skeleton Deck")
+#define TEXT_HUD_DECK_ABC _("ABC Deck")
+#define TEXT_HUD_DECK_DEMON _("Demon Deck")
+#define TEXT_HUD_DECK_SIMPLE _("Simple Deck")
+#define TEXT_HUD_DECK_WALKIES _("Walkies Deck")
+#define TEXT_HUD_DECK_TAS _("TAS Deck")
+#define TEXT_HUD_DECK_CHAOS _("Chaos Deck")
+#define TEXT_HUD_DECK_GOLDEN _("Golden Deck")
+#define TEXT_HUD_DECK_BOWSER _("Bowser Deck")
+#define TEXT_HUD_DECK_GLASS _("Glass Deck")
+
+#define TEXT_HUD_MULTIPLE_DECKS _("New Deck(s)")
+
+
+// Pause Menu
+
+#define TEXT_PAUSE_ALL _("< All >")
+#define TEXT_PAUSE_PASSIVE _("< Passive >")
+#define TEXT_PAUSE_ACTIVE _("< Active >")
+#define TEXT_PAUSE_SPECIAL _("< Special >")
+
+
+#define TEXT_PAUSE_B_BUTTON _("[B] Button")
+#define TEXT_PAUSE_A_BUTTON _("[A] Button")
+#define TEXT_PAUSE_Z_BUTTON _("[Z] Button")
+#define TEXT_PAUSE_R_BUTTON _("[R] Button")
+
+#define TEXT_PAUSE_LAMINATED _("Laminated")
+#define TEXT_PAUSE_LAMINATED_HUB _("< Laminated >")
+#define TEXT_PAUSE_DRAWN _("Drawn Card")
+
+#define TEXT_PAUSE_BGM_ON _("BGM: ON")
+#define TEXT_PAUSE_BGM_OFF _("BGM: OFF")
+
+#define TEXT_PAUSE_DECK_SIZE _("00+50 Cards")
+
+//Widescreen stuff
+#if defined(WIDE) && !defined(PUPPYCAM)
+#define TEXT_HUD_CURRENT_RATIO_43 _("Aspect Ratio: 4:3")
+#define TEXT_HUD_CURRENT_RATIO_169 _("Aspect Ratio: 16:9")
+#define TEXT_HUD_PRESS_L _("PRESS L TO SWITCH")
+#endif
+
+#if defined(VERSION_JP) || defined(VERSION_SH)
+
+/**
+ * File Select Text
+ */
+// Main Screens
+// JPHUD menu strings are defined in "text_menu_strings.h.in"
+#define TEXT_MARIO TEXT_JPHUD_MARIO // View Score Menu
+#define TEXT_SELECT_FILE TEXT_JPHUD_SELECT_FILE
+#define TEXT_CHECK_FILE TEXT_JPHUD_CHECK_FILE
+#define TEXT_COPY_FILE TEXT_JPHUD_COPY_FILE
+#define TEXT_ERASE_FILE TEXT_JPHUD_ERASE_FILE
+#define TEXT_SOUND_SELECT TEXT_JPHUD_SOUND_SELECT
+
+#define TEXT_FILE_MARIO_A _("マリオＡ")
+#define TEXT_FILE_MARIO_B _("マリオＢ")
+#define TEXT_FILE_MARIO_C _("マリオＣ")
+#define TEXT_FILE_MARIO_D _("マリオＤ")
+
+// Menu Options
+#define TEXT_SCORE _("スコア")
+#define TEXT_COPY _("コピー")
+#define TEXT_ERASE _("けす")
+
+// Sound Options
+#define TEXT_STEREO _("ステレオ")
+#define TEXT_MONO _("モノラル")
+#define TEXT_HEADSET _("ヘッドホン")
+
+// Misc Menu Text
+#define TEXT_SAVED_DATA_EXISTS _("ファイルにデータがはいってます")
+#define TEXT_NO_SAVED_DATA_EXISTS _("ファイルにデータがありません")
+
+// Inside a Menu
+#define TEXT_RETURN _("もどる")
+#define TEXT_CHECK_SCORE _("スコアをみる")
+#define TEXT_COPY_FILE_BUTTON _("ファイルコピー")
+#define TEXT_ERASE_FILE_BUTTON _("ファイルけす")
+
+// Score Menu
+#define TEXT_HI_SCORE _("ハイスコア")
+#define TEXT_MY_SCORE _("マイスコア")
+#define TEXT_SCORE_MARIO_A _("マリオＡ")
+#define TEXT_SCORE_MARIO_B _("マリオＢ")
+#define TEXT_SCORE_MARIO_C _("マリオＣ")
+#define TEXT_SCORE_MARIO_D _("マリオＤ")
+
+// Copy Menu
+#define TEXT_COPY_IT_TO_WHERE _("どこにコピーしますか？")
+#define TEXT_COPYING_COMPLETED _("コピーおわりました")
+#define TEXT_NO_FILE_TO_COPY_FROM _("からのファイルがありません")
+
+// Erase Menu
+#define TEXT_SURE _("ほんと？")
+#define TEXT_YES _("はい")
+#define TEXT_NO _("いいえ")
+#define TEXT_FILE_MARIO_A_JUST_ERASED _("マリオＡをけしました")
+
+/**
+ * Menus Text (Pause, Course Completed)
+ */
+// Main Courses
+#define TEXT_COURSE _("コース")
+#define TEXT_MYSCORE _("マイスコア")
+#define TEXT_CONTINUE _("つづけて　マリオする？")
+#define TEXT_EXIT_COURSE _("コースからでる？")
+#define TEXT_CAMERA_ANGLE_R _("Ｒボタンのカメラきりかえ")
+
+// Camera Options
+#define TEXT_LAKITU_MARIO _("ジュゲム↔マリオ")
+#define TEXT_LAKITU_STOP _("ジュゲム↔ストップ")
+#define TEXT_NORMAL_UPCLOSE _("（おすすめ）（リアル）")
+#define TEXT_NORMAL_FIXED _("（おすすめ）（とまる）")
+
+// Course Completed Misc Text
+#define TEXT_CATCH _("キャッチ！")
+#define TEXT_CLEAR _("クリア！")
+#define TEXT_HUD_HI_SCORE _("ＨＩＳＣＯＲＥ")
+
+// Save Options
+#define TEXT_SAVE_AND_CONTINUE _("セーブしてつづける？")
+#define TEXT_SAVE_AND_QUIT _("セーブしておわる？")
+#define TEXT_CONTINUE_WITHOUT_SAVING _("セーブしないでつづける？")
+
+/**
+ * Ending Peach cutscene text.
+ */
+#define TEXT_FILE_MARIO_EXCLAMATION _("マリオ！！")
+#define TEXT_POWER_STARS_RESTORED _("おしろにスターが　もどったのね")
+#define TEXT_THANKS_TO_YOU _("みんな　あなたのおかげだわ！")
+#define TEXT_THANK_YOU_MARIO _("ありがとう　マリオ")
+#define TEXT_SOMETHING_SPECIAL _("なにか　おれいをしなくちゃ・・")
+#define TEXT_LISTEN_EVERYBODY _("さあ　みんな")
+#define TEXT_LETS_HAVE_CAKE _("おいしいケーキを　やきましょう")
+#define TEXT_FOR_MARIO _("マリオの　ために・・・")
+#define TEXT_FILE_MARIO_QUESTION _("マリオ？")
+
+#endif
+
+#if defined(VERSION_US) || defined(VERSION_EU)
+
+/**
+ * File Select Text
+ */
+// Main Screens
+#define TEXT_MARIO _("MARIO") // View Score Menu
+#define TEXT_SELECT_FILE _("SELECT FILE")
+#define TEXT_CHECK_FILE _("CHECK FILE")
+#define TEXT_COPY_FILE _("COPY FILE")
+#define TEXT_ERASE_FILE _("ERASE FILE")
+#define TEXT_SOUND_SELECT _("SOUND SELECT")
+#define TEXT_FILE_MARIO_A _("MARIO A")
+#define TEXT_FILE_MARIO_B _("MARIO B")
+#define TEXT_FILE_MARIO_C _("MARIO C")
+#define TEXT_FILE_MARIO_D _("MARIO D")
+
+// Menu Options
+#define TEXT_SCORE _("SCORE")
+#define TEXT_COPY _("COPY")
+#define TEXT_ERASE _("ERASE")
+
+// Sound Options
+#define TEXT_STEREO _("STEREO")
+#define TEXT_MONO _("MONO")
+#define TEXT_HEADSET _("HEADSET")
+
+// Misc Menu Text
+#define TEXT_SAVED_DATA_EXISTS _("SAVED DATA EXITS") // Misspell
+#define TEXT_NO_SAVED_DATA_EXISTS _("NO SAVED DATA EXISTS")
+
+// Inside a Menu
+#define TEXT_RETURN _("RETURN")
+#define TEXT_CHECK_SCORE _("CHECK SCORE")
+#define TEXT_COPY_FILE_BUTTON _("COPY FILE")
+#define TEXT_ERASE_FILE_BUTTON _("ERASE FILE")
+
+// Score Menu
+#define TEXT_HI_SCORE _("HI SCORE")
+#define TEXT_MY_SCORE _("MY SCORE")
+// Score Mario Text ("☺" is the Mario face defined in the US/EU menu char table)
+#define TEXT_SCORE_MARIO_A _("☺A")
+#define TEXT_SCORE_MARIO_B _("☺B")
+#define TEXT_SCORE_MARIO_C _("☺C")
+#define TEXT_SCORE_MARIO_D _("☺D")
+
+// Copy Menu
+#define TEXT_COPY_IT_TO_WHERE _("COPY IT TO WHERE?")
+#define TEXT_COPYING_COMPLETED _("COPYING COMPLETED")
+#define TEXT_NO_FILE_TO_COPY_FROM _("NO EMPTY FILE")
+
+// Erase Menu
+#define TEXT_SURE _("SURE?")
+#define TEXT_YES _("YES")
+#define TEXT_NO _("NO")
+#define TEXT_FILE_MARIO_A_JUST_ERASED _("MARIO A JUST ERASED")
+
+/**
+ * Menus Text (Pause, Course Completed)
+ */
+// Main Courses
+#define TEXT_COURSE _("COURSE")
+#define TEXT_MYSCORE _("MYSCORE")
+#define TEXT_CONTINUE _("Continue")
+#define TEXT_EXIT_COURSE _("Forfeit ($20)")
+#define TEXT_EXIT_COURSE_ONE_LIFE _("Forfeit (1 Life)")
+#define TEXT_PAUSE_SAVE_AND_QUIT _("Save and Quit")
+#ifndef VERSION_EU // "R" text is different in EU
+#define TEXT_CAMERA_ANGLE_R _("SET CAMERA ANGLE WITH R")
+#endif
+
+// Camera Options
+#define TEXT_LAKITU_MARIO _("LAKITU + MARIO")
+#define TEXT_LAKITU_STOP _("LAKITU + STOP")
+#define TEXT_NORMAL_UPCLOSE __("Camera: Mario")
+#define TEXT_NORMAL_FIXED __("Camera: Fixed")
+
+// Course Completed Misc Text
+#define TEXT_CATCH _("CATCH")
+#define TEXT_CLEAR _("CLEAR")
+#define TEXT_HUD_HI_SCORE _("HI SCORE")
+
+// Save Options
+#define TEXT_SAVE_AND_CONTINUE _("SAVE & CONTINUE")
+#define TEXT_SAVE_AND_QUIT _("SAVE & QUIT")
+#define TEXT_CONTINUE_WITHOUT_SAVING _("CONTINUE, DON'T SAVE")
+
+/**
+ * Ending Peach cutscene text.
+ */
+#define TEXT_FILE_MARIO_EXCLAMATION _("Mario!")
+#define TEXT_POWER_STARS_RESTORED __("The power of the Stars is restored to the castle...")
+#define TEXT_THANKS_TO_YOU __("...and it's all thanks to you!")
+#define TEXT_THANK_YOU_MARIO __("Thank you, Mario!")
+#define TEXT_SOMETHING_SPECIAL __("We have to do something special for you...")
+#define TEXT_LISTEN_EVERYBODY _("Listen, everybody,")
+#define TEXT_LETS_HAVE_CAKE _("let's bake a delicious cake...")
+#define TEXT_FOR_MARIO _("...for Mario...")
+#define TEXT_FILE_MARIO_QUESTION _("Mario!")
+
+
+
+#endif
+
+
+#define TEXT_ENGLISH _("ENGLISH")
+#define TEXT_FRENCH _("FRANÇAIS")
+#define TEXT_GERMAN _("DEUTSCH")
+
+#if MULTILANG
+
+/**
+ * File Select Text
+ */
+#define TEXT_RETURN_FR _("RETOUR")
+#define TEXT_RETURN_DE _("ZURÜCK")
+
+#define TEXT_CHECK_SCORE_FR _("SCORE")
+#define TEXT_CHECK_SCORE_DE _("LEISTUNG")
+
+#define TEXT_COPY_FILE_FR _("COPIER")
+#define TEXT_COPY_FILE_DE _("KOPIEREN")
+
+#define TEXT_ERASE_FILE_FR _("EFFACER")
+#define TEXT_ERASE_FILE_DE _("LÖSCHEN")
+
+#define TEXT_SELECT_FILE_FR _("CHOISIR  FICHIER")
+#define TEXT_SELECT_FILE_DE _("WwHLE SPIEL")
+
+#define TEXT_SCORE_FR _("SCORE")
+#define TEXT_SCORE_DE _("LEISTUNG")
+
+#define TEXT_COPY_FR _("COPIER")
+#define TEXT_COPY_DE _("KOPIEREN")
+
+#define TEXT_ERASE_FR _("EFFACER")
+#define TEXT_ERASE_DE _("LÖSCHEN")
+
+#define TEXT_OPTION _("OPTION")  // new in EU
+#define TEXT_OPTION_FR _("OPTION")
+#define TEXT_OPTION_DE _("OPTIONEN")
+
+#define TEXT_CHECK_FILE_FR _("VOIR  SCORE")
+#define TEXT_CHECK_FILE_DE _("VON WELCHEM SPIEL")
+
+#define TEXT_NO_SAVED_DATA_EXISTS_FR _("AUCUNE SAUVEGARDE DISPONIBLE")
+#define TEXT_NO_SAVED_DATA_EXISTS_DE _("KEIN SPIEL VORHANDEN")
+
+#define TEXT_COPY_FILE_BUTTON_FR _("COPIER  FICHIER")
+#define TEXT_COPY_FILE_BUTTON_DE _("SPIEL KOPIEREN")
+
+#define TEXT_COPY_IT_TO_WHERE_FR _("COPIER SUR?")
+#define TEXT_COPY_IT_TO_WHERE_DE _("WOHIN KOPIEREN?")
+
+#define TEXT_COPYING_COMPLETED_FR _("COPIE ACHEVEÉ")
+#define TEXT_COPYING_COMPLETED_DE _("SPIEL KOPIERT")
+
+#define TEXT_SAVED_DATA_EXISTS_FR _("SAVEGARDE EXISTANTE")
+#define TEXT_SAVED_DATA_EXISTS_DE _("BEREITS BELEGT")
+
+#define TEXT_NO_FILE_TO_COPY_FROM_FR _("AUCUN FICHIER VIDE")
+#define TEXT_NO_FILE_TO_COPY_FROM_DE _("KEIN PLATZ VORHANDEN")
+
+#define TEXT_YES_FR _("OUI")
+#define TEXT_YES_DE _("JA")
+
+#define TEXT_NO_FR _("NON")
+#define TEXT_NO_DE _("NEIN")
+
+#define TEXT_ERASE_FILE_BUTTON_FR _("EFFACER  FICHIER")
+#define TEXT_ERASE_FILE_BUTTON_DE _("SPIEL LxSCHEN")
+
+#define TEXT_SURE_FR _("OK?")
+#define TEXT_SURE_DE _("SICHER?")
+
+#define TEXT_FILE_MARIO_A_JUST_ERASED_FR _("MARIO A EFFACÉ")
+#define TEXT_FILE_MARIO_A_JUST_ERASED_DE _("MARIO A GELÖSCHT")
+
+#define TEXT_SOUND_SELECT_FR _("SON")
+#define TEXT_SOUND_SELECT_DE _("SOUND")
+
+#define TEXT_LANGUAGE_SELECT _("LANGUAGE SELECT")  // new in EU
+#define TEXT_LANGUAGE_SELECT_FR _("SELECTION LANGUE")
+#define TEXT_LANGUAGE_SELECT_DE _("WwHLE SPRACHE")
+
+#define TEXT_STEREO_FR _("STÉRÉO")
+#define TEXT_MONO_FR _("MONO")
+#define TEXT_HEADSET_FR _("CASQUE")
+
+#define TEXT_STEREO_DE _("STEREO")
+#define TEXT_MONO_DE _("MONO")
+#define TEXT_HEADSET_DE _("PHONES")
+
+#define TEXT_HI_SCORE_FR _("MEILLEUR SCORE")
+#define TEXT_HI_SCORE_DE _("BESTLEISTUNG")
+
+#define TEXT_MY_SCORE_FR _("MON SCORE")
+#define TEXT_MY_SCORE_DE _("LEISTUNG")
+
+#define TEXT_NEW_FR _("VIDE")
+#define TEXT_NEW_DE _("FREI")
+
+
+/**
+ * Menus Text (Pause, Course Completed)
+ */
+// Main Courses
+// English, "R" text is different
+#define TEXT_CAMERA_ANGLE_R             _("SET CAMERA ANGLE WITH [R]")
+// French
+#define TEXT_COURSE_FR                  _("NIVEAU")
+#define TEXT_MY_SCORE_FR                _("MON SCORE")
+#define TEXT_CONTINUE_FR                _("CONTINUER")
+#define TEXT_EXIT_COURSE_FR             _("QUITTER NIVEAU")
+#define TEXT_CAMERA_ANGLE_R_FR          _("RÉGLAGE CAMÉRA AVEC [R]")
+// German
+#define TEXT_COURSE_DE                  _("KURS")
+#define TEXT_MY_SCORE_DE                _("LEISTUNG")
+#define TEXT_CONTINUE_DE                _("WEITER")
+#define TEXT_EXIT_COURSE_DE             _("KURS VERLASSEN")
+#define TEXT_CAMERA_ANGLE_R_DE          _("KAMERA MIT [R] VERSTELLEN")
+
+// Camera Options
+// French
+#define TEXT_NORMAL_UPCLOSE_FR          __("(NORMAL)(GROS-PLAN)")
+#define TEXT_NORMAL_FIXED_FR            __("(NORMAL)(FIXE)")
+// German
+#define TEXT_NORMAL_UPCLOSE_DE          __("(NORMAL)(WEIT-ZOOM)")
+#define TEXT_NORMAL_FIXED_DE            __("(NORMAL)(STATIV)")
+
+// Course Completed Misc Text
+// French
+#define TEXT_HUD_HI_SCORE_FR            _("MEILLEUR SCORE")
+#define TEXT_HUD_CONGRATULATIONS_FR     _("FELICITATIONS")
+// German
+#define TEXT_HUD_HI_SCORE_DE            _("BESTLEISTUNG")
+#define TEXT_HUD_CONGRATULATIONS_DE     _("GRATULATION")
+
+// Save Options
+// French
+#define TEXT_SAVE_AND_CONTINUE_FR       _("SAUVEGARDER & CONTINUER")
+#define TEXT_SAVE_AND_QUIT_FR           _("SAUVEGARDER & QUITTER")
+#define TEXT_CONTINUE_WITHOUT_SAVING_FR _("CONTINUER SANS SAUVEGARDER")
+// German
+#define TEXT_SAVE_AND_CONTINUE_DE       _("SPEICHERN & WEITER")
+#define TEXT_SAVE_AND_QUIT_DE           _("SPEICHERN & ENDE")
+#define TEXT_CONTINUE_WITHOUT_SAVING_DE _("WEITER OHNE ZU SPEICHERN")
+
+/**
+ * Ending Peach cutscene text.
+ */
+// French
+#define TEXT_POWER_STARS_RESTORED_FR _("Grâce aux étoiles, le château a retrouvé ses pouvoirs...")
+#define TEXT_THANKS_TO_YOU_FR        _("...et ceci grâce à toi!")
+#define TEXT_THANK_YOU_MARIO_FR      _("Merci, Mario!")
+#define TEXT_SOMETHING_SPECIAL_FR    _("Tu mérites une récompense...")
+#define TEXT_COME_ON_EVERYBODY_FR    _("Venez les amis...")
+#define TEXT_LETS_HAVE_CAKE_FR       _("Allons préparer un délicieux gâteau...")
+#define TEXT_FOR_MARIO_FR            _("...pour Mario...")
+// German
+#define TEXT_POWER_STARS_RESTORED_DE _("Die Macht der Sterne ruht wieder sicher im Schloss...")
+#define TEXT_THANKS_TO_YOU_DE        _("...und alles dank Deiner Hilfe!")
+#define TEXT_THANK_YOU_MARIO_DE      _("Vielen Dank, Mario!")
+#define TEXT_SOMETHING_SPECIAL_DE    _("Wir haben eine Überraschung für Dich...")
+#define TEXT_COME_ON_EVERYBODY_DE    _("Hört alle her...")
+#define TEXT_LETS_HAVE_CAKE_DE       _("Laßt uns einen leckeren Kuchen backen...")
+#define TEXT_FOR_MARIO_DE            _("...für Mario...")
+
+/**
+ * Course Table names for Score Menu Save view
+ */
+#define TEXT_MENU_BOB _(" 1 BOB-OMB BATTLEFIELD")
+#define TEXT_MENU_WF _(" 2 WHOMP'S FORTRESS")
+#define TEXT_MENU_JRB _(" 3 JOLLY ROGER BAY")
+#define TEXT_MENU_CCM _(" 4 COOL, COOL MOUNTAIN")
+#define TEXT_MENU_BBH _(" 5 BIG BOO'S HAUNT")
+#define TEXT_MENU_HMC _(" 6 HAZY MAZE CAVE")
+#define TEXT_MENU_LLL _(" 7 LETHAL LAVA LAND")
+#define TEXT_MENU_SSL _(" 8 SHIFTING SAND LAND")
+#define TEXT_MENU_DDD _(" 9 DIRE, DIRE DOCKS")
+#define TEXT_MENU_SL _("10 SNOWMAN'S LAND")
+#define TEXT_MENU_WDW _("11 WET-DRY WORLD")
+#define TEXT_MENU_TTM _("12 TALL, TALL MOUNTAIN")
+#define TEXT_MENU_THI _("13 TINY-HUGE ISLAND")
+#define TEXT_MENU_TTC _("14 TICK TOCK CLOCK")
+#define TEXT_MENU_RR _("15 RAINBOW RIDE")
+#define TEXT_MENU_GBK _("16 GOOMBOSS' BATTLE FORT")
+#define TEXT_MENU_BITDW _("   LUIGI'S CASINO")
+#define TEXT_MENU_BITFS _("   BOWSER IN THE FIRE SEA")
+#define TEXT_MENU_BITS _("   BOWSER IN THE SKY")
+#define TEXT_MENU_PSS _("   THE PRINCESS'S SECRET SLIDE")
+#define TEXT_MENU_COTMC _("   CAVERN OF THE METAL CAP")
+#define TEXT_MENU_TOTWC _("   TOWER OF THE WING CAP")
+#define TEXT_MENU_VCUTM _("   VANISH CAP UNDER THE MOAT")
+#define TEXT_MENU_WMOTR _("   WING MARIO OVER THE RAINBOW")
+#define TEXT_MENU_SA _("   THE SECRET AQUARIUM")
+#define TEXT_MENU_NONE _("")
+#define TEXT_MENU_STARS _("   CASTLE SECRET STARS")
+
+#define TEXT_MENU_BOB_FR _(" 1 BATAILLE DE BOB-OMB")
+#define TEXT_MENU_WF_FR _(" 2 FORTERESSE DE WHOMP")
+#define TEXT_MENU_JRB_FR _(" 3 BAIE DES PIRATES")
+#define TEXT_MENU_CCM_FR _(" 4 MONTAGNE GLA-GLA")
+#define TEXT_MENU_BBH_FR _(" 5 MANOIR DE BIG BOO")
+#define TEXT_MENU_HMC_FR _(" 6 CAVERNE BRUMEUSE")
+#define TEXT_MENU_LLL_FR _(" 7 LAVES FATALES")
+#define TEXT_MENU_SSL_FR _(" 8 SABLES TROP MOUVANTS")
+#define TEXT_MENU_DDD_FR _(" 9 AFFREUX BASSIN")
+#define TEXT_MENU_SL_FR _("10 CHEZ LE ROI DES NEIGES")
+#define TEXT_MENU_WDW_FR _("11 MONDE TREMPE-SECHE")
+#define TEXT_MENU_TTM_FR _("12 TROP HAUTE MONTAGNE")
+#define TEXT_MENU_THI_FR _("13 ILE GRANDS-PETITS")
+#define TEXT_MENU_TTC_FR _("14 HORLOGE TIC-TAC")
+#define TEXT_MENU_RR_FR _("15 COURSE ARC-EN-CIEL")
+#define TEXT_MENU_BITDW_FR _("   BOWSER DES TENEBRES")
+#define TEXT_MENU_BITFS_FR _("   BOWSER DES LAVES")
+#define TEXT_MENU_BITS_FR _("   BOWSER DES CIEUX")
+#define TEXT_MENU_PSS_FR _("   GLISSADE DE LA PRINCESSE")
+#define TEXT_MENU_COTMC_FR _("   MINE DES CASQUETTES-METAL")
+#define TEXT_MENU_TOTWC_FR _("   INTERRUPTEUR DE LA TOUR AILEE")
+#define TEXT_MENU_VCUTM_FR _("   INVISIBLE SOUS LES DOUVES")
+#define TEXT_MENU_WMOTR_FR _("   AU-DELA DE L'ARC-EN-CIEL")
+#define TEXT_MENU_SA_FR _("   AQUARIUM SECRET")
+#define TEXT_MENU_NONE_FR _("")
+#define TEXT_MENU_STARS_FR _("   ETOILES SECRETES")
+
+#define TEXT_MENU_BOB_DE _(" 1 BOB-OMBS BOMBENBERG")
+#define TEXT_MENU_WF_DE _(" 2 WUMMPS WUCHTWALL")
+#define TEXT_MENU_JRB_DE _(" 3 PIRATENBUCHT PANIK")
+#define TEXT_MENU_CCM_DE _(" 4 BIBBERBERG BOB")
+#define TEXT_MENU_BBH_DE _(" 5 BIG BOOS BURG")
+#define TEXT_MENU_HMC_DE _(" 6 GRÜNE GIFTGROTTE")
+#define TEXT_MENU_LLL_DE _(" 7 LAVA LAGUNE")
+#define TEXT_MENU_SSL_DE _(" 8 WOBIWABA WÜSTE")
+#define TEXT_MENU_DDD_DE _(" 9 WILDE WASSERWERFT")
+#define TEXT_MENU_SL_DE _("10 FROSTBEULEN FRUST")
+#define TEXT_MENU_WDW_DE _("11 ATLANTIS AQUARIA")
+#define TEXT_MENU_TTM_DE _("12 FLIEGENPILZ FIASKO")
+#define TEXT_MENU_THI_DE _("13 GULLIVER GUMBA")
+#define TEXT_MENU_TTC_DE _("14 TICK TACK TRAUMA")
+#define TEXT_MENU_RR_DE _("15 REGENBOGEN RASEREI")
+#define TEXT_MENU_BITDW_DE _("   BOWSERS SCHATTENWELT")
+#define TEXT_MENU_BITFS_DE _("   BOWSERS LAVASEE")
+#define TEXT_MENU_BITS_DE _("   BOWSERS LUFTSCHLOSS")
+#define TEXT_MENU_PSS_DE _("   TOADSTOOLS RUTSCHBAHN")
+#define TEXT_MENU_COTMC_DE _("   GRÜNER SCHALTERPALAST")
+#define TEXT_MENU_TOTWC_DE _("   ROTER SCHALTERPALAST")
+#define TEXT_MENU_VCUTM_DE _("   BLAUER SCHALTERPALAST")
+#define TEXT_MENU_WMOTR_DE _("   REGENBOGEN FEUERWERK")
+#define TEXT_MENU_SA_DE _("   VERSTECKTES AQUARIUM")
+#define TEXT_MENU_NONE_DE _("")
+#define TEXT_MENU_STARS_DE _("   GEHEIME STERNE")
+#endif // VERSION_EU
+
+#endif // TEXT_STRINGS_H

@@ -1,0 +1,15 @@
+extern const GeoLayout gbk_moving_tile_platform_geo[];
+extern u8 gbk_moving_tile_platform_green_wood_tiles_rgba16_ci8[];
+extern u8 gbk_moving_tile_platform_green_wood_tiles_rgba16_pal_rgba16[];
+extern u8 gbk_moving_tile_platform_dark_rock_side_rgba16_ci8[];
+extern u8 gbk_moving_tile_platform_dark_rock_side_rgba16_pal_rgba16[];
+extern Vtx gbk_moving_tile_platform_gbk_moving_tile_platform_mesh_layer_1_vtx_cull[8];
+extern Vtx gbk_moving_tile_platform_gbk_moving_tile_platform_mesh_layer_1_vtx_0[4];
+extern Gfx gbk_moving_tile_platform_gbk_moving_tile_platform_mesh_layer_1_tri_0[];
+extern Vtx gbk_moving_tile_platform_gbk_moving_tile_platform_mesh_layer_1_vtx_1[16];
+extern Gfx gbk_moving_tile_platform_gbk_moving_tile_platform_mesh_layer_1_tri_1[];
+extern Gfx mat_gbk_moving_tile_platform_green_tiles_layer1[];
+extern Gfx mat_revert_gbk_moving_tile_platform_green_tiles_layer1[];
+extern Gfx mat_gbk_moving_tile_platform_green_tiles_side_layer1[];
+extern Gfx mat_revert_gbk_moving_tile_platform_green_tiles_side_layer1[];
+extern Gfx gbk_moving_tile_platform_gbk_moving_tile_platform_mesh_layer_1[];

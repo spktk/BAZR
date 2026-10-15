@@ -1,0 +1,26 @@
+#include <ultra64.h>
+#include "sm64.h"
+#include "surface_terrains.h"
+#include "moving_texture_macros.h"
+#include "level_misc_macros.h"
+#include "macro_preset_names.h"
+#include "special_preset_names.h"
+#include "textures.h"
+#include "dialog_ids.h"
+
+#include "make_const_nonconst.h"
+
+#include "levels/gbk/tilting_square_platform/collision.inc.c"
+#include "levels/gbk/tilting_square_platform/model.inc.c"
+
+#include "levels/gbk/leveldata.inc.c"
+#include "levels/gbk/gbk_rolling_log/collision.inc.c"
+#include "levels/gbk/gbk_rolling_log/model.inc.c"
+#include "levels/gbk/gbk_chomp_gate/collision.inc.c"
+#include "levels/gbk/gbk_chomp_gate/model.inc.c"
+#include "levels/gbk/gbk_red_coin_switch_gate/collision.inc.c"
+#include "levels/gbk/gbk_red_coin_switch_gate/model.inc.c"
+#include "levels/gbk/gbk_moving_log/collision.inc.c"
+#include "levels/gbk/gbk_moving_log/model.inc.c"
+#include "levels/gbk/gbk_moving_tile_platform/collision.inc.c"
+#include "levels/gbk/gbk_moving_tile_platform/model.inc.c"

@@ -1,0 +1,5 @@
+#include "anim_idle.inc.c"
+#include "anim_talking.inc.c"
+#include "anim_wave.inc.c"
+#include "anim_Idle_to_talk.inc.c"
+#include "anim_Talk_to_idle.inc.c"

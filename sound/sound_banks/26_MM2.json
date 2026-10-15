@@ -1,0 +1,23 @@
+{
+  "date": "1996-03-19",
+  "sample_bank": "sfx_mm2",
+  "envelopes": {
+    "envelope0": [
+      [
+        1,
+        32700
+      ],
+      "hang"
+    ]
+  },
+  "instruments": {
+    "inst_aww": {
+      "release_rate": 208,
+      "envelope": "envelope0",
+      "sound": "aww"
+    }
+  },
+  "instrument_list": [
+    "inst_aww"
+  ]
+}

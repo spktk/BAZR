@@ -1,0 +1,15 @@
+extern const GeoLayout cloud_platform_geo[];
+extern u8 cloud_platform_happycloud_i8[];
+extern u8 cloud_platform_cloud_side_ia8[];
+extern Vtx cloud_platform_Cloud_visual_mesh_layer_1_vtx_cull[8];
+extern Vtx cloud_platform_Cloud_visual_mesh_layer_1_vtx_0[38];
+extern Gfx cloud_platform_Cloud_visual_mesh_layer_1_tri_0[];
+extern Vtx cloud_platform_Cloud_visual_mesh_layer_5_vtx_cull[8];
+extern Vtx cloud_platform_Cloud_visual_mesh_layer_5_vtx_0[24];
+extern Gfx cloud_platform_Cloud_visual_mesh_layer_5_tri_0[];
+extern Gfx mat_cloud_platform_cloud[];
+extern Gfx mat_revert_cloud_platform_cloud[];
+extern Gfx mat_cloud_platform_CloudEdges[];
+extern Gfx mat_revert_cloud_platform_CloudEdges[];
+extern Gfx cloud_platform_Cloud_visual_mesh_layer_1[];
+extern Gfx cloud_platform_Cloud_visual_mesh_layer_5[];

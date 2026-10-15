@@ -1,0 +1,14 @@
+extern void scroll_gbk_dl_ToxicMistVisual_005_mesh_layer_5_vtx_0();
+extern void scroll_gbk_dl_ToxicMistVisual_006_mesh_layer_5_vtx_0();
+extern void scroll_gbk_dl_ToxicMistVisual_007_mesh_layer_5_vtx_0();
+extern void scroll_gbk_dl_ToxicMistVisual_008_mesh_layer_5_vtx_0();
+extern void scroll_gbk_dl_ToxicMistVisual_009_mesh_layer_5_vtx_0();
+extern void scroll_gbk_dl_ConsoleMist_HighDetail_mesh_layer_4_vtx_0();
+extern void scroll_gbk_dl_ConsoleMist_HighDetail_001_mesh_layer_4_vtx_0();
+extern void scroll_gbk_dl_ConsoleMist_HighDetail_002_mesh_layer_4_vtx_0();
+extern void scroll_gbk_dl_ConsoleMist_HighDetail_003_mesh_layer_4_vtx_0();
+extern void scroll_gbk_dl_ConsoleMist_HighDetail_004_mesh_layer_4_vtx_0();
+extern void scroll_gbk_dl_ConsoleMist_LowDetail_mesh_layer_1_vtx_0();
+extern void scroll_gbk_dl_ConsoleMist_LowDetail_001_mesh_layer_1_vtx_0();
+extern void scroll_gbk_dl__000_r0_mesh_mesh_layer_5_vtx_0();
+extern void scroll_gbk();

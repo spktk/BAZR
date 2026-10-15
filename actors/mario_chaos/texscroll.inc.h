@@ -1,0 +1,15 @@
+extern void scroll_mario_chaos_000_offset_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_001_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_001_mesh_layer_1_vtx_1();
+extern void scroll_mario_chaos_000_displaylist_mesh_layer_1_vtx_4();
+extern void scroll_mario_chaos_000_offset_003_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_004_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_006_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_007_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_005_switch_option_left_hand_cap_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_006_switch_option_left_hand_wing_cap_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_009_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_010_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_012_mesh_layer_1_vtx_0();
+extern void scroll_mario_chaos_000_offset_013_mesh_layer_1_vtx_0();
+extern void scroll_actor_geo_mario_chaos();

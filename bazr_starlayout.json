@@ -1,0 +1,172 @@
+{
+	"$schema": "https://parallel-launcher.ca/layout/advanced-01/schema.json",
+	"format": {
+		"save_type": "EEPROM",
+		"num_slots": 1,
+		"slots_start": 0,
+		"slot_size": 424,
+		"active_bit": 31,
+		"checksum_offset": null
+	},
+	"groups": [
+		{
+			"name": "Decks Completed",
+			"side": "top",
+			"courses": [
+				{
+					"name": "Mario Deck",
+					"data": [
+						{
+							"offset": 2,
+							"mask": 32
+						}
+					]
+				},
+				{
+					"name": "Luigi Deck",
+					"data": [
+						{
+							"offset": 2,
+							"mask": 64
+						}
+					]
+				},
+				{
+					"name": "Toad Deck",
+					"data": [
+						{
+							"offset": 2,
+							"mask": 128
+						}
+					]
+				},
+				{
+					"name": "Peach Deck",
+					"data": [
+						{
+							"offset": 1,
+							"mask": 1
+						}
+					]
+				},
+				{
+					"name": "Baby Deck",
+					"data": [
+						{
+							"offset": 1,
+							"mask": 2
+						}
+					]
+				},
+				{
+					"name": "Fallout Deck",
+					"data": [
+						{
+							"offset": 1,
+							"mask": 4
+						}
+					]
+				},
+				{
+					"name": "Pizza Deck",
+					"data": [
+						{
+							"offset": 1,
+							"mask": 8
+						}
+					]
+				},
+								{
+					"name": "May Deck",
+					"data": [
+						{
+							"offset": 1,
+							"mask": 16
+						}
+					]
+				},
+				{
+					"name": "Skeleton Deck",
+					"data": [
+						{
+							"offset": 1,
+							"mask": 32
+						}
+					]
+				},
+				{
+					"name": "ABC Deck",
+					"data": [
+						{
+							"offset": 1,
+							"mask": 64
+						}
+					]
+				},
+				{
+					"name": "Demon Deck",
+					"data": [
+						{
+							"offset": 1,
+							"mask": 128
+						}
+					]
+				},
+				{
+					"name": "Simple Deck",
+					"data": [
+						{
+							"offset": 0,
+							"mask": 1
+						}
+					]
+				},
+				{
+					"name": "Walkies Deck",
+					"data": [
+						{
+							"offset": 0,
+							"mask": 2
+						}
+					]
+				},
+				{
+					"name": "Gold Deck",
+					"data": [
+						{
+							"offset": 0,
+							"mask": 4
+						}
+					]
+				},
+				{
+					"name": "Bowser Deck",
+					"data": [
+						{
+							"offset": 0,
+							"mask": 8
+						}
+					]
+				},
+				{
+					"name": "TAS Deck",
+					"data": [
+						{
+							"offset": 0,
+							"mask": 16
+						}
+					]
+				},
+				{
+					"name": "Chaos Deck",
+					"data": [
+						{
+							"offset": 0,
+							"mask": 32
+						}
+					]
+				}
+			]
+		}
+	]
+}

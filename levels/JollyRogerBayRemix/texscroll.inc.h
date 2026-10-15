@@ -1,0 +1,3 @@
+extern void scroll_JollyRogerBayRemix_dl_BaseLevelGeometry_mesh_layer_5_vtx_0();
+extern void scroll_JollyRogerBayRemix_dl_Cube_mesh_layer_5_vtx_0();
+extern void scroll_JollyRogerBayRemix();

@@ -1,0 +1,16 @@
+extern const GeoLayout velvet_rope_geo[];
+extern u8 velvet_rope_gold_envmap_rgba16[];
+extern u8 velvet_rope_velvet_rope_ci8[];
+extern u8 velvet_rope_velvet_rope_pal_rgba16[];
+extern Vtx velvet_rope_VelvetRopeVisual_mesh_layer_1_vtx_cull[8];
+extern Vtx velvet_rope_VelvetRopeVisual_mesh_layer_1_vtx_0[96];
+extern Gfx velvet_rope_VelvetRopeVisual_mesh_layer_1_tri_0[];
+extern Vtx velvet_rope_VelvetRopeVisual_mesh_layer_4_vtx_cull[8];
+extern Vtx velvet_rope_VelvetRopeVisual_mesh_layer_4_vtx_0[4];
+extern Gfx velvet_rope_VelvetRopeVisual_mesh_layer_4_tri_0[];
+extern Gfx mat_velvet_rope_Gold[];
+extern Gfx mat_revert_velvet_rope_Gold[];
+extern Gfx mat_velvet_rope_VelvetRope[];
+extern Gfx mat_revert_velvet_rope_VelvetRope[];
+extern Gfx velvet_rope_VelvetRopeVisual_mesh_layer_1[];
+extern Gfx velvet_rope_VelvetRopeVisual_mesh_layer_4[];

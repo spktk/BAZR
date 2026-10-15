@@ -1,0 +1,9 @@
+extern const GeoLayout yoshi_tongue_middle_geo[];
+extern u8 yoshi_tongue_middle_yoshi_tongue_end_ci8[];
+extern u8 yoshi_tongue_middle_yoshi_tongue_end_pal_rgba16[];
+extern Vtx yoshi_tongue_middle_yoshi_tongue_middle_mesh_layer_1_vtx_cull[8];
+extern Vtx yoshi_tongue_middle_yoshi_tongue_middle_mesh_layer_1_vtx_0[8];
+extern Gfx yoshi_tongue_middle_yoshi_tongue_middle_mesh_layer_1_tri_0[];
+extern Gfx mat_yoshi_tongue_middle_yoshi_tongue_middle[];
+extern Gfx mat_revert_yoshi_tongue_middle_yoshi_tongue_middle[];
+extern Gfx yoshi_tongue_middle_yoshi_tongue_middle_mesh_layer_1[];
