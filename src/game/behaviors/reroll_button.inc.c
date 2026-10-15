@@ -92,7 +92,7 @@ s16 reroll_pick_next_level(u8 easyLevel) {
     for (u8 i = 0; i < NUM_PLAYABLE_LEVELS; i++)
     {
         u8 level = playableLevels[rerollBag[i]];
-        if(save_file_get_course_seen(gLevelToCourseNumTable[level - 1])) {
+        if(save_file_get_course_seen(COURSE_NUM_TO_INDEX(gLevelToCourseNumTable[level - 1]))) {
             courses_seen_count++;
             continue; // This course has been seen before. Skip it.
         }
@@ -109,7 +109,7 @@ s16 reroll_pick_next_level(u8 easyLevel) {
             // If all the checks pass, this is a suitable next level to roll. Return it and we're done.
             gCurrPaintingID = rerollBag[i];
             save_file_set_painting_id(gCurrPaintingID);
-            save_file_set_course_seen(gLevelToCourseNumTable[playableLevels[rerollBag[i]] - 1]); //mark the course as seen so we won't see it again for a while.
+            save_file_set_course_seen(COURSE_NUM_TO_INDEX(gLevelToCourseNumTable[playableLevels[rerollBag[i]] - 1])); //mark the course as seen so we won't see it again for a while.
             return gCurrPaintingID;
         }
     }
@@ -117,7 +117,7 @@ s16 reroll_pick_next_level(u8 easyLevel) {
     if(courses_seen_count == NUM_PLAYABLE_LEVELS) {
         //if every course has been seen, mark all courses as unseen, reshuffle the bag, and try once more. 
         for(u8 i = 0; i < NUM_PLAYABLE_LEVELS; i++) {
-            save_file_set_course_unseen(gLevelToCourseNumTable[playableLevels[rerollBag[i]] - 1]);
+            save_file_set_course_unseen(COURSE_NUM_TO_INDEX(gLevelToCourseNumTable[playableLevels[rerollBag[i]] - 1]));
         }
         shuffle_reroll_bag();
         return reroll_pick_next_level(easyLevel);
