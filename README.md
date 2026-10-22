@@ -10,7 +10,11 @@ This repo requires BOTH a US ROM and a JP ROM in order to build. Place baserom.u
 
 This repo needs gcc in order to be able to build it. To install it, run `sudo apt install gcc-mips-linux-gnu`
 
-This is a fork of the ultrasm64 repo by CrashOveride which includes the following commonly used patches (patches marked with `*` are toggleable in the config files):
+**BAZR Credits**
+- **SpK**: Design, card art, custom stages, some programming
+- **anonymous_moose**: Programming, Title Screen, HUB, and Various Game Systems
+- **Tselynnium**: Card System, Shops, and More!
+
 
 **HackerSM64 Credits**
 - **ArcticJaguar725**: Most audio configuration and layout changes, colored ia4 text, floombas, various bugfixes, and more
