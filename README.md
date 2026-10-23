@@ -1,16 +1,22 @@
-# ![](https://i.imgur.com/CeOukzk.gif) HackerSM64 ![](https://i.imgur.com/s0LUbTo.gif)
+# ![](https://i.postimg.cc/gkNtYFN4/bazr.gif)
 
-**AFTER SHUFFLING THE CRADS, CHECK OUT THE `include/config` FOLDER BEFORE ANYTHING ELSE! THERE'S A LOT OF STUFF IN THIS REPO THAT CAN BE TOGGLED THERE.**
+BAZR, the SM64 roguelike deckbuilder, is here for your hacking needs!
 
-HackerSM64 now has a crad shuffler! https://discord.gg/brETAakcXr
+Adding and changing things is a little tricky, please check the official video guides when they're posted.
+
+This is built off of HackerSM64, whose Discord you can join here: https://discord.gg/brETAakcXr
 
 This repo requires BOTH a US ROM and a JP ROM in order to build. Place baserom.us.z64 in the repo as usual and ALSO include baserom.jp.z64.
 
 This repo needs gcc in order to be able to build it. To install it, run `sudo apt install gcc-mips-linux-gnu`
 
-This is a fork of the ultrasm64 repo by CrashOveride which includes the following commonly used patches (patches marked with `*` are toggleable in the config files):
+**BAZR Credits**
+- **SpK**: Design, card art, custom stages, some programming
+- **anonymous_moose**: Programming, Title Screen, HUB, and Various Game Systems
+- **Tselynnium**: Card System, Shops, and More!
 
-**Credits**
+
+**HackerSM64 Credits**
 - **ArcticJaguar725**: Most audio configuration and layout changes, colored ia4 text, floombas, various bugfixes, and more
 - **CowQuack**: Adjustable skybox sizes, area-specific skybox function
 - **thecozies**: Water surface types, general maintenance, and time
