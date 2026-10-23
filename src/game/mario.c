@@ -50,6 +50,8 @@
 #include "actors/cstm_t60.h"
 #include "actors/cstm_toad.h"
 #include "actors/cstm_toadette.h"
+#include "actors/cstm_sonic.h"
+#include "actors/cstm_yoshi.h"
 
 #include "card_system.h"
 #include "event.h"
@@ -83,8 +85,8 @@ const struct MarioCostumeData gMarioCostumes[21] = {
     [STARTER_BOWSER]        = COSTUME_STRUCT_ENTRY(cstm_bowser, mario_bowser_geo),
     [STARTER_GOLD]          = COSTUME_STRUCT_ENTRY(cstm_gold, mario_gold_geo),
     [STARTER_CHAOS]         = COSTUME_STRUCT_ENTRY(cstm_chaos, mario_chaos_geo),
-    [STARTER_YOSHI]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
-    [STARTER_SONIC]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
+    [STARTER_YOSHI]         = COSTUME_STRUCT_ENTRY(cstm_yoshi, mario_yoshi_geo),
+    [STARTER_SONIC]         = COSTUME_STRUCT_ENTRY(cstm_sonic, mario_sonic_geo),
     [STARTER_GLASS]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
 };
 

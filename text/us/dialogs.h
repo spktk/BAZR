@@ -749,7 +749,7 @@ to land."))
 DEFINE_DIALOG(DIALOG_065, 1, 6, 30, 200, _("\
 [B][A][Z][R] created by:\n\
 anonymous・moose\n\
-furyiousfight\n\
+Tselynnium\n\
 SpK\n\
 \n\
 \n\
