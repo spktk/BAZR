@@ -230,7 +230,7 @@ enum DecksBeaten {
     DECK_SAVE_FLAG_WON_YOSHI    = (1 << 17), /* 0x00020000 */
     DECK_SAVE_FLAG_WON_SONIC    = (1 << 18), /* 0x00040000 */
     DECK_SAVE_FLAG_WON_GLASS    = (1 << 19), /* 0x00080000 */
-    DECK_SAVE_FLAG_UNUSED_3     = (1 << 20), /* 0x00100000 */
+    DECK_SAVE_FLAG_WON_DIZZY    = (1 << 20), /* 0x00100000 */
     DECK_SAVE_FLAG_UNUSED_4     = (1 << 21), /* 0x00200000 */
     DECK_SAVE_FLAG_UNUSED_5     = (1 << 22), /* 0x00400000 */
     DECK_SAVE_FLAG_UNUSED_6     = (1 << 23), /* 0x00800000 */

@@ -55,6 +55,7 @@ ACTOR_GROUPS := \
     cstm_t60 \
     cstm_sonic \
     cstm_yoshi \
+    cstm_glass \
 
 LEVEL_FILES := $(addsuffix leveldata,$(LEVEL_DIRS))
 
@@ -185,6 +186,7 @@ $(BUILD_DIR)/actors/cstm_toadette.elf: SEGMENT_ADDRESS := 0x01000000
 $(BUILD_DIR)/actors/cstm_t60.elf: SEGMENT_ADDRESS := 0x01000000
 $(BUILD_DIR)/actors/cstm_sonic.elf: SEGMENT_ADDRESS := 0x01000000
 $(BUILD_DIR)/actors/cstm_yoshi.elf: SEGMENT_ADDRESS := 0x01000000
+$(BUILD_DIR)/actors/cstm_glass.elf: SEGMENT_ADDRESS := 0x01000000
 
 # --------------------------------------
 # Level Rules

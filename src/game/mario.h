@@ -37,7 +37,7 @@ enum MarioCostume {
 };
 
 extern enum MarioCostume gLoadedCostume;
-extern const struct MarioCostumeData gMarioCostumes[21];
+extern const struct MarioCostumeData gMarioCostumes[22];
 
 s32 is_anim_at_end(struct MarioState *m);
 s32 is_anim_past_end(struct MarioState *m);

@@ -359,6 +359,7 @@ SECTIONS
    STANDARD_OBJECTS(cstm_toadette,        0x01000000, 0x1B000000)
    STANDARD_OBJECTS(cstm_sonic,         0x01000000, 0x1B000000)
    STANDARD_OBJECTS(cstm_yoshi,         0x01000000, 0x1B000000)
+   STANDARD_OBJECTS(cstm_glass,         0x01000000, 0x1B000000)
 
    /* use segmented addressing for behaviors */
    BEGIN_SEG(behavior, 0x13000000)

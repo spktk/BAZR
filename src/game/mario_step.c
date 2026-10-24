@@ -372,7 +372,7 @@ s32 perform_ground_step(struct MarioState *m) {
 
     speedFactor += check_for_passive_count(PASSIVE_SPEED_UP) * 0.5;
     speedFactor += check_for_passive_count(PASSIVE_RELEASIO) * 0.5;
-    speedFactor -= check_for_passive_count(PASSIVE_SPEED_DOWN) * 0.5;
+    speedFactor -= check_for_passive_count(PASSIVE_SPEED_DOWN) * 0.25;
 
     if (check_for_passive(PASSIVE_SINE_MOVESPEED)){
         speedFactor *= (sinf(gAreaUpdateCounter / 60.0f) + 2.0f) * 0.5f;
@@ -779,7 +779,7 @@ s32 perform_air_step(struct MarioState *m, u32 stepArg) {
     f32 speedFactor = 1.0f;
 
     speedFactor += check_for_passive_count(PASSIVE_SPEED_UP) * 0.5;
-    speedFactor -= check_for_passive_count(PASSIVE_SPEED_DOWN) * 0.5;
+    speedFactor -= check_for_passive_count(PASSIVE_SPEED_DOWN) * 0.25;
 
     if (check_for_passive(PASSIVE_RELEASIO)){
         speedFactor = -4.0f;

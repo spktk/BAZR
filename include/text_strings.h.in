@@ -96,6 +96,7 @@
 #define TEXT_GOLDEN_DESCRIPTION _("Make it rain.")
 #define TEXT_BOWSER_DESCRIPTION _("I am unhinged and my love knows no bounds.")
 #define TEXT_GLASS_DESCRIPTION _("I was born with glass bones and paper skin.")
+#define TEXT_DIZZY_DESCRIPTION _("Oughh... I don't feel so good...")
 
 #define TEXT_LUIGI_TOAD_PEACH_UNLOCK _("To unlock this deck, win a run with the Mario Deck.")
 #define TEXT_SONIC_UNLOCK _("To unlock this deck, win a run with the Toad Deck.")
@@ -431,6 +432,7 @@
 #define TEXT_HUD_DECK_GOLDEN _("Golden Deck")
 #define TEXT_HUD_DECK_BOWSER _("Bowser Deck")
 #define TEXT_HUD_DECK_GLASS _("Glass Deck")
+#define TEXT_HUD_DECK_DIZZY _("Dizzy Deck")
 
 #define TEXT_HUD_MULTIPLE_DECKS _("New Deck(s)")
 

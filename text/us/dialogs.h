@@ -2821,10 +2821,10 @@ DEFINE_DIALOG(DIALOG_344, 1, 5, 30, 200, _("\
 Glass Deck"))
 
 DEFINE_DIALOG(DIALOG_345, 1, 5, 30, 200, _("\
-Iron Deck"))
+Dizzy Deck"))
 
 DEFINE_DIALOG(DIALOG_346, 1, 5, 30, 200, _("\
-Dizzy Deck"))
+Iron Deck"))
 
 DEFINE_DIALOG(DIALOG_347, 1, 5, 30, 200, _("\
 Wario Deck"))

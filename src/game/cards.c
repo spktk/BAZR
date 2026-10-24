@@ -171,6 +171,7 @@ const Card *Starter_Decks[] = {
     [STARTER_YOSHI] = &Starter_Yoshi,
     [STARTER_SONIC] = &Starter_Sonic,
     [STARTER_GLASS] = &Starter_Glass,
+    [STARTER_DIZZY] = &Starter_Dizzy,
 };
 
 //Dev Deck
@@ -465,6 +466,24 @@ Card Starter_Glass[13] = {
     Active_Cards[ACTIVE_CARD_DIVE_KICK],
     Active_Cards[ACTIVE_CARD_GROUND_POUND_CROUCH],
     Passive_Cards[PASSIVE_WALLKICK],
+    Active_Cards[ACTIVE_CARD_NONE],
+};
+
+Card Starter_Dizzy[15] = {
+    Passive_Cards[PASSIVE_DIZZY],
+    Passive_Cards[PASSIVE_SINE_MOVESPEED],
+    Passive_Cards[PASSIVE_XBOX],
+    Passive_Cards[PASSIVE_REVERSE_CONTROLS],
+    Passive_Cards[PASSIVE_DS_DPAD],
+    Active_Cards[ACTIVE_CARD_JUMP],
+    Active_Cards[ACTIVE_CARD_JUMP],
+    Active_Cards[ACTIVE_CARD_JUMP],
+    Active_Cards[ACTIVE_CARD_BACKFLIP_SIDEFLIP],
+    Active_Cards[ACTIVE_CARD_TRIPLE_JUMP],
+    Active_Cards[ACTIVE_CARD_LONGJUMP],
+    Active_Cards[ACTIVE_CARD_PUNCH],
+    Active_Cards[ACTIVE_CARD_DIVE_KICK],
+    Active_Cards[ACTIVE_CARD_GROUND_POUND_CROUCH],
     Active_Cards[ACTIVE_CARD_NONE],
 };
 
@@ -1074,6 +1093,7 @@ u8 text_deck_name_bowser[] = {TEXT_HUD_DECK_BOWSER};
 u8 text_deck_name_tas[] = {TEXT_HUD_DECK_TAS};
 u8 text_deck_name_chaos[] = {TEXT_HUD_DECK_CHAOS};
 u8 text_deck_name_glass[] = {TEXT_HUD_DECK_GLASS};
+u8 text_deck_name_dizzy[] = {TEXT_HUD_DECK_DIZZY};
 u8 text_deck_name_multiple[] = {TEXT_HUD_MULTIPLE_DECKS};
 
 
@@ -1098,5 +1118,6 @@ u8 *deck_name_table[] = {
     &text_deck_name_yoshi,
     &text_deck_name_sonic,
     &text_deck_name_glass,
+    &text_deck_name_dizzy,
     &text_deck_name_multiple, //multiple decks
 };

@@ -52,6 +52,7 @@
 #include "actors/cstm_toadette.h"
 #include "actors/cstm_sonic.h"
 #include "actors/cstm_yoshi.h"
+#include "actors/cstm_glass.h"
 
 #include "card_system.h"
 #include "event.h"
@@ -66,7 +67,7 @@ enum MarioCostume gLoadedCostume = COSTUME_DEFAULT;
     .marioModelGeo = (GeoLayout *) marioGeo, \
 }
 
-const struct MarioCostumeData gMarioCostumes[21] = {
+const struct MarioCostumeData gMarioCostumes[22] = {
     [STARTER_MARIO]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
     [STARTER_LUIGI]         = COSTUME_STRUCT_ENTRY(cstm_luigi, mario_luigi_geo),
     [STARTER_TOAD]          = COSTUME_STRUCT_ENTRY(cstm_toad, mario_toad_geo),
@@ -87,7 +88,8 @@ const struct MarioCostumeData gMarioCostumes[21] = {
     [STARTER_CHAOS]         = COSTUME_STRUCT_ENTRY(cstm_chaos, mario_chaos_geo),
     [STARTER_YOSHI]         = COSTUME_STRUCT_ENTRY(cstm_yoshi, mario_yoshi_geo),
     [STARTER_SONIC]         = COSTUME_STRUCT_ENTRY(cstm_sonic, mario_sonic_geo),
-    [STARTER_GLASS]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
+    [STARTER_GLASS]         = COSTUME_STRUCT_ENTRY(cstm_glass, mario_glass_geo),
+    [STARTER_DIZZY]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
 };
 
 //used to count up time until a mario maker effect happens

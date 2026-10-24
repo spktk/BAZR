@@ -377,6 +377,8 @@ ALIGNED8 const u8 deck_face_textures[] = {
 ,
 #include "textures/cards/deck_glass.rgba16.inc.c"
 ,
+#include "textures/cards/deck_dizzy.rgba16.inc.c"
+,
 #include "textures/cards/active_mystery.rgba16.inc.c" 
 ,
 };

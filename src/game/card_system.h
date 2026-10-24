@@ -151,6 +151,7 @@ enum StarterDecks {
     STARTER_YOSHI,
     STARTER_SONIC,
     STARTER_GLASS,
+    STARTER_DIZZY,
     STARTER_TEST,
     STARTER_COUNT,
 
@@ -332,6 +333,7 @@ extern Card Starter_Bowser[15];
 extern Card Starter_Sonic[14];
 extern Card Starter_Glass[13];
 extern Card Starter_Chaos[];
+extern Card Starter_Dizzy[15];
 
 extern u8 *active_card_name_table[];
 extern u8 *passive_card_name_table[];

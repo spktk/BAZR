@@ -715,6 +715,7 @@ StarterDeck starterDecks[] = {
     {DIALOG_254, STARTER_BOWSER, TRUE, FALSE},
     {DIALOG_250, STARTER_TAS, TRUE, FALSE},
     {DIALOG_344, STARTER_GLASS, TRUE, FALSE},
+    {DIALOG_345, STARTER_DIZZY, TRUE, FALSE},
     {DIALOG_251, STARTER_CHAOS, TRUE, FALSE},
     //{DIALOG_205, STARTER_TEST, TRUE, FALSE},
     {DIALOG_202, STARTER_NULL, TRUE, FALSE},
@@ -757,6 +758,7 @@ u8 Text_Chaos_Description[] = { TEXT_CHAOS_DESCRIPTION };
 u8 Text_Golden_Description[] = { TEXT_GOLDEN_DESCRIPTION };
 u8 Text_Bowser_Description[] = { TEXT_BOWSER_DESCRIPTION };
 u8 Text_Glass_Description[] = { TEXT_GLASS_DESCRIPTION };
+u8 Text_Dizzy_Description[] = {TEXT_DIZZY_DESCRIPTION};
 
 u8 Text_Total_Wins[] = { TEXT_TOTAL_WINS };
 u8 Text_Total_Losses[] = { TEXT_TOTAL_LOSSES };
@@ -892,6 +894,10 @@ void update_starter_deck_unlocks(u32 flags, u32 winCount, u32 lossCount) {
     get_starter_deck(STARTER_GLASS)->unlocked = winCount >= 10;
     get_starter_deck(STARTER_GLASS)->beaten = (flags & DECK_SAVE_FLAG_WON_GLASS) ? TRUE : FALSE;
 
+    //Dizzy Deck
+    get_starter_deck(STARTER_DIZZY)->unlocked = winCount >= 10;
+    get_starter_deck(STARTER_DIZZY)->beaten = (flags & DECK_SAVE_FLAG_WON_DIZZY) ? TRUE : FALSE;
+
     //Chaos Deck
     get_starter_deck(STARTER_CHAOS)->unlocked = 
         get_starter_deck(STARTER_MARIO)->beaten
@@ -912,7 +918,8 @@ void update_starter_deck_unlocks(u32 flags, u32 winCount, u32 lossCount) {
         && get_starter_deck(STARTER_GOLD)->beaten
         && get_starter_deck(STARTER_BOWSER)->beaten
         && get_starter_deck(STARTER_TAS)->beaten
-        && get_starter_deck(STARTER_GLASS)->beaten; //unlocked after winning all other decks
+        && get_starter_deck(STARTER_GLASS)->beaten
+        && get_starter_deck(STARTER_DIZZY)->beaten; //unlocked after winning all other decks
     
     get_starter_deck(STARTER_CHAOS)->beaten = (flags & DECK_SAVE_FLAG_WON_CHAOS) ? TRUE : FALSE;
 }
@@ -994,6 +1001,10 @@ void update_starter_deck_unlocks_razzbazz(u32 flags, u32 winCount, u32 lossCount
      //Glass Deck
     get_starter_deck(STARTER_GLASS)->unlocked = TRUE;
     get_starter_deck(STARTER_GLASS)->beaten = (flags & DECK_SAVE_FLAG_WON_GLASS) ? TRUE : FALSE;
+
+    //Dizzy Deck
+    get_starter_deck(STARTER_DIZZY)->unlocked = TRUE;
+    get_starter_deck(STARTER_DIZZY)->beaten = (flags & DECK_SAVE_FLAG_WON_DIZZY) ? TRUE : FALSE;
 
     //Chaos Deck
     get_starter_deck(STARTER_CHAOS)->unlocked = TRUE;
@@ -1418,6 +1429,13 @@ void render_starter_deck_menu(s16 screenX, s16 screenY) {
         case STARTER_GLASS:
             if (deckBuffer[3].unlocked) {
                 print_generic_string(0, 0, Text_Glass_Description);
+            } else {
+                print_generic_string(0, 0, Text_Glass_Unlock);
+            }
+            break;
+        case STARTER_DIZZY:
+            if (deckBuffer[3].unlocked) {
+                print_generic_string(0, 0, Text_Dizzy_Description);
             } else {
                 print_generic_string(0, 0, Text_Glass_Unlock);
             }
@@ -2429,6 +2447,11 @@ Bool8 check_perma_passives(u8 id, Card cardToCheck){
             break; 
         case STARTER_GLASS:
             if (cardToCheck.enum_id == PASSIVE_BRITTLE || cardToCheck.enum_id == PASSIVE_DELICATE) {
+                return TRUE;
+            }
+            break;
+        case STARTER_DIZZY:
+            if (cardToCheck.enum_id == PASSIVE_DIZZY || cardToCheck.enum_id == PASSIVE_SINE_MOVESPEED) {
                 return TRUE;
             }
             break;
