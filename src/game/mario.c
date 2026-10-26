@@ -53,6 +53,7 @@
 #include "actors/cstm_sonic.h"
 #include "actors/cstm_yoshi.h"
 #include "actors/cstm_glass.h"
+#include "actors/cstm_dizzy.h"
 
 #include "card_system.h"
 #include "event.h"
@@ -89,7 +90,7 @@ const struct MarioCostumeData gMarioCostumes[22] = {
     [STARTER_YOSHI]         = COSTUME_STRUCT_ENTRY(cstm_yoshi, mario_yoshi_geo),
     [STARTER_SONIC]         = COSTUME_STRUCT_ENTRY(cstm_sonic, mario_sonic_geo),
     [STARTER_GLASS]         = COSTUME_STRUCT_ENTRY(cstm_glass, mario_glass_geo),
-    [STARTER_DIZZY]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
+    [STARTER_DIZZY]         = COSTUME_STRUCT_ENTRY(cstm_dizzy, mario_dizzy_geo),
 };
 
 //used to count up time until a mario maker effect happens
