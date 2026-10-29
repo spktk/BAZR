@@ -64,49 +64,49 @@ const GeoLayout mario_wario_left_hand_wing_cap_armature[] = {
 const GeoLayout mario_wario_geo_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_1),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_2[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_3[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_4[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_5[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_6[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_7[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_7),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
@@ -162,49 +162,49 @@ const GeoLayout mario_wario_geo_opt_7_1[] = {
 const GeoLayout mario_wario_geo_opt_1_2_opt_1_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_1),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_1_2_opt_1_opt_2[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_1_2_opt_1_opt_3[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_1_2_opt_1_opt_4[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_1_2_opt_1_opt_5[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_1_2_opt_1_opt_6[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_1_2_opt_1_opt_7[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_7),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
@@ -464,49 +464,49 @@ const GeoLayout mario_wario_geo_opt_1_2[] = {
 const GeoLayout mario_wario_geo_opt_2_2_opt_2_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_2_2_opt_2_opt_2[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_2_2_opt_2_opt_3[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_2_2_opt_2_opt_4[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_2_2_opt_2_opt_5[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_2_2_opt_2_opt_6[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_2_2_opt_2_opt_7[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
@@ -646,7 +646,7 @@ const GeoLayout mario_wario_geo_opt_2_2[] = {
 										GEO_OPEN_NODE(),
 											GEO_NODE_START(),
 											GEO_OPEN_NODE(),
-												GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+												GEO_DISPLAY_LIST(LAYER_OPAQUE, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 											GEO_CLOSE_NODE(),
 											GEO_BRANCH(1, mario_wario_geo_opt_2_2_opt_2_opt_1),
 											GEO_BRANCH(1, mario_wario_geo_opt_2_2_opt_2_opt_2),
@@ -766,49 +766,49 @@ const GeoLayout mario_wario_geo_opt_2_2[] = {
 const GeoLayout mario_wario_geo_opt_3_2_opt_3_opt_1[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_3_2_opt_3_opt_2[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_3_2_opt_3_opt_3[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_3_2_opt_3_opt_4[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_3_2_opt_3_opt_5[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_3_2_opt_3_opt_6[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
 const GeoLayout mario_wario_geo_opt_3_2_opt_3_opt_7[] = {
 	GEO_NODE_START(),
 	GEO_OPEN_NODE(),
-		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+		GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 	GEO_CLOSE_NODE(),
 	GEO_RETURN(),
 };
@@ -948,7 +948,7 @@ const GeoLayout mario_wario_geo_opt_3_2[] = {
 										GEO_OPEN_NODE(),
 											GEO_NODE_START(),
 											GEO_OPEN_NODE(),
-												GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2),
+												GEO_DISPLAY_LIST(LAYER_TRANSPARENT, mario_wario_000_displaylist_mesh_layer_1_opt_2_0),
 											GEO_CLOSE_NODE(),
 											GEO_BRANCH(1, mario_wario_geo_opt_3_2_opt_3_opt_1),
 											GEO_BRANCH(1, mario_wario_geo_opt_3_2_opt_3_opt_2),
