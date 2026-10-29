@@ -153,6 +153,7 @@ enum StarterDecks {
     STARTER_GLASS,
     STARTER_DIZZY,
     STARTER_WARIO,
+    STARTER_BOMB,
     STARTER_TEST,
     STARTER_COUNT,
 
@@ -272,7 +273,7 @@ enum PassiveCardIDS {
     PASSIVE_MIRROR_MODE,
     PASSIVE_DIZZY,
     PASSIVE_YOSHI_SHOES,
-
+    PASSIVE_BOMB_JACKET,
     PASSIVE_MAX
 };
 
@@ -337,6 +338,7 @@ extern Card Starter_Glass[13];
 extern Card Starter_Chaos[];
 extern Card Starter_Dizzy[15];
 extern Card Starter_Wario[13];
+extern Card Starter_Bomb[12];
 
 extern u8 *active_card_name_table[];
 extern u8 *passive_card_name_table[];

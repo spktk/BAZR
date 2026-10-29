@@ -183,12 +183,12 @@ enum SaveProgressFlags {
     SAVE_FLAG_IS_IN_LEVEL            = (1 <<  5), /* 0x00000020 */
     SAVE_FLAG_COLLECTED_BOWSER_KEY   = (1 <<  6), /* 0x00000040 */
     SAVE_FLAG_GOT_999_COINS          = (1 <<  7), /* 0x00000080 */
-    SAVE_FLAG_UNUSED_1               = (1 <<  8), /* 0x00000100 */
-    SAVE_FLAG_UNUSED_2               = (1 <<  9), /* 0x00000200 */
-    SAVE_FLAG_UNUSED_3               = (1 << 10), /* 0x00000400 */
-    SAVE_FLAG_UNUSED_4               = (1 << 11), /* 0x00000800 */
-    SAVE_FLAG_UNUSED_5               = (1 << 12), /* 0x00001000 */
-    SAVE_FLAG_UNUSED_6               = (1 << 13), /* 0x00002000 */
+    SAVE_FLAG_BEAT_KB                = (1 <<  8), /* 0x00000100 */
+    SAVE_FLAG_BEAT_KW                = (1 <<  9), /* 0x00000200 */
+    SAVE_FLAG_BEAT_BB                = (1 << 10), /* 0x00000400 */
+    SAVE_FLAG_BEAT_ER                = (1 << 11), /* 0x00000800 */
+    SAVE_FLAG_BEAT_WG                = (1 << 12), /* 0x00001000 */
+    SAVE_FLAG_PERFECT_RUN            = (1 << 13), /* 0x00002000 */
     SAVE_FLAG_UNUSED_7               = (1 << 14), /* 0x00004000 */
     SAVE_FLAG_UNUSED_8               = (1 << 15), /* 0x00008000 */
     SAVE_FLAG_UNUSED_9               = (1 << 16), /* 0x00010000 */
@@ -232,7 +232,7 @@ enum DecksBeaten {
     DECK_SAVE_FLAG_WON_GLASS    = (1 << 19), /* 0x00080000 */
     DECK_SAVE_FLAG_WON_DIZZY    = (1 << 20), /* 0x00100000 */
     DECK_SAVE_FLAG_WON_WARIO    = (1 << 21), /* 0x00200000 */
-    DECK_SAVE_FLAG_UNUSED_5     = (1 << 22), /* 0x00400000 */
+    DECK_SAVE_FLAG_WON_BOMB     = (1 << 22), /* 0x00400000 */
     DECK_SAVE_FLAG_UNUSED_6     = (1 << 23), /* 0x00800000 */
     DECK_SAVE_FLAG_UNUSED_7     = (1 << 24), /* 0x01000000 */
     DECK_SAVE_FLAG_UNUSED_8     = (1 << 25), /* 0x02000000 */

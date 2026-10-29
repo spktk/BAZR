@@ -98,6 +98,7 @@
 #define TEXT_GLASS_DESCRIPTION _("I was born with glass bones and paper skin.")
 #define TEXT_DIZZY_DESCRIPTION _("Oughh... I don't feel so good...")
 #define TEXT_WARIO_DESCRIPTION _("I'm-a gonna win! WAH HAH HAH!")
+#define TEXT_BOMB_DESCRIPTION _("This time, you'll be the one blowing up, Mario!")
 
 #define TEXT_LUIGI_TOAD_PEACH_UNLOCK _("To unlock this deck, win a run with the Mario Deck.")
 #define TEXT_SONIC_UNLOCK _("To unlock this deck, win a run with the Toad Deck.")
@@ -115,6 +116,7 @@
 #define TEXT_BOWSER_UNLOCK _("To unlock this deck, win a run with the Peach Deck.")
 #define TEXT_UNKNOWN_UNLOCK _("To unlock this deck, win a run with the ??? Deck.")
 #define TEXT_WARIO_UNLOCK _("To unlock this deck, win a run with the Pizza Deck.")
+#define TEXT_BOMB_UNLOCK _("To unlock this deck, beat every boss at least once.")
 
 #define TEXT_TOTAL_WINS _("Total Wins:")
 #define TEXT_TOTAL_LOSSES _("Total Losses:")
@@ -231,6 +233,7 @@
 #define TEXT_CARD_PASSIVE_MIRROR_MODE _("Mirror Mode")
 #define TEXT_CARD_PASSIVE_DIZZY _("Dizzy")
 #define TEXT_CARD_PASSIVE_YOSHI_SHOES _("Yoshi's Shoes")
+#define TEXT_CARD_PASSIVE_BOMB_JACKET _("Bomb Jacket")
 
 //Special
 #define TEXT_CARD_SPECIAL_1_HEALTH _("Drop to One Health")
@@ -359,6 +362,7 @@
 #define TEXT_CARD_DESC_PASSIVE_MIRROR_MODE _("See the world in a whole new way...\nOk, well, maybe not that new, but it's still different, yeah?")
 #define TEXT_CARD_DESC_PASSIVE_DIZZY _("With this Passive drawn, you'll be stumbling all over.\nMakes it feel like your control stick has a mind of its own.")
 #define TEXT_CARD_DESC_PASSIVE_YOSHI_SHOES _("What are Yoshi's shoes even made of, do ya think?\nWhatever it is, it makes any stomp on an enemy hurt more\nlike a spin jump, and you can fall farther!")
+#define TEXT_CARD_DESC_PASSIVE_BOMB_JACKET _("Cool guys don't look at explosions, right?\nWell with this card, you won't need to worry about explosions at\nall! In fact, most projectiles won't bother you!")
 
 //Special
 #define TEXT_CARD_DESC_SPECIAL_1_HEALTH _("Drop to One Health, well, drops you to one health.\nGroundbreaking stuff, I know.")
@@ -438,6 +442,7 @@
 #define TEXT_HUD_DECK_GLASS _("Glass Deck")
 #define TEXT_HUD_DECK_DIZZY _("Dizzy Deck")
 #define TEXT_HUD_DECK_WARIO _("Wario Deck")
+#define TEXT_HUD_DECK_BOMB _("King Bob-omb Deck")
 
 #define TEXT_HUD_MULTIPLE_DECKS _("New Deck(s)")
 

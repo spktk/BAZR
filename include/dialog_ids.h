@@ -351,6 +351,7 @@ enum DialogId {
     DIALOG_345,
     DIALOG_346,
     DIALOG_347,
+    DIALOG_348,
     DIALOG_COUNT
 };
 

@@ -227,6 +227,8 @@ ALIGNED8 const u8 passive_card_face_textures[] = {
 ,
 #include "textures/cards/passive_yoshi_shoes.rgba16.inc.c" //PASSIVE_YOSHI_SHOES
 ,
+#include "textures/cards/passive_bomb_jacket.rgba16.inc.c" //PASSIVE_BOMB_JACKET
+,
 };
 //more passive textures to come
 
@@ -324,14 +326,6 @@ ALIGNED8 const u8 selectable_painting_textures[] = {
 ,
 #include "actors/amp/painting_thi_bottom.rgba16.inc.c"
 ,
-#include "actors/amp/painting_gbk_top.rgba16.inc.c"
-,
-#include "actors/amp/painting_gbk_bottom.rgba16.inc.c"
-,
-#include "actors/amp/painting_dddr_top.rgba16.inc.c"
-,
-#include "actors/amp/painting_dddr_bottom.rgba16.inc.c"
-,
 #include "actors/amp/painting_bowser_top.rgba16.inc.c"
 ,
 #include "actors/amp/painting_bowser_bottom.rgba16.inc.c"
@@ -382,6 +376,8 @@ ALIGNED8 const u8 deck_face_textures[] = {
 #include "textures/cards/deck_dizzy.rgba16.inc.c"
 ,
 #include "textures/cards/deck_wario.rgba16.inc.c"
+,
+#include "textures/cards/deck_bomb.rgba16.inc.c"
 ,
 #include "textures/cards/active_mystery.rgba16.inc.c" 
 ,

@@ -55,6 +55,7 @@
 #include "actors/cstm_glass.h"
 #include "actors/cstm_dizzy.h"
 #include "actors/cstm_wario.h"
+#include "actors/cstm_bomb.h"
 
 #include "card_system.h"
 #include "event.h"
@@ -69,7 +70,7 @@ enum MarioCostume gLoadedCostume = COSTUME_DEFAULT;
     .marioModelGeo = (GeoLayout *) marioGeo, \
 }
 
-const struct MarioCostumeData gMarioCostumes[23] = {
+const struct MarioCostumeData gMarioCostumes[24] = {
     [STARTER_MARIO]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
     [STARTER_LUIGI]         = COSTUME_STRUCT_ENTRY(cstm_luigi, mario_luigi_geo),
     [STARTER_TOAD]          = COSTUME_STRUCT_ENTRY(cstm_toad, mario_toad_geo),
@@ -93,6 +94,7 @@ const struct MarioCostumeData gMarioCostumes[23] = {
     [STARTER_GLASS]         = COSTUME_STRUCT_ENTRY(cstm_glass, mario_glass_geo),
     [STARTER_DIZZY]         = COSTUME_STRUCT_ENTRY(cstm_dizzy, mario_dizzy_geo),
     [STARTER_WARIO]         = COSTUME_STRUCT_ENTRY(cstm_wario, mario_wario_geo),
+    [STARTER_BOMB]          = COSTUME_STRUCT_ENTRY(cstm_bomb, mario_bomb_geo),
 };
 
 //used to count up time until a mario maker effect happens
@@ -1994,8 +1996,10 @@ u32 set_mario_action_from_card(struct MarioState *m, u32 enum_id, u8 activatedSl
 
         //doesn't hurt if you have metal cap
         if(!(m->flags & MARIO_METAL_CAP)) {
-            m->hurtCounter += 8;
-            m->invincTimer = 30; //add invincibility frames
+            if (!(check_for_passive(PASSIVE_BOMB_JACKET))){
+                m->hurtCounter += 8;
+                m->invincTimer = 30; //add invincibility frames
+            }
         }
         
         m->vel[1] = 60.0f;

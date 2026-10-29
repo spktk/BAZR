@@ -248,6 +248,7 @@ void whomp_die(void) {
             cur_obj_shake_screen(SHAKE_POS_SMALL);
             o->oPosY += 100.0f;
             spawn_default_star(0.0f, 250.0f, 0.0f);
+            save_file_set_flags(SAVE_FLAG_BEAT_KW);
             cur_obj_play_sound_2(SOUND_OBJ_KING_WHOMP_DEATH);
             o->oAction = 9;
         }

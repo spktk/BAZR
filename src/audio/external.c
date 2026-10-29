@@ -120,7 +120,7 @@ u8 sDialogSpeaker[] = {
     /*31*/ _,     _,     _,     _,     _,     _,     _,     _,     _,     _,
     /*32*/ YOSHI, UKIKI, _,     KOOPA, _,     _,     _,     TUXIE, BOO,   _,
     /*33*/ _,     KBOMB, KOOPA, KOOPA, GRUNT, _,     _,     _,     _,     _,
-    /*34*/ _,     _,     _,     _,     _,     _,     _,     _,//     _,     _,
+    /*34*/ _,     _,     _,     _,     _,     _,     _,     _,     _,//     _,
 };
 #undef _
 STATIC_ASSERT(ARRAY_COUNT(sDialogSpeaker) == DIALOG_COUNT,

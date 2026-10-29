@@ -42,6 +42,7 @@ enum MarioCostume {
     COSTUME_GLASS,
     COSTUME_DIZZY,
     COSTUME_WARIO,
+    COSTUME_BOMB,
     COSTUME_TEST,
     COSTUME_COUNT
 };

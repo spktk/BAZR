@@ -362,6 +362,7 @@ SECTIONS
    STANDARD_OBJECTS(cstm_glass,         0x01000000, 0x1B000000)
    STANDARD_OBJECTS(cstm_dizzy,         0x01000000, 0x1B000000)
    STANDARD_OBJECTS(cstm_wario,         0x01000000, 0x1B000000)
+   STANDARD_OBJECTS(cstm_bomb,         0x01000000, 0x1B000000)
 
    /* use segmented addressing for behaviors */
    BEGIN_SEG(behavior, 0x13000000)

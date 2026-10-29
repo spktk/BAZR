@@ -2827,4 +2827,7 @@ DEFINE_DIALOG(DIALOG_346, 1, 5, 30, 200, _("\
 Wario Deck"))
 
 DEFINE_DIALOG(DIALOG_347, 1, 5, 30, 200, _("\
+King Bob-omb Deck"))
+
+DEFINE_DIALOG(DIALOG_348, 1, 5, 30, 200, _("\
 Iron Deck"))

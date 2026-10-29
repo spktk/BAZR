@@ -229,6 +229,8 @@ void king_bobomb_act_death(void) { // act 7
 
         o->oAction = KING_BOBOMB_ACT_STOP_MUSIC;
     }
+
+    save_file_set_flags(SAVE_FLAG_BEAT_KB);
 }
 
 void king_bobomb_act_stop_music(void) { // act 8

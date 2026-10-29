@@ -126,6 +126,7 @@ const Card Passive_Cards[PASSIVE_MAX] = {
     [PASSIVE_MIRROR_MODE] =             {TYPE_PASSIVE, PASSIVE_MIRROR_MODE, 1, 1, FLAG_CARD_EMU_ONLY, -35},
     [PASSIVE_DIZZY] =                   {TYPE_PASSIVE, PASSIVE_DIZZY, 1, 1, FLAG_CARD_NONE, -40},
     [PASSIVE_YOSHI_SHOES] =             {TYPE_PASSIVE, PASSIVE_YOSHI_SHOES, 1, 1, FLAG_CARD_NONE, 32},
+    [PASSIVE_BOMB_JACKET] =             {TYPE_PASSIVE, PASSIVE_BOMB_JACKET, 1, 1, FLAG_CARD_NONE, 25},
 };
 
 //Special Cards
@@ -174,6 +175,7 @@ const Card *Starter_Decks[] = {
     [STARTER_GLASS] = &Starter_Glass,
     [STARTER_DIZZY] = &Starter_Dizzy,
     [STARTER_WARIO] = &Starter_Wario,
+    [STARTER_BOMB] = &Starter_Bomb,
 };
 
 //Dev Deck
@@ -502,6 +504,21 @@ Card Starter_Dizzy[15] = {
     Active_Cards[ACTIVE_CARD_NONE],
 };
 
+Card Starter_Bomb[12] = {
+    Active_Cards[ACTIVE_CARD_THROW_BOMB],
+    Active_Cards[ACTIVE_CARD_THROW_BOMB],
+    Active_Cards[ACTIVE_CARD_GROUND_POUND_CROUCH],
+    Active_Cards[ACTIVE_CARD_ROCKET_JUMP_DAMAGE],
+    Active_Cards[ACTIVE_CARD_ROCKET_JUMP_DAMAGE],
+    Active_Cards[ACTIVE_CARD_BULLET_BILL],
+    Active_Cards[ACTIVE_CARD_CANNON_LAUNCH],
+    Active_Cards[ACTIVE_CARD_WEAK_JUMP],
+    Active_Cards[ACTIVE_CARD_WEAK_JUMP],
+    Passive_Cards[PASSIVE_BOMB_RAIN],
+    Passive_Cards[PASSIVE_BOMB_JACKET],
+    Active_Cards[ACTIVE_CARD_NONE],
+};
+
 //this is 50 fucking cards...
 Card Starter_Chaos[] = {
     Active_Cards[ACTIVE_CARD_JUMP],
@@ -672,6 +689,7 @@ u8 text_card_passive_portrait_mode[] = { TEXT_CARD_PASSIVE_PORTRAIT_MODE };
 u8 text_card_passive_mirror_mode[] = { TEXT_CARD_PASSIVE_MIRROR_MODE };
 u8 text_card_passive_dizzy[] = { TEXT_CARD_PASSIVE_DIZZY };
 u8 text_card_passive_yoshi_shoes[] = { TEXT_CARD_PASSIVE_YOSHI_SHOES };
+u8 text_card_passive_bomb_jacket[] = {TEXT_CARD_PASSIVE_BOMB_JACKET};
 
 
 u8 text_card_special_1_health[] = { TEXT_CARD_SPECIAL_1_HEALTH };
@@ -804,6 +822,7 @@ u8 *passive_card_name_table[] = {
     &text_card_passive_mirror_mode,
     &text_card_passive_dizzy,
     &text_card_passive_yoshi_shoes,
+    &text_card_passive_bomb_jacket,
 };
 
 u8 *special_card_name_table[] = {
@@ -935,6 +954,7 @@ u8 text_card_desc_passive_portrait_mode[] = { TEXT_CARD_DESC_PASSIVE_PORTRAIT_MO
 u8 text_card_desc_passive_mirror_mode[] = { TEXT_CARD_DESC_PASSIVE_MIRROR_MODE };
 u8 text_card_desc_passive_dizzy[] = { TEXT_CARD_DESC_PASSIVE_DIZZY };
 u8 text_card_desc_passive_yoshi_shoes[] = { TEXT_CARD_DESC_PASSIVE_YOSHI_SHOES };
+u8 text_card_desc_passive_bomb_jacket[] = { TEXT_CARD_DESC_PASSIVE_BOMB_JACKET};
 
 
 u8 text_card_desc_special_1_health[] = { TEXT_CARD_DESC_SPECIAL_1_HEALTH };
@@ -1067,6 +1087,7 @@ u8 *passive_card_desc_table[] = {
     &text_card_desc_passive_mirror_mode,
     &text_card_desc_passive_dizzy,
     &text_card_desc_passive_yoshi_shoes,
+    &text_card_desc_passive_bomb_jacket,
 };
 
 u8 *special_card_desc_table[] = {
@@ -1114,6 +1135,7 @@ u8 text_deck_name_chaos[] = {TEXT_HUD_DECK_CHAOS};
 u8 text_deck_name_glass[] = {TEXT_HUD_DECK_GLASS};
 u8 text_deck_name_dizzy[] = {TEXT_HUD_DECK_DIZZY};
 u8 text_deck_name_wario[] = {TEXT_HUD_DECK_WARIO};
+u8 text_deck_name_bomb[] = {TEXT_HUD_DECK_BOMB};
 u8 text_deck_name_multiple[] = {TEXT_HUD_MULTIPLE_DECKS};
 
 
@@ -1140,5 +1162,6 @@ u8 *deck_name_table[] = {
     &text_deck_name_glass,
     &text_deck_name_dizzy,
     &text_deck_name_wario,
+    &text_deck_name_bomb,
     &text_deck_name_multiple, //multiple decks
 };

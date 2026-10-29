@@ -534,6 +534,9 @@ u32 determine_knockback_action(struct MarioState *m, UNUSED s32 arg) {
     s16 facingDYaw = angleToObject - m->faceAngle[1];
     s16 remainingHealth = m->health - 0x40 * m->hurtCounter;
 
+    const BehaviorScript *script;
+    script = virtual_to_segmented(SEGMENT_BEHAVIOR_DATA, m->interactObj->behavior);
+
     if (m->action & (ACT_FLAG_SWIMMING | ACT_FLAG_METAL_WATER)) {
         terrainIndex = 2;
     } else if (m->action & (ACT_FLAG_AIR | ACT_FLAG_ON_POLE | ACT_FLAG_HANGING)) {
@@ -676,24 +679,32 @@ u32 take_damage_from_interact_object(struct MarioState *m) {
 
 u32 take_damage_and_knock_back(struct MarioState *m, struct Object *obj) {
     u32 damage;
+    const BehaviorScript *script;
 
     if (!sInvulnerable && !(m->flags & MARIO_VANISH_CAP)
         && !(obj->oInteractionSubtype & INT_SUBTYPE_DELAY_INVINCIBILITY)) {
         obj->oInteractStatus = INT_STATUS_INTERACTED | INT_STATUS_ATTACKED_MARIO;
         m->interactObj = obj;
+        
+        
+        script = virtual_to_segmented(SEGMENT_BEHAVIOR_DATA, m->interactObj->behavior);
 
-        damage = take_damage_from_interact_object(m);
+        if ((script == bhvExplosion || script == bhvSnufitBalls || script == bhvBulletBill || script == bhvMrIParticle || script == bhvMrBlizzardSnowball) && check_for_passive(PASSIVE_BOMB_JACKET)){
+            return FALSE;
+        } else {
+            damage = take_damage_from_interact_object(m);
 
-        if (obj->oInteractionSubtype & INT_SUBTYPE_BIG_KNOCKBACK) {
-            m->forwardVel = 40.0f;
+            if (obj->oInteractionSubtype & INT_SUBTYPE_BIG_KNOCKBACK) {
+                m->forwardVel = 40.0f;
+            }
+
+            if (obj->oDamageOrCoinValue > 0) {
+                play_sound(SOUND_MARIO_ATTACKED, m->marioObj->header.gfx.cameraToObject);
+            }
+
+            update_mario_sound_and_camera(m);
+            return drop_and_set_mario_action(m, determine_knockback_action(m, obj->oDamageOrCoinValue), damage);
         }
-
-        if (obj->oDamageOrCoinValue > 0) {
-            play_sound(SOUND_MARIO_ATTACKED, m->marioObj->header.gfx.cameraToObject);
-        }
-
-        update_mario_sound_and_camera(m);
-        return drop_and_set_mario_action(m, determine_knockback_action(m, obj->oDamageOrCoinValue), damage);
     }
 
     return FALSE;

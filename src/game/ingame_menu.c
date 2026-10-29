@@ -4282,7 +4282,10 @@ s32 render_course_complete_screen(void) {
                     gMarioState->numCoins = 0;
                     gTotalCoins = 0; //start with 0 coins
                     gHudDisplay.coins = gTotalCoins;
-
+                    
+                    if (gMarioState->numLives == 3) {
+                        save_file_set_flags(SAVE_FLAG_PERFECT_RUN);
+                    }
                     gMarioState->numLives = 3;
                     gHudDisplay.lives = gMarioState->numLives;
                     save_file_set_lives(gMarioState->numLives);
