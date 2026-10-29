@@ -57,6 +57,7 @@ ACTOR_GROUPS := \
     cstm_yoshi \
     cstm_glass \
     cstm_dizzy \
+    cstm_wario \
 
 LEVEL_FILES := $(addsuffix leveldata,$(LEVEL_DIRS))
 
@@ -189,6 +190,7 @@ $(BUILD_DIR)/actors/cstm_sonic.elf: SEGMENT_ADDRESS := 0x01000000
 $(BUILD_DIR)/actors/cstm_yoshi.elf: SEGMENT_ADDRESS := 0x01000000
 $(BUILD_DIR)/actors/cstm_glass.elf: SEGMENT_ADDRESS := 0x01000000
 $(BUILD_DIR)/actors/cstm_dizzy.elf: SEGMENT_ADDRESS := 0x01000000
+$(BUILD_DIR)/actors/cstm_wario.elf: SEGMENT_ADDRESS := 0x01000000
 
 # --------------------------------------
 # Level Rules

@@ -258,6 +258,14 @@ extern const Gfx snowman_seg5_dl_0500CCB0[];
 extern const Gfx snowman_seg5_dl_0500CCE8[];
 extern const struct Animation *const snowman_seg5_anims_0500D118[];
 
+// bullet_bill
+extern const GeoLayout bullet_bill_geo[];
+extern const Gfx bullet_bill_seg5_dl_0500E5E8[];
+extern const Gfx bullet_bill_seg5_dl_0500E678[];
+extern const Gfx bullet_bill_seg5_dl_0500E730[];
+extern const Gfx bullet_bill_seg5_dl_0500E8A8[];
+
+
 #include "ttyd/header.h"
 
 #include "dolphin/geo_header.h"

@@ -96,3 +96,4 @@ UNUSED static const u64 binid_18 = 18;
 #include "snowman/model.inc.c"
 #include "snowman/anims/data.inc.c"
 #include "snowman/anims/table.inc.c"
+#include "bullet_bill/model.inc.c"

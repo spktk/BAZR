@@ -16,6 +16,8 @@ struct MarioCostumeData {
     // Add more GeoLayouts here if adding additional models like Mario Cap
 };
 
+// NOTE: This must stay in the same order as enum StarterDecks (card_system.h),
+// since gLoadedCostume is set directly from the starter deck id. mario.c asserts this.
 enum MarioCostume {
     COSTUME_NONE = -1, // NOTE: This is unsafe to use for anything other than game initialization!
     COSTUME_DEFAULT,
@@ -31,13 +33,21 @@ enum MarioCostume {
     COSTUME_DEMON,
     COSTUME_SIMPLE,
     COSTUME_TOADETTE,
+    COSTUME_GOLD,
+    COSTUME_BOWSER,
     COSTUME_TAS,
-    
+    COSTUME_CHAOS,
+    COSTUME_YOSHI,
+    COSTUME_SONIC,
+    COSTUME_GLASS,
+    COSTUME_DIZZY,
+    COSTUME_WARIO,
+    COSTUME_TEST,
     COSTUME_COUNT
 };
 
 extern enum MarioCostume gLoadedCostume;
-extern const struct MarioCostumeData gMarioCostumes[22];
+extern const struct MarioCostumeData gMarioCostumes[COSTUME_COUNT];
 
 s32 is_anim_at_end(struct MarioState *m);
 s32 is_anim_past_end(struct MarioState *m);

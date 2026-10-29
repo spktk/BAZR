@@ -31,6 +31,7 @@
 
 #define MODEL_YOSHI_TONGUE_END            239
 #define MODEL_YOSHI_TONGUE_MIDDLE         240
+#define MODEL_CARD_BULLET_BILL            241
 
 
 

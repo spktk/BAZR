@@ -134,6 +134,8 @@ ALIGNED8 const u8 active_card_face_textures[] = {
 ,
 #include "textures/cards/active_flutter.rgba16.inc.c" //ACTIVE_CARD_FLUTTER
 ,
+#include "textures/cards/active_bullet_bill.rgba16.inc.c" //ACTIVE_CARD_BULLET_BILL
+,
 };
 
 
@@ -378,6 +380,8 @@ ALIGNED8 const u8 deck_face_textures[] = {
 #include "textures/cards/deck_glass.rgba16.inc.c"
 ,
 #include "textures/cards/deck_dizzy.rgba16.inc.c"
+,
+#include "textures/cards/deck_wario.rgba16.inc.c"
 ,
 #include "textures/cards/active_mystery.rgba16.inc.c" 
 ,

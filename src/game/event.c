@@ -1773,14 +1773,21 @@ CommandStatus event_vivian_card_check(void *args){
         Bool8 permanentSkipped = FALSE;
         size = find_deck_size(MasterDeck, DECK_MAX);
         for (u8 i = 0; i < size; i++){
-            if ((gLoadedCostume == COSTUME_ABC) && (MasterDeck[i].enum_id == ACTIVE_CARD_BUTTON_LOCK) && (MasterDeck[i].card_type == TYPE_ACTIVE)) {
+            if ((gLoadedCostume == STARTER_ABC) && (MasterDeck[i].enum_id == ACTIVE_CARD_BUTTON_LOCK) && (MasterDeck[i].card_type == TYPE_ACTIVE)) {
                 // If we have a permanent copy to skip and it's still available.
                 if (!permanentSkipped) {
                     permanentSkipped = TRUE;
                     continue;  // Skip the permanent copy.
                 }
             }
-            if ((gLoadedCostume == COSTUME_PIZZA) && (MasterDeck[i].enum_id == SPECIAL_PIZZA_TIME) && (MasterDeck[i].card_type == TYPE_SPECIAL)) {
+            if ((gLoadedCostume == STARTER_PIZZA) && (MasterDeck[i].enum_id == SPECIAL_PIZZA_TIME) && (MasterDeck[i].card_type == TYPE_SPECIAL)) {
+                // If we have a permanent copy to skip and it's still available.
+                if (!permanentSkipped) {
+                    permanentSkipped = TRUE;
+                    continue;  // Skip the permanent copy.
+                }
+            }
+            if ((gLoadedCostume == STARTER_WARIO) && (MasterDeck[i].enum_id == SPECIAL_PIZZA_TIME) && (MasterDeck[i].card_type == TYPE_SPECIAL)) {
                 // If we have a permanent copy to skip and it's still available.
                 if (!permanentSkipped) {
                     permanentSkipped = TRUE;

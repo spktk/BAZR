@@ -54,6 +54,7 @@
 #include "actors/cstm_yoshi.h"
 #include "actors/cstm_glass.h"
 #include "actors/cstm_dizzy.h"
+#include "actors/cstm_wario.h"
 
 #include "card_system.h"
 #include "event.h"
@@ -68,7 +69,7 @@ enum MarioCostume gLoadedCostume = COSTUME_DEFAULT;
     .marioModelGeo = (GeoLayout *) marioGeo, \
 }
 
-const struct MarioCostumeData gMarioCostumes[22] = {
+const struct MarioCostumeData gMarioCostumes[23] = {
     [STARTER_MARIO]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
     [STARTER_LUIGI]         = COSTUME_STRUCT_ENTRY(cstm_luigi, mario_luigi_geo),
     [STARTER_TOAD]          = COSTUME_STRUCT_ENTRY(cstm_toad, mario_toad_geo),
@@ -91,6 +92,7 @@ const struct MarioCostumeData gMarioCostumes[22] = {
     [STARTER_SONIC]         = COSTUME_STRUCT_ENTRY(cstm_sonic, mario_sonic_geo),
     [STARTER_GLASS]         = COSTUME_STRUCT_ENTRY(cstm_glass, mario_glass_geo),
     [STARTER_DIZZY]         = COSTUME_STRUCT_ENTRY(cstm_dizzy, mario_dizzy_geo),
+    [STARTER_WARIO]         = COSTUME_STRUCT_ENTRY(cstm_wario, mario_wario_geo),
 };
 
 //used to count up time until a mario maker effect happens
@@ -2161,6 +2163,17 @@ u32 set_mario_action_from_card(struct MarioState *m, u32 enum_id, u8 activatedSl
             return set_mario_action(m, ACT_FLUTTER_HOLD, 0);
         }
         break;
+    case ACTIVE_CARD_BULLET_BILL:
+        mario_stop_riding_and_holding(m);
+        obj = spawn_object(m->marioObj, MODEL_CARD_BULLET_BILL, bhvCardBulletBill);
+        obj->oFaceAngleYaw = m->faceAngle[1];
+        obj->oPosX = m->pos[0];
+        obj->oPosY = m->pos[1] + 32.0f;
+        obj->oPosZ = m->pos[2];
+        play_sound(SOUND_ACTION_FLYING_FAST, gMarioObject->header.gfx.cameraToObject);
+        play_sound(SOUND_OBJ_POUNDING_CANNON, gMarioObject->header.gfx.cameraToObject);
+        play_sound(SOUND_MARIO_HERE_WE_GO, m->marioObj->header.gfx.cameraToObject);
+        return set_mario_action(m, ACT_BULLET_BILL, 0);
     
     case ACTIVE_CARD_LAVA_BOOST:
         mario_stop_riding_object(m);

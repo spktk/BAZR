@@ -97,6 +97,7 @@
 #define TEXT_BOWSER_DESCRIPTION _("I am unhinged and my love knows no bounds.")
 #define TEXT_GLASS_DESCRIPTION _("I was born with glass bones and paper skin.")
 #define TEXT_DIZZY_DESCRIPTION _("Oughh... I don't feel so good...")
+#define TEXT_WARIO_DESCRIPTION _("I'm-a gonna win! WAH HAH HAH!")
 
 #define TEXT_LUIGI_TOAD_PEACH_UNLOCK _("To unlock this deck, win a run with the Mario Deck.")
 #define TEXT_SONIC_UNLOCK _("To unlock this deck, win a run with the Toad Deck.")
@@ -113,6 +114,7 @@
 #define TEXT_GOLDEN_UNLOCK _("To unlock this deck, have 500 coins at once.")
 #define TEXT_BOWSER_UNLOCK _("To unlock this deck, win a run with the Peach Deck.")
 #define TEXT_UNKNOWN_UNLOCK _("To unlock this deck, win a run with the ??? Deck.")
+#define TEXT_WARIO_UNLOCK _("To unlock this deck, win a run with the Pizza Deck.")
 
 #define TEXT_TOTAL_WINS _("Total Wins:")
 #define TEXT_TOTAL_LOSSES _("Total Losses:")
@@ -183,6 +185,7 @@
 #define TEXT_CARD_ACTIVE_VANISH_CAP _("Vanish Cap")
 #define TEXT_CARD_ACTIVE_YOSHI_TONGUE _("Yoshi Tongue")
 #define TEXT_CARD_ACTIVE_SMW_SPIN_JUMP _("SMW Spinjump")
+#define TEXT_CARD_ACTIVE_BULLET_BILL _("Bullet Bill")
 
 //Passive
 #define TEXT_CARD_PASSIVE_WALLKICK _("Wallkicks")
@@ -311,6 +314,7 @@
 #define TEXT_CARD_DESC_ACTIVE_VANISH_CAP _("Y'know, you might be inclined to write off the Vanish Cap.\nBut it lets you go through more walls than you might think.\nNo cage can hold you, when you've got the Vanish Cap!")
 #define TEXT_CARD_DESC_ACTIVE_YOSHI_TONGUE _("With Yoshi Tongue, you can grab all sorts of things.\nCoins? Bombs? Trees? Walls? You can lick 'em all.\nI think I saw a guy lick the shell right off a Koopa once.")
 #define TEXT_CARD_DESC_ACTIVE_SMW_SPIN_JUMP _("The SMW Spinjump is one of the most powerful attacks you\ncould ask for in your arsenal. Just about any enemy crumbles\nunder the mighty Spin Jump, even some that you can't defeat\nwith regular attacks!")
+#define TEXT_CARD_DESC_ACTIVE_BULLET_BILL _("You ever wanted to become a bullet bill and soar across\nthe skies? Well this card is for you then, just be careful as\nyou don't have any control over your angle after you fire it.")
 
 //Passive
 #define TEXT_CARD_DESC_PASSIVE_WALLKICK _("What's that saying again... Wallkicks will work? I mean,\nthat about sums it up, right? With this card, you'll be able\nto wallkick, using any button! And I'll clue you in on a neat\ntrick. If you get a firstie, you can do another move midair!")
@@ -433,6 +437,7 @@
 #define TEXT_HUD_DECK_BOWSER _("Bowser Deck")
 #define TEXT_HUD_DECK_GLASS _("Glass Deck")
 #define TEXT_HUD_DECK_DIZZY _("Dizzy Deck")
+#define TEXT_HUD_DECK_WARIO _("Wario Deck")
 
 #define TEXT_HUD_MULTIPLE_DECKS _("New Deck(s)")
 

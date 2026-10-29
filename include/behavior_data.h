@@ -9,6 +9,7 @@ extern const BehaviorScript bhvVerticalGear2[];
 extern const BehaviorScript bhvThitiltingplatform[];
 extern const BehaviorScript bhvVelvetRope[];
 extern const BehaviorScript bhvBalloon[];
+extern const BehaviorScript bhvCardBulletBill[];
 extern const BehaviorScript bhvDolphin[];
 extern const BehaviorScript bhvTiltingPlatform[];
 extern const BehaviorScript bhvBarrel[];

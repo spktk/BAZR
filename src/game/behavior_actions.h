@@ -21,6 +21,8 @@ void bhv_dolphin_init(void);
 void bhv_dolphin_loop(void);
 void bhv_balloon_init(void);
 void bhv_balloon_loop(void);
+void bhv_card_bullet_bill_init(void);
+void bhv_card_bullet_bill_loop(void);
 void bhv_cap_switch_loop(void);
 void bhv_tiny_star_particles_init(void);
 void bhv_grindel_thwomp_loop(void);

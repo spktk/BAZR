@@ -454,7 +454,7 @@ void shuffle(Card *deck, Bool8 doRiggedShuffle) {
             rigged_shuffle_abc(shuffled_index);    
         }
         
-        if(gLoadedCostume == STARTER_PIZZA) {
+        if(gLoadedCostume == STARTER_PIZZA || gLoadedCostume == STARTER_WARIO) {
             rigged_shuffle_pizza(shuffled_index);
         }
     }
@@ -713,6 +713,7 @@ StarterDeck starterDecks[] = {
     {DIALOG_249, STARTER_WALKIES, TRUE, FALSE},
     {DIALOG_253, STARTER_GOLD, TRUE, FALSE},
     {DIALOG_254, STARTER_BOWSER, TRUE, FALSE},
+    {DIALOG_346, STARTER_WARIO, TRUE, FALSE},
     {DIALOG_250, STARTER_TAS, TRUE, FALSE},
     {DIALOG_344, STARTER_GLASS, TRUE, FALSE},
     {DIALOG_345, STARTER_DIZZY, TRUE, FALSE},
@@ -759,6 +760,7 @@ u8 Text_Golden_Description[] = { TEXT_GOLDEN_DESCRIPTION };
 u8 Text_Bowser_Description[] = { TEXT_BOWSER_DESCRIPTION };
 u8 Text_Glass_Description[] = { TEXT_GLASS_DESCRIPTION };
 u8 Text_Dizzy_Description[] = {TEXT_DIZZY_DESCRIPTION};
+u8 Text_Wario_Description[] = {TEXT_WARIO_DESCRIPTION};
 
 u8 Text_Total_Wins[] = { TEXT_TOTAL_WINS };
 u8 Text_Total_Losses[] = { TEXT_TOTAL_LOSSES };
@@ -778,6 +780,7 @@ u8 Text_Golden_Unlock[] = { TEXT_GOLDEN_UNLOCK };
 u8 Text_Bowser_Unlock[] = { TEXT_BOWSER_UNLOCK };
 u8 Text_Unknown_Unlock[] = { TEXT_UNKNOWN_UNLOCK };
 u8 Text_Glass_Unlock[] = { TEXT_GLASS_UNLOCK };
+u8 Text_Wario_Unlock[] = { TEXT_WARIO_UNLOCK };
 u8 descAlpha;
 u8 card1opacity;
 u8 card2opacity;
@@ -898,6 +901,10 @@ void update_starter_deck_unlocks(u32 flags, u32 winCount, u32 lossCount) {
     get_starter_deck(STARTER_DIZZY)->unlocked = winCount >= 10;
     get_starter_deck(STARTER_DIZZY)->beaten = (flags & DECK_SAVE_FLAG_WON_DIZZY) ? TRUE : FALSE;
 
+    //Wario Deck
+    get_starter_deck(STARTER_WARIO)->unlocked = (flags & DECK_SAVE_FLAG_WON_PIZZA) ? TRUE : FALSE; //unlocked after winning pizza deck
+    get_starter_deck(STARTER_WARIO)->beaten = (flags & DECK_SAVE_FLAG_WON_WARIO) ? TRUE : FALSE;
+
     //Chaos Deck
     get_starter_deck(STARTER_CHAOS)->unlocked = 
         get_starter_deck(STARTER_MARIO)->beaten
@@ -919,7 +926,8 @@ void update_starter_deck_unlocks(u32 flags, u32 winCount, u32 lossCount) {
         && get_starter_deck(STARTER_BOWSER)->beaten
         && get_starter_deck(STARTER_TAS)->beaten
         && get_starter_deck(STARTER_GLASS)->beaten
-        && get_starter_deck(STARTER_DIZZY)->beaten; //unlocked after winning all other decks
+        && get_starter_deck(STARTER_DIZZY)->beaten
+        && get_starter_deck(STARTER_WARIO)->beaten; //unlocked after winning all other decks
     
     get_starter_deck(STARTER_CHAOS)->beaten = (flags & DECK_SAVE_FLAG_WON_CHAOS) ? TRUE : FALSE;
 }
@@ -1005,6 +1013,10 @@ void update_starter_deck_unlocks_razzbazz(u32 flags, u32 winCount, u32 lossCount
     //Dizzy Deck
     get_starter_deck(STARTER_DIZZY)->unlocked = TRUE;
     get_starter_deck(STARTER_DIZZY)->beaten = (flags & DECK_SAVE_FLAG_WON_DIZZY) ? TRUE : FALSE;
+    
+    //Wario Deck
+    get_starter_deck(STARTER_WARIO)->unlocked = TRUE;
+    get_starter_deck(STARTER_WARIO)->beaten = (flags & DECK_SAVE_FLAG_WON_WARIO) ? TRUE : FALSE;
 
     //Chaos Deck
     get_starter_deck(STARTER_CHAOS)->unlocked = TRUE;
@@ -1324,7 +1336,11 @@ void render_starter_deck_menu(s16 screenX, s16 screenY) {
             if (deckBuffer[3].unlocked) {
                 print_generic_string(0, 0, Text_Sonic_Description);
             } else {
-                print_generic_string(0, 0, Text_Sonic_Unlock);
+                if (starterDecks[5].unlocked){
+                    print_generic_string(0, 0, Text_Sonic_Unlock);
+                } else {
+                    print_generic_string(0, 0, Text_Unknown_Unlock);
+                }
             }
             break;
         case STARTER_BABY:
@@ -1380,7 +1396,7 @@ void render_starter_deck_menu(s16 screenX, s16 screenY) {
             if (deckBuffer[3].unlocked) {
                 print_generic_string(0, 0, Text_Simple_Description);
             } else {
-                if (starterDecks[13].unlocked){
+                if (starterDecks[15].unlocked){
                     print_generic_string(0, 0, Text_Simple_Unlock);
                 } else {
                     print_generic_string(0, 0, Text_Unknown_Unlock);
@@ -1419,7 +1435,7 @@ void render_starter_deck_menu(s16 screenX, s16 screenY) {
             if (deckBuffer[3].unlocked) {
                 print_generic_string(0, 0, Text_Bowser_Description);
             } else {
-                if (starterDecks[7].unlocked){
+                if (starterDecks[6].unlocked){
                     print_generic_string(0, 0, Text_Bowser_Unlock);
                 } else {
                     print_generic_string(0, 0, Text_Unknown_Unlock);
@@ -1438,6 +1454,17 @@ void render_starter_deck_menu(s16 screenX, s16 screenY) {
                 print_generic_string(0, 0, Text_Dizzy_Description);
             } else {
                 print_generic_string(0, 0, Text_Glass_Unlock);
+            }
+            break;
+        case STARTER_WARIO:
+            if (deckBuffer[3].unlocked) {
+                print_generic_string(0, 0, Text_Wario_Description);
+            } else {
+                if (starterDecks[10].unlocked){
+                    print_generic_string(0, 0, Text_Wario_Unlock);
+                } else {
+                    print_generic_string(0, 0, Text_Unknown_Unlock);
+                }
             }
             break;
         default:
@@ -2455,6 +2482,11 @@ Bool8 check_perma_passives(u8 id, Card cardToCheck){
                 return TRUE;
             }
             break;
+        case STARTER_WARIO:
+            if (cardToCheck.enum_id == PASSIVE_SPEED_DOWN || cardToCheck.enum_id == PASSIVE_HIGH_GRAVITY) {
+                return TRUE;
+            }
+            break;
     }
 
     return FALSE;
@@ -2938,7 +2970,7 @@ void handle_special_cards(Card card){
             add_to_deck(PlayerDeck, PlayerHand[0], DECK_MAX);
             PlayerHand[0] = (Card){TYPE_EMPTY, 0, 0, 0, 0, 0};
 
-            if (!(gLoadedCostume == COSTUME_ABC && PlayerHand[1].enum_id == ACTIVE_CARD_BUTTON_LOCK)) {
+            if (!(gLoadedCostume == STARTER_ABC && PlayerHand[1].enum_id == ACTIVE_CARD_BUTTON_LOCK)) {
                 add_to_deck(PlayerDeck, PlayerHand[1], DECK_MAX);
                 PlayerHand[1] = (Card){TYPE_EMPTY, 0, 0, 0, 0, 0};
             }

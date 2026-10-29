@@ -216,6 +216,7 @@ const LevelScript script_func_global_1[] = {
     LOAD_MODEL_FROM_GEO(MODEL_CARD,                    card_static_geo),
     LOAD_MODEL_FROM_GEO(MODEL_YOSHI_TONGUE_END,        yoshi_tongue_end_geo),
     LOAD_MODEL_FROM_GEO(MODEL_YOSHI_TONGUE_MIDDLE,     yoshi_tongue_middle_geo),
+    LOAD_MODEL_FROM_GEO(MODEL_CARD_BULLET_BILL,        bullet_bill_geo),
     RETURN(),
 };
 

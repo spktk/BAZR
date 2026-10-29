@@ -670,6 +670,62 @@ s32 act_peach_hover_hold(struct MarioState *m) {
     return FALSE;
 }
 
+//ACT_BULLET_BILL
+s32 act_bullet_bill(struct MarioState *m) {
+    u32 stepResult;
+    
+    update_air_without_turn(m);
+    mario_set_forward_vel(m, 90.0f);
+    
+    if (m->actionTimer < 4){
+        m->vel[1] = 4.0f;
+    } else {
+        m->vel[1] = 0.0f;
+    }
+    //drop out of it if you've been hovering for more than 30 frames, or move too slowly
+    if(m->actionTimer++ > 600) {
+        return set_mario_action(m, ACT_HARD_BACKWARD_AIR_KB, 0);//can't do this forever
+    }
+
+    stepResult = perform_air_step(m, 0);
+    switch (stepResult) {
+        case AIR_STEP_NONE:
+            set_mario_anim_with_accel(m, MARIO_ANIM_FLY_FROM_CANNON, 1);
+            break;
+
+        case AIR_STEP_LANDED:
+            if (!check_fall_damage_or_get_stuck(m, ACT_HARD_BACKWARD_GROUND_KB)) {
+                set_mario_action(m, ACT_JUMP_LAND, 0);
+            }
+            break;
+
+        case AIR_STEP_HIT_WALL:
+            set_mario_anim_with_accel(m, MARIO_ANIM_FLY_FROM_CANNON, 1);
+
+
+            mario_bonk_reflection(m, FALSE);
+            m->faceAngle[1] += 0x8000;
+
+            if (m->wall != NULL) {
+                set_mario_action(m, ACT_AIR_HIT_WALL, 0);
+            } else {
+                if (m->vel[1] > 0.0f) {
+                    m->vel[1] = 0.0f;
+                }
+                m->particleFlags |= PARTICLE_VERTICAL_STAR;
+                drop_and_set_mario_action(m, ACT_BACKWARD_AIR_KB, 0);
+            }
+
+            break;
+
+        case AIR_STEP_HIT_LAVA_WALL:
+            lava_boost_on_wall(m);
+            break;
+    }
+    
+    return FALSE;
+}
+
 //ACT_FLUTTER
 s32 act_flutter(struct MarioState *m) {
     u32 stepResult;
@@ -2931,6 +2987,7 @@ s32 mario_execute_airborne_action(struct MarioState *m) {
         case ACT_BALLOON:              cancel = act_balloon(m);              break;
         case ACT_SUPERJUMP:            cancel = act_superjump(m);            break;
         case ACT_SHOULDER_BASH_AIR:    cancel = act_shoulder_bash_air(m);    break;
+        case ACT_BULLET_BILL:          cancel = act_bullet_bill(m);          break;
     }
     /* clang-format on */
 

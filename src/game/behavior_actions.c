@@ -64,6 +64,7 @@
 #include "behaviors/white_puff_explode.inc.c"
 #include "behaviors/dolphin.inc.c"
 #include "behaviors/balloon.inc.c"
+#include "behaviors/card_bullet_bill.inc.c"
 
 // not in behavior file
 static struct SpawnParticlesInfo sMistParticles = {

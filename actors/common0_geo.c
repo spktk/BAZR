@@ -37,3 +37,4 @@
 #include "thwomp/geo.inc.c"
 #include "mad_piano/geo.inc.c"
 #include "snowman/geo.inc.c"
+#include "bullet_bill/geo.inc.c"

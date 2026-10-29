@@ -672,7 +672,7 @@ void apply_gravity(struct MarioState *m) {
     Bool8 zeroGravity = FALSE;
     if (m->action == ACT_TWIRLING && m->vel[1] < 0.0f) {
         apply_twirl_gravity(m);
-    } else if (m->action == ACT_TOTSUGEKI || m->action == ACT_SUPERJUMP || m->action == ACT_FLUTTER || m->action == ACT_FLUTTER_HOLD) {
+    } else if (m->action == ACT_TOTSUGEKI || m->action == ACT_SUPERJUMP || m->action == ACT_FLUTTER || m->action == ACT_FLUTTER_HOLD || m->action == ACT_BULLET_BILL) {
         zeroGravity = TRUE;
     } else if (m->action == ACT_SHOT_FROM_CANNON || m->action == ACT_GALAXY_SPIN) {
         m->vel[1] -= 1.0f;

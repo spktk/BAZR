@@ -152,6 +152,7 @@ enum StarterDecks {
     STARTER_SONIC,
     STARTER_GLASS,
     STARTER_DIZZY,
+    STARTER_WARIO,
     STARTER_TEST,
     STARTER_COUNT,
 
@@ -222,6 +223,7 @@ enum ActiveCardIDS {
     ACTIVE_CARD_YOSHI_TONGUE,
     ACTIVE_CARD_SMW_SPIN_JUMP,
     ACTIVE_CARD_FLUTTER,
+    ACTIVE_CARD_BULLET_BILL,
     ACTIVE_CARD_MAX
 };
 
@@ -334,6 +336,7 @@ extern Card Starter_Sonic[14];
 extern Card Starter_Glass[13];
 extern Card Starter_Chaos[];
 extern Card Starter_Dizzy[15];
+extern Card Starter_Wario[13];
 
 extern u8 *active_card_name_table[];
 extern u8 *passive_card_name_table[];

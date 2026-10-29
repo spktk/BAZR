@@ -449,6 +449,16 @@ const BehaviorScript bhvBalloon[] = {
 
 };
 
+const BehaviorScript bhvCardBulletBill[] = {
+    BEGIN(OBJ_LIST_DEFAULT),
+    OR_LONG(oFlags, OBJ_FLAG_UPDATE_GFX_POS_AND_ANGLE),
+    CALL_NATIVE(bhv_card_bullet_bill_init),
+    BEGIN_LOOP(),
+        CALL_NATIVE(bhv_card_bullet_bill_loop),
+    END_LOOP(),
+
+};
+
 const BehaviorScript bhvDolphin[] = {
     BEGIN(OBJ_LIST_DEFAULT),
     OR_INT(oFlags, OBJ_FLAG_UPDATE_GFX_POS_AND_ANGLE),

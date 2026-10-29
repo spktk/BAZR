@@ -77,6 +77,7 @@ const Card Active_Cards[ACTIVE_CARD_MAX] = {
     [ACTIVE_CARD_YOSHI_TONGUE] =        {TYPE_ACTIVE, ACTIVE_CARD_YOSHI_TONGUE, 3, 6, (FLAG_CARD_GROUNDED | FLAG_CARD_AIR), 40},
     [ACTIVE_CARD_SMW_SPIN_JUMP] =       {TYPE_ACTIVE, ACTIVE_CARD_SMW_SPIN_JUMP, 2, 7, (FLAG_CARD_GROUNDED), 25},
     [ACTIVE_CARD_FLUTTER] =             {TYPE_ACTIVE, ACTIVE_CARD_FLUTTER, 3, 6, (FLAG_CARD_AIR | FLAG_CARD_HELD), 40},
+    [ACTIVE_CARD_BULLET_BILL] =         {TYPE_ACTIVE, ACTIVE_CARD_BULLET_BILL, 1, 4, (FLAG_CARD_GROUNDED | FLAG_CARD_AIR), 35},
 };
 
 //Passive cards
@@ -172,6 +173,7 @@ const Card *Starter_Decks[] = {
     [STARTER_SONIC] = &Starter_Sonic,
     [STARTER_GLASS] = &Starter_Glass,
     [STARTER_DIZZY] = &Starter_Dizzy,
+    [STARTER_WARIO] = &Starter_Wario,
 };
 
 //Dev Deck
@@ -179,12 +181,9 @@ Card Starter_Test[] = {
     Active_Cards[ACTIVE_CARD_YOSHI_TONGUE],
     Active_Cards[ACTIVE_CARD_JUMP],
     Active_Cards[ACTIVE_CARD_SMW_SPIN_JUMP],
-    Active_Cards[ACTIVE_CARD_PEACH_HOVER],
+    Active_Cards[ACTIVE_CARD_BULLET_BILL],
+    Active_Cards[ACTIVE_CARD_BULLET_BILL],
     Active_Cards[ACTIVE_CARD_GROUND_POUND_CROUCH],
-    Passive_Cards[PASSIVE_YOSHI_SHOES],
-    Passive_Cards[PASSIVE_SPEED_UP],
-    Passive_Cards[PASSIVE_SPEED_UP],
-    Passive_Cards[PASSIVE_SPEED_UP],
     Active_Cards[ACTIVE_CARD_NONE],
 };
 
@@ -436,6 +435,22 @@ Card Starter_Bowser[15] = {
     Active_Cards[ACTIVE_CARD_NONE],
 };
 
+Card Starter_Wario[13]= {
+    Passive_Cards[PASSIVE_HIGH_GRAVITY],
+    Passive_Cards[PASSIVE_SPEED_DOWN],
+    Active_Cards[ACTIVE_CARD_JUMP],
+    Active_Cards[ACTIVE_CARD_JUMP],
+    Active_Cards[ACTIVE_CARD_SHOULDER_BASH],
+    Active_Cards[ACTIVE_CARD_SHOULDER_BASH],
+    Active_Cards[ACTIVE_CARD_METAL_CAP],
+    Active_Cards[ACTIVE_CARD_BACKFLIP_SIDEFLIP],
+    Active_Cards[ACTIVE_CARD_LONGJUMP],
+    Active_Cards[ACTIVE_CARD_PUNCH],
+    Active_Cards[ACTIVE_CARD_GROUND_POUND_CROUCH],
+    Special_Cards[SPECIAL_PIZZA_TIME],
+    Active_Cards[ACTIVE_CARD_NONE],
+};
+
 Card Starter_Sonic[14] = {
     Passive_Cards[PASSIVE_SONIC_RINGS],
     Passive_Cards[PASSIVE_SPEED_UP],
@@ -611,6 +626,7 @@ u8 text_card_active_vanish_cap[] = { TEXT_CARD_ACTIVE_VANISH_CAP };
 u8 text_card_active_yoshi_tongue[] = { TEXT_CARD_ACTIVE_YOSHI_TONGUE };
 u8 text_card_active_SMW_spin_jump[] = { TEXT_CARD_ACTIVE_SMW_SPIN_JUMP };
 u8 text_card_active_flutter[] = { TEXT_CARD_ACTIVE_FLUTTER };
+u8 text_card_active_bullet_bill[] = { TEXT_CARD_ACTIVE_BULLET_BILL };
 
 
 u8 text_card_passive_wallkick[] = { TEXT_CARD_PASSIVE_WALLKICK };
@@ -741,6 +757,7 @@ u8 *active_card_name_table[] = {
     &text_card_active_yoshi_tongue,
     &text_card_active_SMW_spin_jump,
     &text_card_active_flutter,
+    &text_card_active_bullet_bill,
 };
 
 u8 *passive_card_name_table[] = {
@@ -873,6 +890,7 @@ u8 text_card_desc_active_vanish_cap[] = { TEXT_CARD_DESC_ACTIVE_VANISH_CAP };
 u8 text_card_desc_active_yoshi_tongue[] = { TEXT_CARD_DESC_ACTIVE_YOSHI_TONGUE };
 u8 text_card_desc_active_SMW_spin_jump[] = { TEXT_CARD_DESC_ACTIVE_SMW_SPIN_JUMP };
 u8 text_card_desc_active_flutter[] = { TEXT_CARD_DESC_ACTIVE_FLUTTER };
+u8 text_card_desc_active_bullet_bill[] = { TEXT_CARD_DESC_ACTIVE_BULLET_BILL };
 
 
 u8 text_card_desc_passive_wallkick[] = { TEXT_CARD_DESC_PASSIVE_WALLKICK };
@@ -1002,6 +1020,7 @@ u8 *active_card_desc_table[] = {
     &text_card_desc_active_yoshi_tongue,
     &text_card_desc_active_SMW_spin_jump,
     &text_card_desc_active_flutter,
+    &text_card_desc_active_bullet_bill,
 };
 
 u8 *passive_card_desc_table[] = {
@@ -1094,6 +1113,7 @@ u8 text_deck_name_tas[] = {TEXT_HUD_DECK_TAS};
 u8 text_deck_name_chaos[] = {TEXT_HUD_DECK_CHAOS};
 u8 text_deck_name_glass[] = {TEXT_HUD_DECK_GLASS};
 u8 text_deck_name_dizzy[] = {TEXT_HUD_DECK_DIZZY};
+u8 text_deck_name_wario[] = {TEXT_HUD_DECK_WARIO};
 u8 text_deck_name_multiple[] = {TEXT_HUD_MULTIPLE_DECKS};
 
 
@@ -1119,5 +1139,6 @@ u8 *deck_name_table[] = {
     &text_deck_name_sonic,
     &text_deck_name_glass,
     &text_deck_name_dizzy,
+    &text_deck_name_wario,
     &text_deck_name_multiple, //multiple decks
 };
