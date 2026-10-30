@@ -1794,6 +1794,13 @@ CommandStatus event_vivian_card_check(void *args){
                     continue;  // Skip the permanent copy.
                 }
             }
+            if ((gLoadedCostume == STARTER_IRON) && (MasterDeck[i].enum_id == SPECIAL_1_HEALTH) && (MasterDeck[i].card_type == TYPE_SPECIAL)) {
+                // If we have a permanent copy to skip and it's still available.
+                if (!permanentSkipped) {
+                    permanentSkipped = TRUE;
+                    continue;  // Skip the permanent copy.
+                }
+            }
             ShuffleDeck[vivianIndex] = MasterDeck[i];
             ShuffleDeck[vivianIndex].min_uses = i;
             ShuffleDeck[vivianIndex].base_price = MAX((abs(ShuffleDeck[vivianIndex].base_price) + 10), 50);

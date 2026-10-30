@@ -70,7 +70,7 @@ enum MarioCostume gLoadedCostume = COSTUME_DEFAULT;
     .marioModelGeo = (GeoLayout *) marioGeo, \
 }
 
-const struct MarioCostumeData gMarioCostumes[24] = {
+const struct MarioCostumeData gMarioCostumes[25] = {
     [STARTER_MARIO]         = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
     [STARTER_LUIGI]         = COSTUME_STRUCT_ENTRY(cstm_luigi, mario_luigi_geo),
     [STARTER_TOAD]          = COSTUME_STRUCT_ENTRY(cstm_toad, mario_toad_geo),
@@ -95,6 +95,7 @@ const struct MarioCostumeData gMarioCostumes[24] = {
     [STARTER_DIZZY]         = COSTUME_STRUCT_ENTRY(cstm_dizzy, mario_dizzy_geo),
     [STARTER_WARIO]         = COSTUME_STRUCT_ENTRY(cstm_wario, mario_wario_geo),
     [STARTER_BOMB]          = COSTUME_STRUCT_ENTRY(cstm_bomb, mario_bomb_geo),
+    [STARTER_IRON]          = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
 };
 
 //used to count up time until a mario maker effect happens
@@ -3025,10 +3026,19 @@ void update_mario_health(struct MarioState *m) {
         }
 
         if (m->healCounter > 0) {
-            m->health += 0x40;
-            m->healCounter--;
+            if (!(check_for_passive(PASSIVE_NO_HEAL))){
+                m->health += 0x40;
+                m->healCounter--;
+            } else {
+                m->healCounter = 0;
+            }
         }
         if (m->hurtCounter > 0) {
+
+            if (gLoadedCostume == STARTER_IRON) {
+                m->health = 0;
+            }
+
             if(check_for_passive(PASSIVE_DELICATE) || check_for_passive(PASSIVE_SONIC_RINGS)) {
                 if(check_for_passive(PASSIVE_DELICATE)) {
                     if(is_player_hand_empty()) {
@@ -3052,9 +3062,7 @@ void update_mario_health(struct MarioState *m) {
                         m->health = 0; //die instantly since you got hit with no coins
                     }
                 }  
-            }
-
-            else {
+            } else {
                 //normal damage
                 m->health -= 0x40;
                 m->hurtCounter--;

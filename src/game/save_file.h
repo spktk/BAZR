@@ -233,7 +233,7 @@ enum DecksBeaten {
     DECK_SAVE_FLAG_WON_DIZZY    = (1 << 20), /* 0x00100000 */
     DECK_SAVE_FLAG_WON_WARIO    = (1 << 21), /* 0x00200000 */
     DECK_SAVE_FLAG_WON_BOMB     = (1 << 22), /* 0x00400000 */
-    DECK_SAVE_FLAG_UNUSED_6     = (1 << 23), /* 0x00800000 */
+    DECK_SAVE_FLAG_WON_IRON     = (1 << 23), /* 0x00800000 */
     DECK_SAVE_FLAG_UNUSED_7     = (1 << 24), /* 0x01000000 */
     DECK_SAVE_FLAG_UNUSED_8     = (1 << 25), /* 0x02000000 */
     DECK_SAVE_FLAG_UNUSED_9     = (1 << 26), /* 0x04000000 */

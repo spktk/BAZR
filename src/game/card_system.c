@@ -234,8 +234,9 @@ void choose_starter_deck(u8 id) {
     //set starting lives. Green Demon Deck starts you with 15 lives, instead of the normal 3.
     if(id == STARTER_DEMON) {
         gMarioState->numLives = 30;
-    }
-    else {
+    } else if (id == STARTER_IRON) {
+        gMarioState->numLives = 0;
+    } else {
         gMarioState->numLives = 3;
         
     }
@@ -425,6 +426,18 @@ void rigged_shuffle_pizza(size_t length) {
     }
 }
 
+void rigged_shuffle_iron(size_t length) {
+    for (u8 i = 0; i < length; i++)
+    {
+        if(ShuffleDeck[i].card_type == TYPE_SPECIAL && ShuffleDeck[i].enum_id == SPECIAL_1_HEALTH) {
+            ShuffleDeck[length] = ShuffleDeck[i]; //store the pizza time at the end
+            ShuffleDeck[i] = ShuffleDeck[0]; //move the first card to where pizza time was
+            ShuffleDeck[0] = ShuffleDeck[length]; //put pizza time at the start
+            return;
+        }
+    }
+}
+
 void shuffle(Card *deck, Bool8 doRiggedShuffle) {
     size_t n = find_deck_size(deck, DECK_MAX);
     if (n == 0) return;
@@ -456,6 +469,10 @@ void shuffle(Card *deck, Bool8 doRiggedShuffle) {
         
         if(gLoadedCostume == STARTER_PIZZA || gLoadedCostume == STARTER_WARIO) {
             rigged_shuffle_pizza(shuffled_index);
+        }
+
+        if(gLoadedCostume == STARTER_IRON) {
+            rigged_shuffle_iron(shuffled_index);
         }
     }
 
@@ -689,7 +706,7 @@ void remove_from_deck(Card *deck, Card card) {
 #define NUM_SLOTS 7
 #define VISIBLE_SLOTS 5
 //unused
-#define NUM_STARTER_DECKS 19
+#define NUM_STARTER_DECKS 25
 
 StarterDeck starterDecks[] = {
     {DIALOG_202, STARTER_NULL, TRUE, TRUE},
@@ -712,6 +729,7 @@ StarterDeck starterDecks[] = {
     {DIALOG_248, STARTER_SIMPLE, TRUE, TRUE},
     {DIALOG_249, STARTER_WALKIES, TRUE, FALSE},
     {DIALOG_253, STARTER_GOLD, TRUE, FALSE},
+    {DIALOG_348, STARTER_IRON, TRUE, FALSE},
     {DIALOG_254, STARTER_BOWSER, TRUE, FALSE},
     {DIALOG_347, STARTER_BOMB, TRUE, FALSE},
     {DIALOG_346, STARTER_WARIO, TRUE, FALSE},
@@ -763,6 +781,7 @@ u8 Text_Glass_Description[] = { TEXT_GLASS_DESCRIPTION };
 u8 Text_Dizzy_Description[] = {TEXT_DIZZY_DESCRIPTION};
 u8 Text_Wario_Description[] = {TEXT_WARIO_DESCRIPTION};
 u8 Text_Bomb_Description[] = {TEXT_BOMB_DESCRIPTION};
+u8 Text_Iron_Description[] = {TEXT_IRON_DESCRIPTION};
 
 u8 Text_Total_Wins[] = { TEXT_TOTAL_WINS };
 u8 Text_Total_Losses[] = { TEXT_TOTAL_LOSSES };
@@ -784,6 +803,7 @@ u8 Text_Unknown_Unlock[] = { TEXT_UNKNOWN_UNLOCK };
 u8 Text_Glass_Unlock[] = { TEXT_GLASS_UNLOCK };
 u8 Text_Wario_Unlock[] = { TEXT_WARIO_UNLOCK };
 u8 Text_Bomb_Unlock[] = { TEXT_BOMB_UNLOCK };
+u8 Text_Iron_Unlock[] = { TEXT_IRON_UNLOCK };
 u8 descAlpha;
 u8 card1opacity;
 u8 card2opacity;
@@ -888,6 +908,10 @@ void update_starter_deck_unlocks(u32 flags, u32 winCount, u32 lossCount) {
     get_starter_deck(STARTER_GOLD)->unlocked = (save_file_get_flags() & SAVE_FLAG_GOT_999_COINS) ? TRUE : FALSE; //unlocked after having gotten 500 coins
     get_starter_deck(STARTER_GOLD)->beaten = (flags & DECK_SAVE_FLAG_WON_GOLD) ? TRUE : FALSE;
 
+    //Iron Deck
+    get_starter_deck(STARTER_IRON)->unlocked = (save_file_get_flags() & SAVE_FLAG_PERFECT_RUN) ? TRUE : FALSE; //unlocked after having gotten 500 coins
+    get_starter_deck(STARTER_IRON)->beaten = (flags & DECK_SAVE_FLAG_WON_IRON) ? TRUE : FALSE;
+
     //Bowser Deck
     get_starter_deck(STARTER_BOWSER)->unlocked = (flags & DECK_SAVE_FLAG_WON_PEACH) ? TRUE : FALSE; //unlocked after winning peach deck
     get_starter_deck(STARTER_BOWSER)->beaten = (flags & DECK_SAVE_FLAG_WON_BOWSER) ? TRUE : FALSE;
@@ -935,7 +959,8 @@ void update_starter_deck_unlocks(u32 flags, u32 winCount, u32 lossCount) {
         && get_starter_deck(STARTER_GLASS)->beaten
         && get_starter_deck(STARTER_DIZZY)->beaten
         && get_starter_deck(STARTER_WARIO)->beaten
-        && get_starter_deck(STARTER_BOMB)->beaten; //unlocked after winning all other decks
+        && get_starter_deck(STARTER_BOMB)->beaten
+        && get_starter_deck(STARTER_IRON)->beaten; //unlocked after winning all other decks
     
     get_starter_deck(STARTER_CHAOS)->beaten = (flags & DECK_SAVE_FLAG_WON_CHAOS) ? TRUE : FALSE;
 }
@@ -1005,6 +1030,10 @@ void update_starter_deck_unlocks_razzbazz(u32 flags, u32 winCount, u32 lossCount
     //Golden Deck
     get_starter_deck(STARTER_GOLD)->unlocked = TRUE;
     get_starter_deck(STARTER_GOLD)->beaten = (flags & DECK_SAVE_FLAG_WON_GOLD) ? TRUE : FALSE;
+
+    //Iron Deck
+    get_starter_deck(STARTER_IRON)->unlocked = TRUE;
+    get_starter_deck(STARTER_IRON)->beaten = (flags & DECK_SAVE_FLAG_WON_IRON) ? TRUE : FALSE;
 
     //Bowser Deck
     get_starter_deck(STARTER_BOWSER)->unlocked = TRUE;
@@ -1441,6 +1470,13 @@ void render_starter_deck_menu(s16 screenX, s16 screenY) {
                 print_generic_string(0, 0, Text_Golden_Description);
             } else {
                 print_generic_string(0, 0, Text_Golden_Unlock);
+            }
+            break;
+        case STARTER_IRON:
+            if (deckBuffer[3].unlocked) {
+                print_generic_string(0, 0, Text_Iron_Description);
+            } else {
+                print_generic_string(0, 0, Text_Iron_Unlock);
             }
             break;
         case STARTER_BOWSER:
@@ -2510,7 +2546,12 @@ Bool8 check_perma_passives(u8 id, Card cardToCheck){
             if (cardToCheck.enum_id == PASSIVE_BOMB_RAIN || cardToCheck.enum_id == PASSIVE_BOMB_JACKET) {
                 return TRUE;
             }
-            break;              
+            break;   
+        case STARTER_IRON:
+            if (cardToCheck.enum_id == PASSIVE_NO_HEAL) {
+                return TRUE;
+            }       
+            break;    
     }
 
     return FALSE;
@@ -2568,10 +2609,11 @@ void handle_passive_cards(void){
                 break;
             
             case PASSIVE_HEALTH_REGEN:
-                if (gMarioState->health > 0x0000 && gMarioState->health < 0x0880){
-                    gMarioState->health += 0x0001;
+                if(!(check_for_passive(PASSIVE_NO_HEAL))){
+                    if (gMarioState->health > 0x0000 && gMarioState->health < 0x0880){
+                        gMarioState->health += 0x0001;
+                    }
                 }
-
                 break;
                 
             case PASSIVE_SQUISHED:

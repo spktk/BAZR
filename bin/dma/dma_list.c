@@ -229,6 +229,8 @@ ALIGNED8 const u8 passive_card_face_textures[] = {
 ,
 #include "textures/cards/passive_bomb_jacket.rgba16.inc.c" //PASSIVE_BOMB_JACKET
 ,
+#include "textures/cards/passive_no_heal.rgba16.inc.c" //PASSIVE_NO_HEAL
+,
 };
 //more passive textures to come
 
@@ -378,6 +380,8 @@ ALIGNED8 const u8 deck_face_textures[] = {
 #include "textures/cards/deck_wario.rgba16.inc.c"
 ,
 #include "textures/cards/deck_bomb.rgba16.inc.c"
+,
+#include "textures/cards/deck_iron.rgba16.inc.c"
 ,
 #include "textures/cards/active_mystery.rgba16.inc.c" 
 ,
