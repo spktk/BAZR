@@ -164,7 +164,8 @@ void check_cheat_codes() {
                     //unlock all decks
                     unlockAllDecksCheat ^= 1;
                     codeTurnedOnOrOff = unlockAllDecksCheat;
-                    add_dev_deck_to_starter_list();
+                    //UNCOMMENT THIS IF YOU WANT TO TEST CARDS WITH DEV DECK!!!!!!!
+                    //add_dev_deck_to_starter_list();
                     play_sound(SOUND_MM2_YAY, gGlobalSoundSource);
                     break;
                 

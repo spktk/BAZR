@@ -56,6 +56,7 @@
 #include "actors/cstm_dizzy.h"
 #include "actors/cstm_wario.h"
 #include "actors/cstm_bomb.h"
+#include "actors/cstm_iron.h"
 
 #include "card_system.h"
 #include "event.h"
@@ -95,7 +96,7 @@ const struct MarioCostumeData gMarioCostumes[25] = {
     [STARTER_DIZZY]         = COSTUME_STRUCT_ENTRY(cstm_dizzy, mario_dizzy_geo),
     [STARTER_WARIO]         = COSTUME_STRUCT_ENTRY(cstm_wario, mario_wario_geo),
     [STARTER_BOMB]          = COSTUME_STRUCT_ENTRY(cstm_bomb, mario_bomb_geo),
-    [STARTER_IRON]          = COSTUME_STRUCT_ENTRY(cstm_default, mario_geo),
+    [STARTER_IRON]          = COSTUME_STRUCT_ENTRY(cstm_iron, mario_iron_geo),
 };
 
 //used to count up time until a mario maker effect happens
@@ -354,7 +355,7 @@ void play_sound_and_spawn_particles(struct MarioState *m, u32 soundBits, u32 wav
     }
 
     //metal footsteps or not
-    if ((m->flags & MARIO_METAL_CAP) || gLoadedCostume == STARTER_GOLD || gLoadedCostume == STARTER_FALLOUT || soundBits == SOUND_ACTION_UNSTUCK_FROM_GROUND || soundBits == SOUND_MARIO_PUNCH_HOO) {
+    if ((m->flags & MARIO_METAL_CAP) || gLoadedCostume == STARTER_GOLD || gLoadedCostume == STARTER_FALLOUT || gLoadedCostume == STARTER_IRON || soundBits == SOUND_ACTION_UNSTUCK_FROM_GROUND || soundBits == SOUND_MARIO_PUNCH_HOO) {
         play_sound(soundBits, m->marioObj->header.gfx.cameraToObject);
     } else {
         play_sound(m->terrainSoundAddend + soundBits, m->marioObj->header.gfx.cameraToObject);
