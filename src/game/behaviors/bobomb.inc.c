@@ -124,6 +124,17 @@ void bobomb_act_chase_mario(void) {
 
 void bobomb_act_launched(void) {
     s16 collisionFlags = object_step();
+
+    // Rain bombs that land in water just fizzle out. Exploding underwater spawns 40 bubble
+    // objects, which with Bomb Rain quickly exhausts the object pool and hangs the game.
+    if (o->oBehParams2ndByte == 2 && (collisionFlags & OBJ_COL_FLAG_UNDERWATER)) {
+        if (gPrevFrameObjectCount < (OBJECT_POOL_CAPACITY - 30)) {
+            spawn_object(o, MODEL_SMALL_WATER_SPLASH, bhvObjectWaterSplash);
+        }
+        o->activeFlags = ACTIVE_FLAG_DEACTIVATED;
+        return;
+    }
+
     if ((collisionFlags & (OBJ_COL_FLAG_GROUNDED | OBJ_COL_FLAG_UNDERWATER))) {
         o->oAction = BOBOMB_ACT_EXPLODE;
         if (sObjFloor->object != NULL) {
@@ -275,6 +286,14 @@ void curr_obj_random_blink(s32 *blinkTimer) {
 
 void bhv_bobomb_loop(void) {
     s8 dustPeriodMinus1;
+
+    // Rain bombs are disposable: if Mario leaves them behind they'd freeze here forever
+    // (the loop below doesn't run out of range), leaking object slots. Delete them instead.
+    if (o->oBehParams2ndByte == 2 && o->oHeldState == HELD_FREE
+        && !is_point_within_radius_of_mario(o->oPosX, o->oPosY, o->oPosZ, 4000)) {
+        o->activeFlags = ACTIVE_FLAG_DEACTIVATED;
+        return;
+    }
 
     if (is_point_within_radius_of_mario(o->oPosX, o->oPosY, o->oPosZ, 4000)) {
         switch (o->oHeldState) {

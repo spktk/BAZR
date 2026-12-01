@@ -62,6 +62,12 @@ void bhv_door_loop(void) {
         index++;
     }
 
+    // Bob-ombs and other destructive objects can tag the door as INTERACTED/WAS_ATTACKED
+    // (see obj_attack_collided_from_other_object). Mario ignores objects with INTERACTED set,
+    // so if these flags stick around the door becomes permanently unusable. Clear them.
+    o->oInteractStatus &= ~(INT_STATUS_TOUCHED_MARIO | INT_STATUS_WAS_ATTACKED
+                          | INT_STATUS_INTERACTED   | INT_STATUS_TOUCHED_BOB_OMB);
+
     switch (o->oAction) {
         case DOOR_ACT_CLOSED:
             cur_obj_init_animation_with_sound(DOOR_ANIM_CLOSED);

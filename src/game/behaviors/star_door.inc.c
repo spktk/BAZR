@@ -13,6 +13,9 @@ void bhv_star_door_loop(void) {
     switch (o->oAction) {
         case STAR_DOOR_ACT_CLOSED:
             cur_obj_become_tangible();
+            // Clear flags set by bob-ombs etc. so Mario doesn't ignore this door forever.
+            o->oInteractStatus &= ~(INT_STATUS_TOUCHED_MARIO | INT_STATUS_WAS_ATTACKED
+                                  | INT_STATUS_INTERACTED   | INT_STATUS_TOUCHED_BOB_OMB);
             if (o->oInteractStatus & (INT_STATUS_DOOR_PULLED | INT_STATUS_DOOR_PUSHED)) {
                 o->oAction = STAR_DOOR_ACT_OPENING;
             }

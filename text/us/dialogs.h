@@ -758,7 +758,10 @@ axollyon\n\
 Mishu\n\
 Stickman\n\
 BoomerDaCat\n\
-joopii"))
+joopii\n\
+Rovertronic\n\
+BertilLD\n\
+bhamber"))
 
 DEFINE_DIALOG(DIALOG_066, 1, 3, 30, 200, _("\
 I'm the \n\

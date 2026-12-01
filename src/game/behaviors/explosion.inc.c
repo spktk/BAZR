@@ -12,7 +12,11 @@ void bhv_explosion_loop(void) {
 
     if (o->oTimer == 9) {
         if (find_water_level(o->oPosX, o->oPosZ) > o->oPosY) {
-            for (i = 0; i < 40; i++) {
+            // Only spawn as many bubbles as the object pool can spare (keeping 30 slots of
+            // headroom), otherwise allocate_object() hangs when the pool runs out.
+            s32 numBubbles = (OBJECT_POOL_CAPACITY - 30) - gPrevFrameObjectCount;
+            if (numBubbles > 40) numBubbles = 40;
+            for (i = 0; i < numBubbles; i++) {
                 spawn_object(o, MODEL_WHITE_PARTICLE_SMALL, bhvBobombExplosionBubble);
             }
         } else {
