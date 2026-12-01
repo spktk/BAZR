@@ -4,7 +4,7 @@
 		"save_type": "EEPROM",
 		"num_slots": 1,
 		"slots_start": 0,
-		"slot_size": 424,
+		"slot_size": 220,
 		"active_bit": 31,
 		"checksum_offset": null
 	},
@@ -17,8 +17,8 @@
 					"name": "Mario Deck",
 					"data": [
 						{
-							"offset": 2,
-							"mask": 32
+							"offset": 203,
+							"mask": 1
 						}
 					]
 				},
@@ -26,8 +26,8 @@
 					"name": "Luigi Deck",
 					"data": [
 						{
-							"offset": 2,
-							"mask": 64
+							"offset": 203,
+							"mask": 2
 						}
 					]
 				},
@@ -35,8 +35,8 @@
 					"name": "Toad Deck",
 					"data": [
 						{
-							"offset": 2,
-							"mask": 128
+							"offset": 203,
+							"mask": 4
 						}
 					]
 				},
@@ -44,8 +44,17 @@
 					"name": "Peach Deck",
 					"data": [
 						{
-							"offset": 1,
-							"mask": 1
+							"offset": 203,
+							"mask": 8
+						}
+					]
+				},
+				{
+					"name": "Yoshi Deck",
+					"data": [
+						{
+							"offset": 201,
+							"mask": 2
 						}
 					]
 				},
@@ -53,8 +62,8 @@
 					"name": "Baby Deck",
 					"data": [
 						{
-							"offset": 1,
-							"mask": 2
+							"offset": 203,
+							"mask": 16
 						}
 					]
 				},
@@ -62,8 +71,8 @@
 					"name": "Fallout Deck",
 					"data": [
 						{
-							"offset": 1,
-							"mask": 4
+							"offset": 203,
+							"mask": 32
 						}
 					]
 				},
@@ -71,17 +80,17 @@
 					"name": "Pizza Deck",
 					"data": [
 						{
-							"offset": 1,
-							"mask": 8
+							"offset": 203,
+							"mask": 64
 						}
 					]
 				},
-								{
+				{
 					"name": "May Deck",
 					"data": [
 						{
-							"offset": 1,
-							"mask": 16
+							"offset": 203,
+							"mask": 128
 						}
 					]
 				},
@@ -89,8 +98,17 @@
 					"name": "Skeleton Deck",
 					"data": [
 						{
-							"offset": 1,
-							"mask": 32
+							"offset": 202,
+							"mask": 1
+						}
+					]
+				},
+				{
+					"name": "Sonic Deck",
+					"data": [
+						{
+							"offset": 201,
+							"mask": 4
 						}
 					]
 				},
@@ -98,8 +116,8 @@
 					"name": "ABC Deck",
 					"data": [
 						{
-							"offset": 1,
-							"mask": 64
+							"offset": 202,
+							"mask": 2
 						}
 					]
 				},
@@ -107,8 +125,8 @@
 					"name": "Demon Deck",
 					"data": [
 						{
-							"offset": 1,
-							"mask": 128
+							"offset": 202,
+							"mask": 4
 						}
 					]
 				},
@@ -116,8 +134,8 @@
 					"name": "Simple Deck",
 					"data": [
 						{
-							"offset": 0,
-							"mask": 1
+							"offset": 202,
+							"mask": 8
 						}
 					]
 				},
@@ -125,8 +143,8 @@
 					"name": "Walkies Deck",
 					"data": [
 						{
-							"offset": 0,
-							"mask": 2
+							"offset": 202,
+							"mask": 16
 						}
 					]
 				},
@@ -134,8 +152,17 @@
 					"name": "Gold Deck",
 					"data": [
 						{
-							"offset": 0,
-							"mask": 4
+							"offset": 202,
+							"mask": 32
+						}
+					]
+				},
+				{
+					"name": "Iron Deck",
+					"data": [
+						{
+							"offset": 201,
+							"mask": 128
 						}
 					]
 				},
@@ -143,8 +170,26 @@
 					"name": "Bowser Deck",
 					"data": [
 						{
-							"offset": 0,
-							"mask": 8
+							"offset": 202,
+							"mask": 64
+						}
+					]
+				},
+				{
+					"name": "Bob-omb Deck",
+					"data": [
+						{
+							"offset": 201,
+							"mask": 64
+						}
+					]
+				},
+				{
+					"name": "Wario Deck",
+					"data": [
+						{
+							"offset": 201,
+							"mask": 32
 						}
 					]
 				},
@@ -152,7 +197,25 @@
 					"name": "TAS Deck",
 					"data": [
 						{
-							"offset": 0,
+							"offset": 202,
+							"mask": 128
+						}
+					]
+				},
+				{
+					"name": "Glass Deck",
+					"data": [
+						{
+							"offset": 201,
+							"mask": 8
+						}
+					]
+				},
+				{
+					"name": "Dizzy Deck",
+					"data": [
+						{
+							"offset": 201,
 							"mask": 16
 						}
 					]
@@ -161,8 +224,8 @@
 					"name": "Chaos Deck",
 					"data": [
 						{
-							"offset": 0,
-							"mask": 32
+							"offset": 201,
+							"mask": 1
 						}
 					]
 				}

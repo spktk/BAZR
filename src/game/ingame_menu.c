@@ -3819,16 +3819,21 @@ void print_hud_course_complete_coins(s16 x, s16 y) {
 extern StarterDeck starterDecks[];
 extern void update_starter_deck_unlocks(u32 flags, u32 winCount, u32 lossCount);
 
-u8 prev_decks_unlocked[16];
-u8 new_decks_unlocked[16];
+//number of real decks in starterDecks[], which start after the 3-entry leading buffer
+#define NUM_REAL_STARTER_DECKS STARTER_TEST
 
-//returns 0 if no new decks unlocked, a number 1-16 if a single new deck was unlocked, corresponding to its id, and 17 if multiple new decks were unlocked at once
+u8 prev_decks_unlocked[NUM_REAL_STARTER_DECKS];
+u8 new_decks_unlocked[NUM_REAL_STARTER_DECKS];
+
+//returns 0 if no new decks unlocked, the deck's StarterDecks enum id if a single new deck was unlocked,
+//and STARTER_TEST (the "multiple decks" slot in deck_name_table) if multiple new decks were unlocked at once.
+//mario is always unlocked, so its id (0) never collides with "nothing new".
 u8 get_new_unlocks(u8 deckBeaten) {
     update_starter_deck_unlocks(save_file_get_normal_mode_decks_beaten(), save_file_get_win_count(), save_file_get_loss_count());
     u8 numOldUnlocks = 0;
     u8 numNewUnlocks = 0;
     u8 unlockedDeckID = 0;
-    for (u8 i = 0; i < 17; i++)
+    for (u8 i = 0; i < NUM_REAL_STARTER_DECKS; i++)
     {
         if(starterDecks[3 + i].unlocked) {
             prev_decks_unlocked[i] = TRUE;
@@ -3840,15 +3845,17 @@ u8 get_new_unlocks(u8 deckBeaten) {
     }
 
     // update the decks unlocked with this new win
-    update_starter_deck_unlocks(save_file_get_normal_mode_decks_beaten() | (1 << (13 + deckBeaten)), save_file_get_win_count() + 1, save_file_get_loss_count());
+    update_starter_deck_unlocks(save_file_get_normal_mode_decks_beaten() | (1 << deckBeaten), save_file_get_win_count() + 1, save_file_get_loss_count());
 
-    for (u8 i = 0; i < 17; i++)
+    for (u8 i = 0; i < NUM_REAL_STARTER_DECKS; i++)
     {
         if(starterDecks[3 + i].unlocked) {
             numNewUnlocks++;
             new_decks_unlocked[i] = TRUE;
             if(prev_decks_unlocked[i] == FALSE) {
-                unlockedDeckID = i; //only update this unlockedDeckID if this deck was not already unlocked before
+                //only update this unlockedDeckID if this deck was not already unlocked before.
+                //the menu list isn't in enum order, so use the entry's enum id (deck_name_table is indexed by enum)
+                unlockedDeckID = starterDecks[3 + i].enumID;
             }
         }
         else {
@@ -3865,7 +3872,7 @@ u8 get_new_unlocks(u8 deckBeaten) {
     }
     else {
         //this will be interpreted as "New Deck(s)"
-        return 17;
+        return STARTER_TEST;
     }
 }
 
